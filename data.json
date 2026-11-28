@@ -1,5 +1,5 @@
 {
-  "generated_at": "28 nov 2026, 06:50",
+  "generated_at": "28 nov 2026, 14:57",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,17 +11,17 @@
       "days": {
         "d0": {
           "label": "28 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
-              "v": "12 matérias",
-              "d": 0,
+              "v": "10 matérias",
+              "d": -2,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
               "v": "+50",
               "suf": "/100",
-              "d": 8,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "98",
               "suf": "/100",
-              "d": 2,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 58,
-            "neu": 34,
-            "neg": 8,
+            "pos": 60,
+            "neu": 30,
+            "neg": 10,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            19,
             17,
             10,
             10,
             10,
             12,
-            12
+            12,
+            10
           ],
           "stack": [
-            [
-              42,
-              50,
-              8
-            ],
             [
               42,
               50,
@@ -87,18 +82,23 @@
               58,
               34,
               8
+            ],
+            [
+              60,
+              30,
+              10
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 12,
+              "vol": 10,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 58,
-                "n": 8,
-                "g": 34
+                "p": 60,
+                "n": 10,
+                "g": 30
               }
             }
           ],
@@ -291,7 +291,7 @@
               ],
               [
                 "Matérias",
-                "12"
+                "10"
               ],
               [
                 "Social",
@@ -321,7 +321,7 @@
       "weeks": {
         "w0": {
           "label": "25–28 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "4 matérias",
@@ -559,7 +559,7 @@
         },
         "w-1": {
           "label": "18–24 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -773,7 +773,7 @@
         },
         "w-2": {
           "label": "11–17 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1075,7 +1075,7 @@
         },
         "w-3": {
           "label": "4–10 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -1343,7 +1343,7 @@
         },
         "w-4": {
           "label": "28 out–3 nov 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -1645,7 +1645,7 @@
         },
         "w-5": {
           "label": "21–27 out 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -1835,7 +1835,7 @@
         },
         "w-6": {
           "label": "14–20 out 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -1970,7 +1970,7 @@
         },
         "w-7": {
           "label": "7–13 out 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2136,7 +2136,7 @@
         },
         "w-8": {
           "label": "30 set–6 out 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2326,7 +2326,7 @@
         },
         "w-9": {
           "label": "23–29 set 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2461,7 +2461,7 @@
         },
         "w-10": {
           "label": "16–22 set 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -2675,7 +2675,7 @@
         },
         "w-11": {
           "label": "9–15 set 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2943,7 +2943,7 @@
         },
         "w-12": {
           "label": "2–8 set 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -3251,7 +3251,7 @@
         },
         "w-13": {
           "label": "26 ago–1 set 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3513,7 +3513,7 @@
         },
         "w-14": {
           "label": "19–25 ago 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3727,7 +3727,7 @@
         },
         "w-15": {
           "label": "12–18 ago 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3941,7 +3941,7 @@
         },
         "w-16": {
           "label": "5–11 ago 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4131,7 +4131,7 @@
         },
         "w-17": {
           "label": "29 jul–4 ago 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -4266,7 +4266,7 @@
         },
         "w-18": {
           "label": "22–28 jul 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4486,7 +4486,7 @@
         },
         "w-19": {
           "label": "15–21 jul 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4676,7 +4676,7 @@
         },
         "w-20": {
           "label": "8–14 jul 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -4842,7 +4842,7 @@
         },
         "w-21": {
           "label": "1–7 jul 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5008,7 +5008,7 @@
         },
         "w-22": {
           "label": "24–30 jun 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5143,7 +5143,7 @@
         },
         "w-23": {
           "label": "17–23 jun 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5278,7 +5278,7 @@
         },
         "w-24": {
           "label": "10–16 jun 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5474,7 +5474,7 @@
         },
         "w-25": {
           "label": "3–9 jun 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5609,7 +5609,7 @@
         },
         "w-26": {
           "label": "27 mai–2 jun 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5744,7 +5744,7 @@
         },
         "w-27": {
           "label": "20–26 mai 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5879,7 +5879,7 @@
         },
         "w-28": {
           "label": "13–19 mai 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6014,7 +6014,7 @@
         },
         "w-29": {
           "label": "6–12 mai 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6149,7 +6149,7 @@
         },
         "w-30": {
           "label": "29 abr–5 mai 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6284,7 +6284,7 @@
         },
         "w-31": {
           "label": "22–28 abr 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6419,7 +6419,7 @@
         },
         "w-32": {
           "label": "15–21 abr 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6554,7 +6554,7 @@
         },
         "w-33": {
           "label": "8–14 abr 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6689,7 +6689,7 @@
         },
         "w-34": {
           "label": "1–7 abr 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6824,7 +6824,7 @@
         },
         "w-35": {
           "label": "25–31 mar 2026",
-          "updated": "28 nov 2026, 06:50",
+          "updated": "28 nov 2026, 14:57",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
