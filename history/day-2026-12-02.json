@@ -1,0 +1,316 @@
+{
+  "label": "2 dez 2026",
+  "updated": "2 dez 2026, 01:00",
+  "kpi": {
+    "mentions": {
+      "v": "24 matérias",
+      "d": 14,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+32",
+      "suf": "/100",
+      "d": -18,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "93",
+      "suf": "/100",
+      "d": -5,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 50,
+    "neu": 33,
+    "neg": 17,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    19,
+    10,
+    10,
+    12,
+    10,
+    10,
+    24
+  ],
+  "stack": [
+    [
+      58,
+      34,
+      8
+    ],
+    [
+      60,
+      30,
+      10
+    ],
+    [
+      60,
+      30,
+      10
+    ],
+    [
+      58,
+      34,
+      8
+    ],
+    [
+      60,
+      30,
+      10
+    ],
+    [
+      60,
+      30,
+      10
+    ],
+    [
+      50,
+      33,
+      17
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 24,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 50,
+        "n": 17,
+        "g": 33
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Série de Harry Potter, comédias, suspense e mais: confira o que chega à HBO Max em dezembro",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Imparcial",
+          "u": "https://oimparcial.com.br/entretenimento-e-cultura/2026/11/serie-de-harry-potter-comedias-suspense-e-mais-confira-o-que-chega-a-hbo-max-em-dezembro/"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max: confira 5 filmes e séries que chegam ao catálogo em dezembro",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/2026/11/26/hbo-max-confira-5-filmes-e-series-que-chegam-ao-catalogo-em-dezembro"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max: confira 5 filmes e séries que chegam ao catálogo em dezembro",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "TNH1",
+          "u": "https://www.tnh1.com.br/noticia/nid/hbo-max-confira-5-filmes-e-series-que-chegam-ao-catalogo-em-dezembro-9899/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter e a Pedra Filosofal | HBO lança novo teaser trailer da série; assista",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-teaser-trailer-1-mes"
+        }
+      ]
+    },
+    {
+      "t": "CCXP26 confirma elenco da série de Harry Potter com novo Hagrid e estande gigantesco",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Canaltech",
+          "u": "https://canaltech.com.br/entretenimento/ccxp26-confirma-elenco-da-serie-de-harry-potter-com-novo-hagrid-e-estande-gigantesco/"
+        }
+      ]
+    },
+    {
+      "t": "HBO revela atores de Harry Potter que virão ao Brasil para CCXP",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Capricho",
+          "u": "https://capricho.abril.com.br/entretenimento/hbo-revela-atores-de-harry-potter-que-virao-ao-brasil-para-ccxp/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "O Imparcial",
+      "u": "https://oimparcial.com.br/entretenimento-e-cultura/2026/11/serie-de-harry-potter-comedias-suspense-e-mais-confira-o-que-chega-a-hbo-max-em-dezembro/",
+      "title": "Série de Harry Potter, comédias, suspense e mais: confira o que chega à HBO Max em dezembro",
+      "cat": "nos",
+      "time": "27 nov, 20:29",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/2026/11/26/hbo-max-confira-5-filmes-e-series-que-chegam-ao-catalogo-em-dezembro",
+      "title": "HBO Max: confira 5 filmes e séries que chegam ao catálogo em dezembro",
+      "cat": "nos",
+      "time": "26 nov, 20:44",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "TNH1",
+      "u": "https://www.tnh1.com.br/noticia/nid/hbo-max-confira-5-filmes-e-series-que-chegam-ao-catalogo-em-dezembro-9899/",
+      "title": "HBO Max: confira 5 filmes e séries que chegam ao catálogo em dezembro",
+      "cat": "nos",
+      "time": "26 nov, 19:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-teaser-trailer-1-mes",
+      "title": "Harry Potter e a Pedra Filosofal | HBO lança novo teaser trailer da série; assista",
+      "cat": "neu",
+      "time": "25 nov, 12:58",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Canaltech",
+      "u": "https://canaltech.com.br/entretenimento/ccxp26-confirma-elenco-da-serie-de-harry-potter-com-novo-hagrid-e-estande-gigantesco/",
+      "title": "CCXP26 confirma elenco da série de Harry Potter com novo Hagrid e estande gigantesco",
+      "cat": "pos",
+      "time": "24 nov, 19:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Capricho",
+      "u": "https://capricho.abril.com.br/entretenimento/hbo-revela-atores-de-harry-potter-que-virao-ao-brasil-para-ccxp/",
+      "title": "HBO revela atores de Harry Potter que virão ao Brasil para CCXP",
+      "cat": "pos",
+      "time": "23 nov, 21:20",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O GLOBO",
+      "u": "https://oglobo.globo.com/cultura/noticia/2026/11/17/nova-adaptacao-de-harry-potter-divide-opinioes-nas-redes-veja-as-principais-criticas.ghtml",
+      "title": "Nova adaptação de 'Harry Potter' divide opiniões nas redes; veja as principais críticas",
+      "cat": "neg",
+      "time": "17 nov, 06:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Folha de S.Paulo",
+      "u": "https://www1.folha.uol.com.br/ilustrada/2026/11/hbo-divulga-novo-clipe-do-banquete-de-hogwarts-em-harry-potter-veja-video.shtml",
+      "title": "HBO divulga nova cena da série 'Harry Potter'; veja vídeo",
+      "cat": "neu",
+      "time": "15 nov, 09:33",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    },
+    {
+      "t": "Sensibilidade em torno de elenco",
+      "sev": "mid",
+      "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+      "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 24,
+    "unit": "matérias",
+    "net": 32,
+    "buzz": 93,
+    "news_count": 24,
+    "social_mentions": 0
+  }
+}
