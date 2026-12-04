@@ -1,5 +1,5 @@
 {
-  "generated_at": "3 dez 2026, 01:37",
+  "generated_at": "4 dez 2026, 02:44",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -10,18 +10,18 @@
       "topSub": "Daily Intelligence · mercado brasileiro",
       "days": {
         "d0": {
-          "label": "3 dez 2026",
-          "updated": "3 dez 2026, 01:37",
+          "label": "4 dez 2026",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
-              "v": "10 matérias",
-              "d": -14,
+              "v": "13 matérias",
+              "d": 3,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
-              "v": "+100",
+              "v": "+92",
               "suf": "/100",
-              "d": 68,
+              "d": -8,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "100",
               "suf": "/100",
-              "d": 7,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 100,
-            "neu": 0,
+            "pos": 92,
+            "neu": 8,
             "neg": 0,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
             10,
-            10,
             12,
             10,
             10,
             24,
-            10
+            10,
+            13
           ],
           "stack": [
-            [
-              60,
-              30,
-              10
-            ],
             [
               60,
               30,
@@ -87,22 +82,59 @@
               100,
               0,
               0
+            ],
+            [
+              92,
+              8,
+              0
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 10,
+              "vol": 13,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 100,
+                "p": 92,
                 "n": 0,
-                "g": 0
+                "g": 8
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Diaro Da Manha",
+                  "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio"
+                }
+              ]
+            },
             {
               "t": "‘Harry Potter’ da HBO ganha horário de estreia e revela calendário de episódios",
               "vol": 1,
@@ -166,41 +198,25 @@
                   "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/"
                 }
               ]
-            },
-            {
-              "t": "HBO Max anuncia estreias de dezembro com série de Harry Potter e mais",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Omelete",
-                  "u": "https://www.omelete.com.br/series-tv/hbo-max-anuncia-estreias-dezembro-serie-harry-potter-e-mais"
-                }
-              ]
-            },
-            {
-              "t": "Lançamentos da HBO Max dezembro de 2026: veja Harry Potter, filmes e séries",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "DCI",
-                  "u": "https://www.dci.com.br/dci-mais/cinema-e-tv/lancamentos-da-hbo-max-dezembro-de-2026-veja-harry-potter-filmes-e-series/"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Diaro Da Manha",
+              "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
+              "title": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+              "cat": "pos",
+              "time": "3 dez, 14:54",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio",
+              "title": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+              "cat": "neu",
+              "time": "3 dez, 13:20",
+              "scope": "Portal BR"
+            },
             {
               "o": "O Estado de S. Paulo,",
               "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-da-hbo-ganha-horario-de-estreia-e-revela-calendario-de-episodios/",
@@ -248,22 +264,6 @@
               "cat": "nos",
               "time": "1 dez, 22:36",
               "scope": "Portal BR"
-            },
-            {
-              "o": "Metrópoles",
-              "u": "https://www.metropoles.com/entretenimento/harry-potter-veja-datas-em-que-episodios-da-serie-estreiam-na-hbo-max",
-              "title": "Harry Potter: veja datas em que episódios da série estreiam na HBO Max",
-              "cat": "pos",
-              "time": "1 dez, 18:07",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "O GLOBO",
-              "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/01/harry-potter-e-a-pedra-filosofal-serie-estreia-com-dois-episodios-no-natal-saiba-o-cronograma-de-lancamento.ghtml",
-              "title": "'Harry Potter e a pedra filosofal': série estreia com dois episódios no Natal; saiba o cronograma de lançamento",
-              "cat": "pos",
-              "time": "1 dez, 17:49",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -285,7 +285,7 @@
               ],
               [
                 "Matérias",
-                "10"
+                "12"
               ],
               [
                 "Social",
@@ -314,16 +314,16 @@
       },
       "weeks": {
         "w0": {
-          "label": "2–3 dez 2026",
-          "updated": "3 dez 2026, 01:37",
+          "label": "2–4 dez 2026",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
-              "v": "4 matérias",
+              "v": "6 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+100",
+              "v": "+83",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -342,67 +342,67 @@
             }
           },
           "senti": {
-            "pos": 100,
-            "neu": 0,
+            "pos": 83,
+            "neu": 17,
             "neg": 0,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            4,
-            4,
-            4,
-            4,
-            4,
-            4,
-            4
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
           ],
           "stack": [
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ],
             [
-              100,
-              0,
+              83,
+              17,
               0
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 4,
+              "vol": 6,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 100,
+                "p": 83,
                 "n": 0,
-                "g": 0
+                "g": 17
               }
             }
           ],
@@ -470,6 +470,38 @@
                   "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/"
                 }
               ]
+            },
+            {
+              "t": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Diaro Da Manha",
+                  "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -504,6 +536,22 @@
               "cat": "nos",
               "time": "2 dez, 11:02",
               "scope": "Portal BR"
+            },
+            {
+              "o": "Diaro Da Manha",
+              "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
+              "title": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+              "cat": "pos",
+              "time": "3 dez, 14:54",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio",
+              "title": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+              "cat": "neu",
+              "time": "3 dez, 13:20",
+              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -517,11 +565,11 @@
           ],
           "heroOpp": {
             "title": "Leitura semanal desde o teaser",
-            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 2–3 dez 2026.",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 2–4 dez 2026.",
             "facts": [
               [
                 "Janela",
-                "2–3 dez 2026"
+                "2–4 dez 2026"
               ],
               [
                 "Marco",
@@ -529,7 +577,7 @@
               ],
               [
                 "Matérias",
-                "4"
+                "6"
               ],
               [
                 "Dados fictícios",
@@ -553,7 +601,7 @@
         },
         "w-1": {
           "label": "25 nov–1 dez 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -855,7 +903,7 @@
         },
         "w-2": {
           "label": "18–24 nov 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1069,7 +1117,7 @@
         },
         "w-3": {
           "label": "11–17 nov 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1371,7 +1419,7 @@
         },
         "w-4": {
           "label": "4–10 nov 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -1639,7 +1687,7 @@
         },
         "w-5": {
           "label": "28 out–3 nov 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -1941,7 +1989,7 @@
         },
         "w-6": {
           "label": "21–27 out 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2131,7 +2179,7 @@
         },
         "w-7": {
           "label": "14–20 out 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2266,7 +2314,7 @@
         },
         "w-8": {
           "label": "7–13 out 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2432,7 +2480,7 @@
         },
         "w-9": {
           "label": "30 set–6 out 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2622,7 +2670,7 @@
         },
         "w-10": {
           "label": "23–29 set 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2757,7 +2805,7 @@
         },
         "w-11": {
           "label": "16–22 set 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -2971,7 +3019,7 @@
         },
         "w-12": {
           "label": "9–15 set 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3239,7 +3287,7 @@
         },
         "w-13": {
           "label": "2–8 set 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -3547,7 +3595,7 @@
         },
         "w-14": {
           "label": "26 ago–1 set 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3809,7 +3857,7 @@
         },
         "w-15": {
           "label": "19–25 ago 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4023,7 +4071,7 @@
         },
         "w-16": {
           "label": "12–18 ago 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4237,7 +4285,7 @@
         },
         "w-17": {
           "label": "5–11 ago 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4427,7 +4475,7 @@
         },
         "w-18": {
           "label": "29 jul–4 ago 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -4562,7 +4610,7 @@
         },
         "w-19": {
           "label": "22–28 jul 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4782,7 +4830,7 @@
         },
         "w-20": {
           "label": "15–21 jul 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4972,7 +5020,7 @@
         },
         "w-21": {
           "label": "8–14 jul 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5138,7 +5186,7 @@
         },
         "w-22": {
           "label": "1–7 jul 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5304,7 +5352,7 @@
         },
         "w-23": {
           "label": "24–30 jun 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5439,7 +5487,7 @@
         },
         "w-24": {
           "label": "17–23 jun 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5574,7 +5622,7 @@
         },
         "w-25": {
           "label": "10–16 jun 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5770,7 +5818,7 @@
         },
         "w-26": {
           "label": "3–9 jun 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5905,7 +5953,7 @@
         },
         "w-27": {
           "label": "27 mai–2 jun 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6040,7 +6088,7 @@
         },
         "w-28": {
           "label": "20–26 mai 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6175,7 +6223,7 @@
         },
         "w-29": {
           "label": "13–19 mai 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6310,7 +6358,7 @@
         },
         "w-30": {
           "label": "6–12 mai 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6445,7 +6493,7 @@
         },
         "w-31": {
           "label": "29 abr–5 mai 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6580,7 +6628,7 @@
         },
         "w-32": {
           "label": "22–28 abr 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6715,7 +6763,7 @@
         },
         "w-33": {
           "label": "15–21 abr 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6850,7 +6898,7 @@
         },
         "w-34": {
           "label": "8–14 abr 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6985,7 +7033,7 @@
         },
         "w-35": {
           "label": "1–7 abr 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7120,7 +7168,7 @@
         },
         "w-36": {
           "label": "25–31 mar 2026",
-          "updated": "3 dez 2026, 01:37",
+          "updated": "4 dez 2026, 02:44",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
