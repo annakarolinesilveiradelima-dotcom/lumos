@@ -1,16 +1,16 @@
 {
   "label": "4 dez 2026",
-  "updated": "4 dez 2026, 11:23",
+  "updated": "4 dez 2026, 19:20",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
-      "d": -3,
+      "d": 0,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
       "v": "+90",
       "suf": "/100",
-      "d": -2,
+      "d": 0,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -33,20 +33,15 @@
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    12,
     10,
     10,
     24,
     10,
     13,
+    10,
     10
   ],
   "stack": [
-    [
-      58,
-      34,
-      8
-    ],
     [
       60,
       30,
@@ -70,6 +65,11 @@
     [
       92,
       8,
+      0
+    ],
+    [
+      90,
+      10,
       0
     ],
     [
