@@ -1,5 +1,5 @@
 {
-  "generated_at": "5 dez 2026, 01:04",
+  "generated_at": "5 dez 2026, 11:00",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,17 +11,17 @@
       "days": {
         "d0": {
           "label": "5 dez 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
-              "v": "10 matérias",
-              "d": 0,
+              "v": "15 matérias",
+              "d": 5,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
-              "v": "+90",
+              "v": "+84",
               "suf": "/100",
-              "d": 0,
+              "d": -6,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -38,26 +38,21 @@
             }
           },
           "senti": {
-            "pos": 90,
-            "neu": 10,
+            "pos": 83,
+            "neu": 17,
             "neg": 0,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            10,
             24,
             10,
             13,
             10,
             10,
-            10
+            10,
+            15
           ],
           "stack": [
-            [
-              60,
-              30,
-              10
-            ],
             [
               50,
               33,
@@ -87,22 +82,43 @@
               90,
               10,
               0
+            ],
+            [
+              83,
+              17,
+              0
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 10,
+              "vol": 15,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 90,
+                "p": 83,
                 "n": 0,
-                "g": 10
+                "g": 17
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Notícias da TV",
+                  "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355"
+                }
+              ]
+            },
             {
               "t": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
               "vol": 1,
@@ -182,25 +198,17 @@
                   "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026"
                 }
               ]
-            },
-            {
-              "t": "O personagem de \"Harry Potter\" que ficou de fora dos filmes e estará na série",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Diário do Centro do Mundo",
-                  "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Notícias da TV",
+              "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355",
+              "title": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
+              "cat": "neu",
+              "time": "4 dez, 17:00",
+              "scope": "Portal BR"
+            },
             {
               "o": "Diaro Da Manha",
               "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
@@ -256,14 +264,6 @@
               "cat": "pos",
               "time": "1 dez, 23:22",
               "scope": "Portal BR"
-            },
-            {
-              "o": "DCI",
-              "u": "https://www.dci.com.br/dci-mais/cinema-e-tv/lancamentos-da-hbo-max-dezembro-de-2026-veja-harry-potter-filmes-e-series/",
-              "title": "Lançamentos da HBO Max dezembro de 2026: veja Harry Potter, filmes e séries",
-              "cat": "nos",
-              "time": "1 dez, 22:36",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -285,7 +285,7 @@
               ],
               [
                 "Matérias",
-                "10"
+                "12"
               ],
               [
                 "Social",
@@ -315,15 +315,15 @@
       "weeks": {
         "w0": {
           "label": "2–5 dez 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
-              "v": "6 matérias",
+              "v": "7 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+83",
+              "v": "+71",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -342,67 +342,67 @@
             }
           },
           "senti": {
-            "pos": 83,
-            "neu": 17,
+            "pos": 71,
+            "neu": 29,
             "neg": 0,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            6,
-            6,
-            6,
-            6,
-            6,
-            6,
-            6
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
           ],
           "stack": [
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ],
             [
-              83,
-              17,
+              71,
+              29,
               0
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 6,
+              "vol": 7,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 83,
+                "p": 71,
                 "n": 0,
-                "g": 17
+                "g": 29
               }
             }
           ],
@@ -552,6 +552,14 @@
               "cat": "neu",
               "time": "3 dez, 13:20",
               "scope": "Portal BR"
+            },
+            {
+              "o": "Notícias da TV",
+              "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355",
+              "title": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
+              "cat": "neu",
+              "time": "4 dez, 17:00",
+              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -577,7 +585,7 @@
               ],
               [
                 "Matérias",
-                "6"
+                "7"
               ],
               [
                 "Dados fictícios",
@@ -601,7 +609,7 @@
         },
         "w-1": {
           "label": "25 nov–1 dez 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -903,7 +911,7 @@
         },
         "w-2": {
           "label": "18–24 nov 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1117,7 +1125,7 @@
         },
         "w-3": {
           "label": "11–17 nov 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1419,7 +1427,7 @@
         },
         "w-4": {
           "label": "4–10 nov 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -1687,7 +1695,7 @@
         },
         "w-5": {
           "label": "28 out–3 nov 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -1989,7 +1997,7 @@
         },
         "w-6": {
           "label": "21–27 out 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2179,7 +2187,7 @@
         },
         "w-7": {
           "label": "14–20 out 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2314,7 +2322,7 @@
         },
         "w-8": {
           "label": "7–13 out 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2480,7 +2488,7 @@
         },
         "w-9": {
           "label": "30 set–6 out 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2670,7 +2678,7 @@
         },
         "w-10": {
           "label": "23–29 set 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2805,7 +2813,7 @@
         },
         "w-11": {
           "label": "16–22 set 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3019,7 +3027,7 @@
         },
         "w-12": {
           "label": "9–15 set 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3287,7 +3295,7 @@
         },
         "w-13": {
           "label": "2–8 set 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -3595,7 +3603,7 @@
         },
         "w-14": {
           "label": "26 ago–1 set 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3857,7 +3865,7 @@
         },
         "w-15": {
           "label": "19–25 ago 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4071,7 +4079,7 @@
         },
         "w-16": {
           "label": "12–18 ago 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4285,7 +4293,7 @@
         },
         "w-17": {
           "label": "5–11 ago 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4475,7 +4483,7 @@
         },
         "w-18": {
           "label": "29 jul–4 ago 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -4610,7 +4618,7 @@
         },
         "w-19": {
           "label": "22–28 jul 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4830,7 +4838,7 @@
         },
         "w-20": {
           "label": "15–21 jul 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5020,7 +5028,7 @@
         },
         "w-21": {
           "label": "8–14 jul 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5186,7 +5194,7 @@
         },
         "w-22": {
           "label": "1–7 jul 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5352,7 +5360,7 @@
         },
         "w-23": {
           "label": "24–30 jun 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5487,7 +5495,7 @@
         },
         "w-24": {
           "label": "17–23 jun 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5622,7 +5630,7 @@
         },
         "w-25": {
           "label": "10–16 jun 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5818,7 +5826,7 @@
         },
         "w-26": {
           "label": "3–9 jun 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5953,7 +5961,7 @@
         },
         "w-27": {
           "label": "27 mai–2 jun 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6088,7 +6096,7 @@
         },
         "w-28": {
           "label": "20–26 mai 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6223,7 +6231,7 @@
         },
         "w-29": {
           "label": "13–19 mai 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6358,7 +6366,7 @@
         },
         "w-30": {
           "label": "6–12 mai 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6493,7 +6501,7 @@
         },
         "w-31": {
           "label": "29 abr–5 mai 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6628,7 +6636,7 @@
         },
         "w-32": {
           "label": "22–28 abr 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6763,7 +6771,7 @@
         },
         "w-33": {
           "label": "15–21 abr 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6898,7 +6906,7 @@
         },
         "w-34": {
           "label": "8–14 abr 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7033,7 +7041,7 @@
         },
         "w-35": {
           "label": "1–7 abr 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7168,7 +7176,7 @@
         },
         "w-36": {
           "label": "25–31 mar 2026",
-          "updated": "5 dez 2026, 01:04",
+          "updated": "5 dez 2026, 11:00",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
