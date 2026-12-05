@@ -1,0 +1,310 @@
+{
+  "label": "5 dez 2026",
+  "updated": "5 dez 2026, 01:04",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": 0,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+90",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 90,
+    "neu": 10,
+    "neg": 0,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    24,
+    10,
+    13,
+    10,
+    10,
+    10
+  ],
+  "stack": [
+    [
+      60,
+      30,
+      10
+    ],
+    [
+      50,
+      33,
+      17
+    ],
+    [
+      100,
+      0,
+      0
+    ],
+    [
+      92,
+      8,
+      0
+    ],
+    [
+      90,
+      10,
+      0
+    ],
+    [
+      90,
+      10,
+      0
+    ],
+    [
+      90,
+      10,
+      0
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 90,
+        "n": 0,
+        "g": 10
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diaro Da Manha",
+          "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio"
+        }
+      ]
+    },
+    {
+      "t": "‘Harry Potter’ da HBO ganha horário de estreia e revela calendário de episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-da-hbo-ganha-horario-de-estreia-e-revela-calendario-de-episodios/"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter terá personagem excluído de todos os filmes",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-tera-personagem-excluido-de-todos-os-filmes"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "IGN Brasil",
+          "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026"
+        }
+      ]
+    },
+    {
+      "t": "O personagem de \"Harry Potter\" que ficou de fora dos filmes e estará na série",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Diaro Da Manha",
+      "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
+      "title": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+      "cat": "pos",
+      "time": "3 dez, 14:54",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio",
+      "title": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
+      "cat": "neu",
+      "time": "3 dez, 13:20",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-da-hbo-ganha-horario-de-estreia-e-revela-calendario-de-episodios/",
+      "title": "‘Harry Potter’ da HBO ganha horário de estreia e revela calendário de episódios",
+      "cat": "pos",
+      "time": "2 dez, 15:15",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-tera-personagem-excluido-de-todos-os-filmes",
+      "title": "Nova série de Harry Potter terá personagem excluído de todos os filmes",
+      "cat": "nos",
+      "time": "2 dez, 13:01",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "IGN Brasil",
+      "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026",
+      "title": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
+      "cat": "pos",
+      "time": "2 dez, 12:33",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/",
+      "title": "O personagem de \"Harry Potter\" que ficou de fora dos filmes e estará na série",
+      "cat": "nos",
+      "time": "2 dez, 11:02",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/hbo-max-anuncia-estreias-dezembro-serie-harry-potter-e-mais",
+      "title": "HBO Max anuncia estreias de dezembro com série de Harry Potter e mais",
+      "cat": "pos",
+      "time": "1 dez, 23:22",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "DCI",
+      "u": "https://www.dci.com.br/dci-mais/cinema-e-tv/lancamentos-da-hbo-max-dezembro-de-2026-veja-harry-potter-filmes-e-series/",
+      "title": "Lançamentos da HBO Max dezembro de 2026: veja Harry Potter, filmes e séries",
+      "cat": "nos",
+      "time": "1 dez, 22:36",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 90,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
