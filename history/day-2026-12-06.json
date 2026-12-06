@@ -1,16 +1,16 @@
 {
   "label": "6 dez 2026",
-  "updated": "6 dez 2026, 09:54",
+  "updated": "6 dez 2026, 18:05",
   "kpi": {
     "mentions": {
-      "v": "18 matérias",
-      "d": 4,
+      "v": "10 matérias",
+      "d": -8,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+84",
+      "v": "+80",
       "suf": "/100",
-      "d": 0,
+      "d": -4,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 83,
-    "neu": 17,
+    "pos": 80,
+    "neu": 20,
     "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     10,
     10,
-    10,
     15,
     10,
     14,
-    18
+    18,
+    10
   ],
   "stack": [
-    [
-      90,
-      10,
-      0
-    ],
     [
       90,
       10,
@@ -76,22 +71,43 @@
       83,
       17,
       0
+    ],
+    [
+      80,
+      20,
+      0
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 18,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 83,
+        "p": 80,
         "n": 0,
-        "g": 17
+        "g": 20
       }
     }
   ],
   "narratives": [
+    {
+      "t": "De tochas olímpicas a Harry Potter: série da HBO revela o universo dos colecionadores",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7547811-de-tochas-olimpicas-a-harry-potter-serie-da-hbo-revela-o-universo-dos-colecionadores.html"
+        }
+      ]
+    },
     {
       "t": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-tera-personagem-excluido-de-todos-os-filmes"
         }
       ]
-    },
-    {
-      "t": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "IGN Brasil",
-          "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7547811-de-tochas-olimpicas-a-harry-potter-serie-da-hbo-revela-o-universo-dos-colecionadores.html",
+      "title": "De tochas olímpicas a Harry Potter: série da HBO revela o universo dos colecionadores",
+      "cat": "pos",
+      "time": "6 dez, 07:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Notícias da TV",
       "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355",
@@ -245,14 +253,6 @@
       "cat": "nos",
       "time": "2 dez, 11:02",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/hbo-max-anuncia-estreias-dezembro-serie-harry-potter-e-mais",
-      "title": "HBO Max anuncia estreias de dezembro com série de Harry Potter e mais",
-      "cat": "pos",
-      "time": "1 dez, 23:22",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 18,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 84,
+    "net": 80,
     "buzz": 100,
-    "news_count": 18,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
