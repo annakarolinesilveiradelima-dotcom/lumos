@@ -1,16 +1,16 @@
 {
   "label": "7 dez 2026",
-  "updated": "7 dez 2026, 00:00",
+  "updated": "7 dez 2026, 10:03",
   "kpi": {
     "mentions": {
-      "v": "23 matérias",
-      "d": 13,
+      "v": "19 matérias",
+      "d": -4,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+84",
+      "v": "+68",
       "suf": "/100",
-      "d": 4,
+      "d": -16,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,27 +27,22 @@
     }
   },
   "senti": {
-    "pos": 83,
-    "neu": 17,
+    "pos": 67,
+    "neu": 33,
     "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     15,
     10,
     14,
     18,
     10,
-    23
+    23,
+    19
   ],
   "stack": [
     [
-      90,
-      10,
-      0
-    ],
-    [
       83,
       17,
       0
@@ -75,23 +70,60 @@
     [
       83,
       17,
+      0
+    ],
+    [
+      67,
+      33,
       0
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 23,
+      "vol": 19,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 83,
+        "p": 67,
         "n": 0,
-        "g": 17
+        "g": 33
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Série de Harry Potter exibe trailer final na CCXP com passagens marcantes do livro",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Notícias da TV",
+          "u": "https://noticiasdatv.uol.com.br/noticia/series/serie-de-harry-potter-exibe-trailer-final-na-ccxp-com-passagens-marcantes-do-livro-160466"
+        }
+      ]
+    },
+    {
+      "t": "CCXP chega ao fim com trailer de 'Harry Potter' e memes de 'Avenida Brasil'",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7550079-ccxp-chega-ao-fim-com-trailer-de-harry-potter-e-memes-de-avenida-brasil.html"
+        }
+      ]
+    },
     {
       "t": "De tochas olímpicas a Harry Potter: série da HBO revela o universo dos colecionadores",
       "vol": 1,
@@ -125,6 +157,22 @@
       ]
     },
     {
+      "t": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diaro Da Manha",
+          "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/"
+        }
+      ]
+    },
+    {
       "t": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
       "vol": 1,
       "senti": "neu",
@@ -139,57 +187,25 @@
           "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio"
         }
       ]
-    },
-    {
-      "t": "‘Harry Potter’ da HBO ganha horário de estreia e revela calendário de episódios",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-da-hbo-ganha-horario-de-estreia-e-revela-calendario-de-episodios/"
-        }
-      ]
-    },
-    {
-      "t": "Nova série de Harry Potter terá personagem excluído de todos os filmes",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Metrópoles",
-          "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-tera-personagem-excluido-de-todos-os-filmes"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "IGN Brasil",
-          "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Notícias da TV",
+      "u": "https://noticiasdatv.uol.com.br/noticia/series/serie-de-harry-potter-exibe-trailer-final-na-ccxp-com-passagens-marcantes-do-livro-160466",
+      "title": "Série de Harry Potter exibe trailer final na CCXP com passagens marcantes do livro",
+      "cat": "neu",
+      "time": "6 dez, 23:26",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7550079-ccxp-chega-ao-fim-com-trailer-de-harry-potter-e-memes-de-avenida-brasil.html",
+      "title": "CCXP chega ao fim com trailer de 'Harry Potter' e memes de 'Avenida Brasil'",
+      "cat": "neu",
+      "time": "6 dez, 22:51",
+      "scope": "Portal BR"
+    },
     {
       "o": "Correio Braziliense",
       "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7547811-de-tochas-olimpicas-a-harry-potter-serie-da-hbo-revela-o-universo-dos-colecionadores.html",
@@ -204,6 +220,14 @@
       "title": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
       "cat": "neu",
       "time": "4 dez, 17:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diaro Da Manha",
+      "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
+      "title": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
+      "cat": "pos",
+      "time": "3 dez, 14:54",
       "scope": "Portal BR"
     },
     {
@@ -228,30 +252,6 @@
       "title": "Nova série de Harry Potter terá personagem excluído de todos os filmes",
       "cat": "nos",
       "time": "2 dez, 13:01",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "IGN Brasil",
-      "u": "https://br.ign.com/harry-potter-the-series/158144/harry-potter-e-a-pedra-filosofal-e-mais-todas-as-estreias-da-hbo-max-em-dezembro-de-2026",
-      "title": "Harry Potter e a Pedra Filosofal e mais: todas as estreias da HBO Max em dezembro de 2026",
-      "cat": "pos",
-      "time": "2 dez, 12:33",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Diário do Centro do Mundo",
-      "u": "https://www.diariodocentrodomundo.com.br/essencial/pirraca-o-personagem-de-harry-potter-que-ficou-de-fora-dos-filmes-e-estara-na-serie/",
-      "title": "O personagem de \"Harry Potter\" que ficou de fora dos filmes e estará na série",
-      "cat": "nos",
-      "time": "2 dez, 11:02",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/hbo-max-anuncia-estreias-dezembro-serie-harry-potter-e-mais",
-      "title": "HBO Max anuncia estreias de dezembro com série de Harry Potter e mais",
-      "cat": "pos",
-      "time": "1 dez, 23:22",
       "scope": "Portal BR"
     }
   ],
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 23,
+    "base_count": 19,
     "unit": "matérias",
-    "net": 84,
+    "net": 68,
     "buzz": 100,
-    "news_count": 23,
+    "news_count": 19,
     "social_mentions": 0
   }
 }
