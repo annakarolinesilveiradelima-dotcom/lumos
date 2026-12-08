@@ -1,16 +1,16 @@
 {
   "label": "8 dez 2026",
-  "updated": "8 dez 2026, 00:21",
+  "updated": "8 dez 2026, 12:12",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
-      "d": -9,
+      "d": 0,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+50",
+      "v": "+30",
       "suf": "/100",
-      "d": -18,
+      "d": -20,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "98",
+      "v": "92",
       "suf": "/100",
-      "d": -2,
+      "d": -6,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 50,
+    "pos": 40,
     "neu": 50,
-    "neg": 0,
+    "neg": 10,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     14,
     18,
     10,
     23,
     19,
+    10,
     10
   ],
   "stack": [
-    [
-      80,
-      20,
-      0
-    ],
     [
       83,
       17,
@@ -76,6 +71,11 @@
       50,
       50,
       0
+    ],
+    [
+      40,
+      50,
+      10
     ]
   ],
   "platforms": [
@@ -85,13 +85,77 @@
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 50,
-        "n": 0,
+        "p": 40,
+        "n": 10,
         "g": 50
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Harry Potter: HBO revela o que procura em novo Voldemort",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort"
+        }
+      ]
+    },
+    {
+      "t": "responsável diz que série da HBO será inclusiva",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "UOL",
+          "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm"
+        }
+      ]
+    },
+    {
+      "t": "Série de Harry Potter começará diferente de livro e filme. Saiba como será",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-comecara-diferente-de-livro-e-filme-saiba-como-sera"
+        }
+      ]
+    },
+    {
+      "t": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7550494-vale-assistir-ao-novo-harry-potter-diretora-explica-as-3-maiores-diferencas-entre-os-filmes-e-a-serie-de-tv.html"
+        }
+      ]
+    },
     {
       "t": "Elenco de Harry Potter comenta expectativas e desafios da adaptação da HBO Max",
       "vol": 1,
@@ -123,73 +187,41 @@
           "u": "https://www.cnnbrasil.com.br/pop/streaming/ccxp-26-serie-de-harry-potter-tera-cenas-ineditas-que-nao-estao-no-livro/"
         }
       ]
-    },
-    {
-      "t": "Série de Harry Potter exibe trailer final na CCXP com passagens marcantes do livro",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Notícias da TV",
-          "u": "https://noticiasdatv.uol.com.br/noticia/series/serie-de-harry-potter-exibe-trailer-final-na-ccxp-com-passagens-marcantes-do-livro-160466"
-        }
-      ]
-    },
-    {
-      "t": "CCXP chega ao fim com trailer de 'Harry Potter' e memes de 'Avenida Brasil'",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Estado de Minas",
-          "u": "https://www.em.com.br/cultura/2026/12/7550079-ccxp-chega-ao-fim-com-trailer-de-harry-potter-e-memes-de-avenida-brasil.html"
-        }
-      ]
-    },
-    {
-      "t": "De tochas olímpicas a Harry Potter: série da HBO revela o universo dos colecionadores",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Correio Braziliense",
-          "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7547811-de-tochas-olimpicas-a-harry-potter-serie-da-hbo-revela-o-universo-dos-colecionadores.html"
-        }
-      ]
-    },
-    {
-      "t": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Notícias da TV",
-          "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort",
+      "title": "Harry Potter: HBO revela o que procura em novo Voldemort",
+      "cat": "pos",
+      "time": "7 dez, 18:26",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm",
+      "title": "responsável diz que série da HBO será inclusiva",
+      "cat": "neg",
+      "time": "7 dez, 17:41",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-comecara-diferente-de-livro-e-filme-saiba-como-sera",
+      "title": "Série de Harry Potter começará diferente de livro e filme. Saiba como será",
+      "cat": "neu",
+      "time": "7 dez, 16:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7550494-vale-assistir-ao-novo-harry-potter-diretora-explica-as-3-maiores-diferencas-entre-os-filmes-e-a-serie-de-tv.html",
+      "title": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
+      "cat": "nos",
+      "time": "7 dez, 15:51",
+      "scope": "Portal BR"
+    },
     {
       "o": "Correio Braziliense",
       "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7550143-elenco-de-harry-potter-comenta-expectativas-e-desafios-da-adaptacao-da-hbo-max.html",
@@ -221,42 +253,16 @@
       "cat": "neu",
       "time": "6 dez, 22:51",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Correio Braziliense",
-      "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7547811-de-tochas-olimpicas-a-harry-potter-serie-da-hbo-revela-o-universo-dos-colecionadores.html",
-      "title": "De tochas olímpicas a Harry Potter: série da HBO revela o universo dos colecionadores",
-      "cat": "pos",
-      "time": "6 dez, 07:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Notícias da TV",
-      "u": "https://noticiasdatv.uol.com.br/noticia/televisao/programa-de-abravanel-sobre-fanaticos-vira-vitrine-inesperada-para-a-propria-hbo-max-160355",
-      "title": "Programa de Abravanel sobre fanáticos vira vitrine inesperada para a própria HBO Max",
-      "cat": "neu",
-      "time": "4 dez, 17:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Diaro Da Manha",
-      "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-ganha-data-e-horario-para-estreia-dos-primeiros-episodios/",
-      "title": "Série de Harry Potter ganha data e horário para estreia dos primeiros episódios",
-      "cat": "pos",
-      "time": "3 dez, 14:54",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-serie-bandeira-orgulho-trans-escritorio",
-      "title": "Harry Potter | Equipe da série da HBO coloca bandeira do orgulho trans em escritório de produção",
-      "cat": "neu",
-      "time": "3 dez, 13:20",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
   "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    },
     {
       "t": "Sensibilidade em torno de elenco",
       "sev": "mid",
@@ -302,8 +308,8 @@
   "_raw": {
     "base_count": 10,
     "unit": "matérias",
-    "net": 50,
-    "buzz": 98,
+    "net": 30,
+    "buzz": 92,
     "news_count": 10,
     "social_mentions": 0
   }
