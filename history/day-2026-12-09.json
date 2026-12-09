@@ -1,0 +1,310 @@
+{
+  "label": "9 dez 2026",
+  "updated": "9 dez 2026, 11:19",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": -4,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+60",
+      "suf": "/100",
+      "d": 26,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 6,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 70,
+    "neu": 20,
+    "neg": 10,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    23,
+    19,
+    10,
+    10,
+    14,
+    10
+  ],
+  "stack": [
+    [
+      80,
+      20,
+      0
+    ],
+    [
+      83,
+      17,
+      0
+    ],
+    [
+      67,
+      33,
+      0
+    ],
+    [
+      50,
+      50,
+      0
+    ],
+    [
+      40,
+      50,
+      10
+    ],
+    [
+      42,
+      50,
+      8
+    ],
+    [
+      70,
+      20,
+      10
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 70,
+        "n": 10,
+        "g": 20
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Do Povo",
+          "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter ganha trailer emocionante; veja",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html"
+        }
+      ]
+    },
+    {
+      "t": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O GLOBO",
+          "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml"
+        }
+      ]
+    },
+    {
+      "t": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Olhar Digital",
+          "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter: HBO revela o que procura em novo Voldemort",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort"
+        }
+      ]
+    },
+    {
+      "t": "responsável diz que série da HBO será inclusiva",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "UOL",
+          "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Correio Do Povo",
+      "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581",
+      "title": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
+      "cat": "pos",
+      "time": "9 dez, 00:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html",
+      "title": "Nova série de Harry Potter ganha trailer emocionante; veja",
+      "cat": "nos",
+      "time": "8 dez, 19:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O GLOBO",
+      "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml",
+      "title": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
+      "cat": "pos",
+      "time": "8 dez, 18:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/",
+      "title": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
+      "cat": "pos",
+      "time": "8 dez, 16:42",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort",
+      "title": "Harry Potter: HBO revela o que procura em novo Voldemort",
+      "cat": "pos",
+      "time": "7 dez, 18:26",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm",
+      "title": "responsável diz que série da HBO será inclusiva",
+      "cat": "neg",
+      "time": "7 dez, 17:41",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-comecara-diferente-de-livro-e-filme-saiba-como-sera",
+      "title": "Série de Harry Potter começará diferente de livro e filme. Saiba como será",
+      "cat": "neu",
+      "time": "7 dez, 16:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7550494-vale-assistir-ao-novo-harry-potter-diretora-explica-as-3-maiores-diferencas-entre-os-filmes-e-a-serie-de-tv.html",
+      "title": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
+      "cat": "nos",
+      "time": "7 dez, 15:51",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 60,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
