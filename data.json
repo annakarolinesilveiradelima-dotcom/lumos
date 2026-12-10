@@ -1,5 +1,5 @@
 {
-  "generated_at": "9 dez 2026, 11:19",
+  "generated_at": "10 dez 2026, 02:29",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -10,18 +10,18 @@
       "topSub": "Daily Intelligence · mercado brasileiro",
       "days": {
         "d0": {
-          "label": "9 dez 2026",
-          "updated": "9 dez 2026, 11:19",
+          "label": "10 dez 2026",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
-              "v": "10 matérias",
-              "d": -4,
+              "v": "12 matérias",
+              "d": 2,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
               "v": "+60",
               "suf": "/100",
-              "d": 26,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "100",
               "suf": "/100",
-              "d": 6,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 70,
-            "neu": 20,
-            "neg": 10,
+            "pos": 67,
+            "neu": 25,
+            "neg": 8,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            10,
             23,
             19,
             10,
             10,
             14,
-            10
+            10,
+            12
           ],
           "stack": [
-            [
-              80,
-              20,
-              0
-            ],
             [
               83,
               17,
@@ -87,22 +82,43 @@
               70,
               20,
               10
+            ],
+            [
+              67,
+              25,
+              8
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 10,
+              "vol": 12,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 70,
-                "n": 10,
-                "g": 20
+                "p": 67,
+                "n": 8,
+                "g": 25
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Messi encontra Harry Potter em comercial da HBO; assista",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "O Tempo",
+                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista"
+                }
+              ]
+            },
             {
               "t": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
               "vol": 1,
@@ -182,25 +198,17 @@
                   "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort"
                 }
               ]
-            },
-            {
-              "t": "responsável diz que série da HBO será inclusiva",
-              "vol": 1,
-              "senti": "neg",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "UOL",
-                  "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "O Tempo",
+              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista",
+              "title": "Messi encontra Harry Potter em comercial da HBO; assista",
+              "cat": "pos",
+              "time": "9 dez, 17:24",
+              "scope": "Portal BR"
+            },
             {
               "o": "Correio Do Povo",
               "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581",
@@ -256,23 +264,15 @@
               "cat": "neu",
               "time": "7 dez, 16:00",
               "scope": "Portal BR"
-            },
-            {
-              "o": "Correio Braziliense",
-              "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7550494-vale-assistir-ao-novo-harry-potter-diretora-explica-as-3-maiores-diferencas-entre-os-filmes-e-a-serie-de-tv.html",
-              "title": "Vale assistir ao novo 'Harry Potter'? Diretora explica as 3 maiores diferenças entre os filmes e a série de TV",
-              "cat": "nos",
-              "time": "7 dez, 15:51",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
           "risks": [
             {
-              "t": "Comparação com os filmes originais",
-              "sev": "mid",
-              "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
-              "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+              "t": "Risco baixo na cobertura editorial",
+              "sev": "low",
+              "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+              "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
             }
           ],
           "heroOpp": {
@@ -285,7 +285,7 @@
               ],
               [
                 "Matérias",
-                "10"
+                "12"
               ],
               [
                 "Social",
@@ -314,11 +314,11 @@
       },
       "weeks": {
         "w0": {
-          "label": "9–9 dez 2026",
-          "updated": "9 dez 2026, 11:19",
+          "label": "9–10 dez 2026",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
-              "v": "1 matéria",
+              "v": "2 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
@@ -335,7 +335,7 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "78",
+              "v": "86",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
@@ -348,13 +348,13 @@
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
           ],
           "stack": [
             [
@@ -396,7 +396,7 @@
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 1,
+              "vol": 2,
               "senti": "pos",
               "ang": -90,
               "s": {
@@ -422,6 +422,22 @@
                   "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581"
                 }
               ]
+            },
+            {
+              "t": "Messi encontra Harry Potter em comercial da HBO; assista",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "O Tempo",
+                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -431,6 +447,14 @@
               "title": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
               "cat": "pos",
               "time": "9 dez, 00:00",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "O Tempo",
+              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista",
+              "title": "Messi encontra Harry Potter em comercial da HBO; assista",
+              "cat": "pos",
+              "time": "9 dez, 17:24",
               "scope": "Portal BR"
             }
           ],
@@ -445,11 +469,11 @@
           ],
           "heroOpp": {
             "title": "Leitura semanal desde o teaser",
-            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 9–9 dez 2026.",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 9–10 dez 2026.",
             "facts": [
               [
                 "Janela",
-                "9–9 dez 2026"
+                "9–10 dez 2026"
               ],
               [
                 "Marco",
@@ -457,7 +481,7 @@
               ],
               [
                 "Matérias",
-                "1"
+                "2"
               ],
               [
                 "Dados fictícios",
@@ -481,7 +505,7 @@
         },
         "w-1": {
           "label": "2–8 dez 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -789,7 +813,7 @@
         },
         "w-2": {
           "label": "25 nov–1 dez 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1091,7 +1115,7 @@
         },
         "w-3": {
           "label": "18–24 nov 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1305,7 +1329,7 @@
         },
         "w-4": {
           "label": "11–17 nov 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1607,7 +1631,7 @@
         },
         "w-5": {
           "label": "4–10 nov 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -1875,7 +1899,7 @@
         },
         "w-6": {
           "label": "28 out–3 nov 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2177,7 +2201,7 @@
         },
         "w-7": {
           "label": "21–27 out 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2367,7 +2391,7 @@
         },
         "w-8": {
           "label": "14–20 out 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2502,7 +2526,7 @@
         },
         "w-9": {
           "label": "7–13 out 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2668,7 +2692,7 @@
         },
         "w-10": {
           "label": "30 set–6 out 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2858,7 +2882,7 @@
         },
         "w-11": {
           "label": "23–29 set 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2993,7 +3017,7 @@
         },
         "w-12": {
           "label": "16–22 set 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3207,7 +3231,7 @@
         },
         "w-13": {
           "label": "9–15 set 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3475,7 +3499,7 @@
         },
         "w-14": {
           "label": "2–8 set 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -3783,7 +3807,7 @@
         },
         "w-15": {
           "label": "26 ago–1 set 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4045,7 +4069,7 @@
         },
         "w-16": {
           "label": "19–25 ago 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4259,7 +4283,7 @@
         },
         "w-17": {
           "label": "12–18 ago 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4473,7 +4497,7 @@
         },
         "w-18": {
           "label": "5–11 ago 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4663,7 +4687,7 @@
         },
         "w-19": {
           "label": "29 jul–4 ago 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -4798,7 +4822,7 @@
         },
         "w-20": {
           "label": "22–28 jul 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5018,7 +5042,7 @@
         },
         "w-21": {
           "label": "15–21 jul 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5208,7 +5232,7 @@
         },
         "w-22": {
           "label": "8–14 jul 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5374,7 +5398,7 @@
         },
         "w-23": {
           "label": "1–7 jul 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5540,7 +5564,7 @@
         },
         "w-24": {
           "label": "24–30 jun 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5675,7 +5699,7 @@
         },
         "w-25": {
           "label": "17–23 jun 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5810,7 +5834,7 @@
         },
         "w-26": {
           "label": "10–16 jun 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6006,7 +6030,7 @@
         },
         "w-27": {
           "label": "3–9 jun 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6141,7 +6165,7 @@
         },
         "w-28": {
           "label": "27 mai–2 jun 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6276,7 +6300,7 @@
         },
         "w-29": {
           "label": "20–26 mai 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6411,7 +6435,7 @@
         },
         "w-30": {
           "label": "13–19 mai 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6546,7 +6570,7 @@
         },
         "w-31": {
           "label": "6–12 mai 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6681,7 +6705,7 @@
         },
         "w-32": {
           "label": "29 abr–5 mai 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6816,7 +6840,7 @@
         },
         "w-33": {
           "label": "22–28 abr 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6951,7 +6975,7 @@
         },
         "w-34": {
           "label": "15–21 abr 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7086,7 +7110,7 @@
         },
         "w-35": {
           "label": "8–14 abr 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7221,7 +7245,7 @@
         },
         "w-36": {
           "label": "1–7 abr 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7356,7 +7380,7 @@
         },
         "w-37": {
           "label": "25–31 mar 2026",
-          "updated": "9 dez 2026, 11:19",
+          "updated": "10 dez 2026, 02:29",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
