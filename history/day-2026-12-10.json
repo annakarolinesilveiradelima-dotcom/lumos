@@ -1,16 +1,16 @@
 {
   "label": "10 dez 2026",
-  "updated": "10 dez 2026, 02:29",
+  "updated": "10 dez 2026, 18:59",
   "kpi": {
     "mentions": {
-      "v": "12 matérias",
-      "d": 2,
+      "v": "10 matérias",
+      "d": -2,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+60",
+      "v": "+70",
       "suf": "/100",
-      "d": 0,
+      "d": 10,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 67,
-    "neu": 25,
-    "neg": 8,
+    "pos": 80,
+    "neu": 10,
+    "neg": 10,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    23,
     19,
     10,
     10,
     14,
     10,
-    12
+    12,
+    10
   ],
   "stack": [
-    [
-      83,
-      17,
-      0
-    ],
     [
       67,
       33,
@@ -76,22 +71,43 @@
       67,
       25,
       8
+    ],
+    [
+      80,
+      10,
+      10
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 12,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 67,
-        "n": 8,
-        "g": 25
+        "p": 80,
+        "n": 10,
+        "g": 10
       }
     }
   ],
   "narratives": [
+    {
+      "t": "HBO divulga trailer oficial da nova série de Harry Potter",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Portal Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/"
+        }
+      ]
+    },
     {
       "t": "Messi encontra Harry Potter em comercial da HBO; assista",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/"
         }
       ]
-    },
-    {
-      "t": "Harry Potter: HBO revela o que procura em novo Voldemort",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Metrópoles",
-          "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Portal Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/",
+      "title": "HBO divulga trailer oficial da nova série de Harry Potter",
+      "cat": "pos",
+      "time": "9 dez, 19:52",
+      "scope": "Portal BR"
+    },
     {
       "o": "O Tempo",
       "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista",
@@ -245,14 +253,6 @@
       "cat": "neg",
       "time": "7 dez, 17:41",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-comecara-diferente-de-livro-e-filme-saiba-como-sera",
-      "title": "Série de Harry Potter começará diferente de livro e filme. Saiba como será",
-      "cat": "neu",
-      "time": "7 dez, 16:00",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 12,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 60,
+    "net": 70,
     "buzz": 100,
-    "news_count": 12,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
