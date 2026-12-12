@@ -1,6 +1,6 @@
 {
   "label": "12 dez 2026",
-  "updated": "12 dez 2026, 02:12",
+  "updated": "12 dez 2026, 18:38",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
@@ -8,9 +8,9 @@
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+70",
+      "v": "+50",
       "suf": "/100",
-      "d": 0,
+      "d": -20,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "100",
+      "v": "98",
       "suf": "/100",
-      "d": 0,
+      "d": -2,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 80,
+    "pos": 70,
     "neu": 10,
-    "neg": 10,
+    "neg": 20,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     14,
     10,
     12,
     10,
     10,
+    10,
     10
   ],
   "stack": [
-    [
-      40,
-      50,
-      10
-    ],
     [
       42,
       50,
@@ -76,6 +71,11 @@
       80,
       10,
       10
+    ],
+    [
+      70,
+      10,
+      20
     ]
   ],
   "platforms": [
@@ -85,13 +85,29 @@
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 10,
+        "p": 70,
+        "n": 20,
         "g": 10
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O GLOBO",
+          "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml"
+        }
+      ]
+    },
     {
       "t": "HBO divulga trailer oficial da nova série de Harry Potter",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml"
         }
       ]
-    },
-    {
-      "t": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Olhar Digital",
-          "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "O GLOBO",
+      "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml",
+      "title": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
+      "cat": "neg",
+      "time": "11 dez, 19:55",
+      "scope": "Portal BR"
+    },
     {
       "o": "Portal Mix Vale",
       "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/",
@@ -245,14 +253,6 @@
       "cat": "pos",
       "time": "7 dez, 18:26",
       "scope": "Portal BR"
-    },
-    {
-      "o": "UOL",
-      "u": "https://www.uol.com.br/splash/noticias/2026/12/07/serie-de-harry-potter-sera-para-todos-diz-responsavel.ghtm",
-      "title": "responsável diz que série da HBO será inclusiva",
-      "cat": "neg",
-      "time": "7 dez, 17:41",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -302,8 +302,8 @@
   "_raw": {
     "base_count": 10,
     "unit": "matérias",
-    "net": 70,
-    "buzz": 100,
+    "net": 50,
+    "buzz": 98,
     "news_count": 10,
     "social_mentions": 0
   }
