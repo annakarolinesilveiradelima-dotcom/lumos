@@ -1,5 +1,5 @@
 {
-  "generated_at": "12 dez 2026, 18:38",
+  "generated_at": "13 dez 2026, 06:26",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -10,8 +10,8 @@
       "topSub": "Daily Intelligence · mercado brasileiro",
       "days": {
         "d0": {
-          "label": "12 dez 2026",
-          "updated": "12 dez 2026, 18:38",
+          "label": "13 dez 2026",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "10 matérias",
@@ -19,9 +19,9 @@
               "sub": "cobertura real coletada"
             },
             "sentiment": {
-              "v": "+50",
+              "v": "+60",
               "suf": "/100",
-              "d": -20,
+              "d": 10,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -31,33 +31,28 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "98",
+              "v": "100",
               "suf": "/100",
-              "d": -2,
+              "d": 2,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 70,
-            "neu": 10,
+            "pos": 80,
+            "neu": 0,
             "neg": 20,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            14,
             10,
             12,
+            10,
             10,
             10,
             10,
             10
           ],
           "stack": [
-            [
-              42,
-              50,
-              8
-            ],
             [
               70,
               20,
@@ -87,6 +82,11 @@
               70,
               10,
               20
+            ],
+            [
+              80,
+              0,
+              20
             ]
           ],
           "platforms": [
@@ -96,13 +96,29 @@
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 70,
+                "p": 80,
                 "n": 20,
-                "g": 10
+                "g": 0
               }
             }
           ],
           "narratives": [
+            {
+              "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Folha De Boa Vista",
+                  "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/"
+                }
+              ]
+            },
             {
               "t": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
               "vol": 1,
@@ -182,25 +198,17 @@
                   "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html"
                 }
               ]
-            },
-            {
-              "t": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "O GLOBO",
-                  "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Folha De Boa Vista",
+              "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/",
+              "title": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+              "cat": "nos",
+              "time": "12 dez, 17:00",
+              "scope": "Portal BR"
+            },
             {
               "o": "O GLOBO",
               "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml",
@@ -256,14 +264,6 @@
               "cat": "pos",
               "time": "8 dez, 16:42",
               "scope": "Portal BR"
-            },
-            {
-              "o": "Metrópoles",
-              "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-hbo-revela-o-que-procura-em-novo-voldemort",
-              "title": "Harry Potter: HBO revela o que procura em novo Voldemort",
-              "cat": "pos",
-              "time": "7 dez, 18:26",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -314,16 +314,16 @@
       },
       "weeks": {
         "w0": {
-          "label": "9–12 dez 2026",
-          "updated": "12 dez 2026, 18:38",
+          "label": "9–13 dez 2026",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
-              "v": "4 matérias",
+              "v": "5 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+50",
+              "v": "+60",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -335,73 +335,73 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "77",
+              "v": "90",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
             }
           },
           "senti": {
-            "pos": 75,
+            "pos": 80,
             "neu": 0,
-            "neg": 25,
+            "neg": 20,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            4,
-            4,
-            4,
-            4,
-            4,
-            4,
-            4
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
           ],
           "stack": [
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ],
             [
-              75,
+              80,
               0,
-              25
+              20
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 4,
+              "vol": 5,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 75,
-                "n": 25,
+                "p": 80,
+                "n": 20,
                 "g": 0
               }
             }
@@ -470,6 +470,22 @@
                   "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml"
                 }
               ]
+            },
+            {
+              "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Folha De Boa Vista",
+                  "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -504,6 +520,14 @@
               "cat": "neg",
               "time": "11 dez, 19:55",
               "scope": "Portal BR"
+            },
+            {
+              "o": "Folha De Boa Vista",
+              "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/",
+              "title": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+              "cat": "nos",
+              "time": "12 dez, 17:00",
+              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -517,11 +541,11 @@
           ],
           "heroOpp": {
             "title": "Leitura semanal desde o teaser",
-            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 9–12 dez 2026.",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 9–13 dez 2026.",
             "facts": [
               [
                 "Janela",
-                "9–12 dez 2026"
+                "9–13 dez 2026"
               ],
               [
                 "Marco",
@@ -529,7 +553,7 @@
               ],
               [
                 "Matérias",
-                "4"
+                "5"
               ],
               [
                 "Dados fictícios",
@@ -553,7 +577,7 @@
         },
         "w-1": {
           "label": "2–8 dez 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -861,7 +885,7 @@
         },
         "w-2": {
           "label": "25 nov–1 dez 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1163,7 +1187,7 @@
         },
         "w-3": {
           "label": "18–24 nov 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1377,7 +1401,7 @@
         },
         "w-4": {
           "label": "11–17 nov 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1679,7 +1703,7 @@
         },
         "w-5": {
           "label": "4–10 nov 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -1947,7 +1971,7 @@
         },
         "w-6": {
           "label": "28 out–3 nov 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2249,7 +2273,7 @@
         },
         "w-7": {
           "label": "21–27 out 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2439,7 +2463,7 @@
         },
         "w-8": {
           "label": "14–20 out 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2574,7 +2598,7 @@
         },
         "w-9": {
           "label": "7–13 out 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2740,7 +2764,7 @@
         },
         "w-10": {
           "label": "30 set–6 out 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2930,7 +2954,7 @@
         },
         "w-11": {
           "label": "23–29 set 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3065,7 +3089,7 @@
         },
         "w-12": {
           "label": "16–22 set 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3279,7 +3303,7 @@
         },
         "w-13": {
           "label": "9–15 set 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3547,7 +3571,7 @@
         },
         "w-14": {
           "label": "2–8 set 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -3855,7 +3879,7 @@
         },
         "w-15": {
           "label": "26 ago–1 set 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4117,7 +4141,7 @@
         },
         "w-16": {
           "label": "19–25 ago 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4331,7 +4355,7 @@
         },
         "w-17": {
           "label": "12–18 ago 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4545,7 +4569,7 @@
         },
         "w-18": {
           "label": "5–11 ago 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4735,7 +4759,7 @@
         },
         "w-19": {
           "label": "29 jul–4 ago 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -4870,7 +4894,7 @@
         },
         "w-20": {
           "label": "22–28 jul 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5090,7 +5114,7 @@
         },
         "w-21": {
           "label": "15–21 jul 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5280,7 +5304,7 @@
         },
         "w-22": {
           "label": "8–14 jul 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5446,7 +5470,7 @@
         },
         "w-23": {
           "label": "1–7 jul 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5612,7 +5636,7 @@
         },
         "w-24": {
           "label": "24–30 jun 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5747,7 +5771,7 @@
         },
         "w-25": {
           "label": "17–23 jun 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5882,7 +5906,7 @@
         },
         "w-26": {
           "label": "10–16 jun 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6078,7 +6102,7 @@
         },
         "w-27": {
           "label": "3–9 jun 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6213,7 +6237,7 @@
         },
         "w-28": {
           "label": "27 mai–2 jun 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6348,7 +6372,7 @@
         },
         "w-29": {
           "label": "20–26 mai 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6483,7 +6507,7 @@
         },
         "w-30": {
           "label": "13–19 mai 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6618,7 +6642,7 @@
         },
         "w-31": {
           "label": "6–12 mai 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6753,7 +6777,7 @@
         },
         "w-32": {
           "label": "29 abr–5 mai 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6888,7 +6912,7 @@
         },
         "w-33": {
           "label": "22–28 abr 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7023,7 +7047,7 @@
         },
         "w-34": {
           "label": "15–21 abr 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7158,7 +7182,7 @@
         },
         "w-35": {
           "label": "8–14 abr 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7293,7 +7317,7 @@
         },
         "w-36": {
           "label": "1–7 abr 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7428,7 +7452,7 @@
         },
         "w-37": {
           "label": "25–31 mar 2026",
-          "updated": "12 dez 2026, 18:38",
+          "updated": "13 dez 2026, 06:26",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
