@@ -1,0 +1,310 @@
+{
+  "label": "15 dez 2026",
+  "updated": "15 dez 2026, 10:10",
+  "kpi": {
+    "mentions": {
+      "v": "17 matérias",
+      "d": 6,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+50",
+      "suf": "/100",
+      "d": -6,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "98",
+      "suf": "/100",
+      "d": -1,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 75,
+    "neu": 0,
+    "neg": 25,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    10,
+    10,
+    10,
+    17,
+    11,
+    17
+  ],
+  "stack": [
+    [
+      80,
+      10,
+      10
+    ],
+    [
+      80,
+      10,
+      10
+    ],
+    [
+      70,
+      10,
+      20
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      67,
+      8,
+      25
+    ],
+    [
+      73,
+      9,
+      18
+    ],
+    [
+      75,
+      0,
+      25
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 17,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 75,
+        "n": 25,
+        "g": 0
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Folha De Boa Vista",
+          "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/"
+        }
+      ]
+    },
+    {
+      "t": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O GLOBO",
+          "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml"
+        }
+      ]
+    },
+    {
+      "t": "HBO divulga trailer oficial da nova série de Harry Potter",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Portal Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/"
+        }
+      ]
+    },
+    {
+      "t": "Messi encontra Harry Potter em comercial da HBO; assista",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista"
+        }
+      ]
+    },
+    {
+      "t": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Do Povo",
+          "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter ganha trailer emocionante; veja",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Folha De Boa Vista",
+      "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/",
+      "title": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
+      "cat": "nos",
+      "time": "12 dez, 17:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O GLOBO",
+      "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml",
+      "title": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
+      "cat": "neg",
+      "time": "11 dez, 19:55",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Portal Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/",
+      "title": "HBO divulga trailer oficial da nova série de Harry Potter",
+      "cat": "pos",
+      "time": "9 dez, 19:52",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista",
+      "title": "Messi encontra Harry Potter em comercial da HBO; assista",
+      "cat": "pos",
+      "time": "9 dez, 17:24",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Do Povo",
+      "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581",
+      "title": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
+      "cat": "pos",
+      "time": "9 dez, 00:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html",
+      "title": "Nova série de Harry Potter ganha trailer emocionante; veja",
+      "cat": "nos",
+      "time": "8 dez, 19:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O GLOBO",
+      "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml",
+      "title": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
+      "cat": "pos",
+      "time": "8 dez, 18:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/",
+      "title": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
+      "cat": "pos",
+      "time": "8 dez, 16:42",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Risco baixo na cobertura editorial",
+      "sev": "low",
+      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 17,
+    "unit": "matérias",
+    "net": 50,
+    "buzz": 98,
+    "news_count": 17,
+    "social_mentions": 0
+  }
+}
