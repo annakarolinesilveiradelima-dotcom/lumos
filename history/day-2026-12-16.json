@@ -1,16 +1,16 @@
 {
   "label": "16 dez 2026",
-  "updated": "16 dez 2026, 03:53",
+  "updated": "16 dez 2026, 14:47",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": -7,
+      "v": "17 matérias",
+      "d": 7,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+60",
+      "v": "+58",
       "suf": "/100",
-      "d": 10,
+      "d": -2,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,31 +22,26 @@
     "buzz": {
       "v": "100",
       "suf": "/100",
-      "d": 2,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 80,
-    "neu": 0,
-    "neg": 20,
+    "pos": 75,
+    "neu": 8,
+    "neg": 17,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     10,
     10,
-    10,
     17,
     11,
     17,
-    10
+    10,
+    17
   ],
   "stack": [
-    [
-      80,
-      10,
-      10
-    ],
     [
       70,
       10,
@@ -76,22 +71,75 @@
       80,
       0,
       20
+    ],
+    [
+      75,
+      8,
+      17
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 17,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 20,
-        "g": 0
+        "p": 75,
+        "n": 17,
+        "g": 8
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Notícias da TV",
+          "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950"
+        }
+      ]
+    },
+    {
+      "t": "como escolher sua casa de Hogwarts",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Canaltech",
+          "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+        }
+      ]
+    },
     {
       "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/"
         }
       ]
-    },
-    {
-      "t": "Messi encontra Harry Potter em comercial da HBO; assista",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Tempo",
-          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista"
-        }
-      ]
-    },
-    {
-      "t": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Correio Do Povo",
-          "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581"
-        }
-      ]
-    },
-    {
-      "t": "Nova série de Harry Potter ganha trailer emocionante; veja",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Estado de Minas",
-          "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Notícias da TV",
+      "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950",
+      "title": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+      "cat": "neu",
+      "time": "16 dez, 00:53",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira",
+      "title": "como escolher sua casa de Hogwarts",
+      "cat": "pos",
+      "time": "15 dez, 20:16",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Canaltech",
+      "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
+      "title": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
+      "cat": "pos",
+      "time": "15 dez, 19:35",
+      "scope": "Portal BR"
+    },
     {
       "o": "Folha De Boa Vista",
       "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/",
@@ -229,30 +253,6 @@
       "cat": "pos",
       "time": "9 dez, 00:00",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Estado de Minas",
-      "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html",
-      "title": "Nova série de Harry Potter ganha trailer emocionante; veja",
-      "cat": "nos",
-      "time": "8 dez, 19:30",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "O GLOBO",
-      "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml",
-      "title": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
-      "cat": "pos",
-      "time": "8 dez, 18:34",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Olhar Digital",
-      "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/",
-      "title": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
-      "cat": "pos",
-      "time": "8 dez, 16:42",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 17,
     "unit": "matérias",
-    "net": 60,
+    "net": 58,
     "buzz": 100,
-    "news_count": 10,
+    "news_count": 17,
     "social_mentions": 0
   }
 }

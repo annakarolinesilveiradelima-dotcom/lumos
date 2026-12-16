@@ -1,5 +1,5 @@
 {
-  "generated_at": "16 dez 2026, 03:53",
+  "generated_at": "16 dez 2026, 14:47",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,17 +11,17 @@
       "days": {
         "d0": {
           "label": "16 dez 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
-              "v": "10 matérias",
-              "d": -7,
+              "v": "17 matérias",
+              "d": 7,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
-              "v": "+60",
+              "v": "+58",
               "suf": "/100",
-              "d": 10,
+              "d": -2,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "100",
               "suf": "/100",
-              "d": 2,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 80,
-            "neu": 0,
-            "neg": 20,
+            "pos": 75,
+            "neu": 8,
+            "neg": 17,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
             10,
             10,
-            10,
             17,
             11,
             17,
-            10
+            10,
+            17
           ],
           "stack": [
-            [
-              80,
-              10,
-              10
-            ],
             [
               70,
               10,
@@ -87,22 +82,75 @@
               80,
               0,
               20
+            ],
+            [
+              75,
+              8,
+              17
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 10,
+              "vol": 17,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 80,
-                "n": 20,
-                "g": 0
+                "p": 75,
+                "n": 17,
+                "g": 8
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Notícias da TV",
+                  "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950"
+                }
+              ]
+            },
+            {
+              "t": "como escolher sua casa de Hogwarts",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "O Tempo",
+                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira"
+                }
+              ]
+            },
+            {
+              "t": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Canaltech",
+                  "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
+                }
+              ]
+            },
             {
               "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
               "vol": 1,
@@ -150,57 +198,33 @@
                   "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/"
                 }
               ]
-            },
-            {
-              "t": "Messi encontra Harry Potter em comercial da HBO; assista",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "O Tempo",
-                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista"
-                }
-              ]
-            },
-            {
-              "t": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Correio Do Povo",
-                  "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581"
-                }
-              ]
-            },
-            {
-              "t": "Nova série de Harry Potter ganha trailer emocionante; veja",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Estado de Minas",
-                  "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Notícias da TV",
+              "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950",
+              "title": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+              "cat": "neu",
+              "time": "16 dez, 00:53",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "O Tempo",
+              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira",
+              "title": "como escolher sua casa de Hogwarts",
+              "cat": "pos",
+              "time": "15 dez, 20:16",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Canaltech",
+              "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
+              "title": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
+              "cat": "pos",
+              "time": "15 dez, 19:35",
+              "scope": "Portal BR"
+            },
             {
               "o": "Folha De Boa Vista",
               "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/",
@@ -240,30 +264,6 @@
               "cat": "pos",
               "time": "9 dez, 00:00",
               "scope": "Portal BR"
-            },
-            {
-              "o": "Estado de Minas",
-              "u": "https://www.em.com.br/cultura/2026/12/7551216-nova-serie-de-harry-potter-ganha-trailer-emocionante-veja.html",
-              "title": "Nova série de Harry Potter ganha trailer emocionante; veja",
-              "cat": "nos",
-              "time": "8 dez, 19:30",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "O GLOBO",
-              "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/08/harry-potter-e-a-pedra-filosofal-confira-trailer-oficial-da-serie-que-estreia-no-dia-de-natal.ghtml",
-              "title": "'Harry Potter e a pedra filosofal': confira trailer oficial da série que estreia no dia de Natal",
-              "cat": "pos",
-              "time": "8 dez, 18:34",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Olhar Digital",
-              "u": "https://olhardigital.com.br/2026/12/08/cinema-e-streaming/novo-trailer-de-harry-potter-mostra-cenas-ineditas-assista/",
-              "title": "Novo trailer de Harry Potter mostra cenas inéditas; assista!",
-              "cat": "pos",
-              "time": "8 dez, 16:42",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -285,7 +285,7 @@
               ],
               [
                 "Matérias",
-                "10"
+                "12"
               ],
               [
                 "Social",
@@ -315,18 +315,18 @@
       "weeks": {
         "w0": {
           "label": "16–16 dez 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
-              "v": "0 matérias",
+              "v": "1 matéria",
               "d": 0,
-              "sub": "sem cobertura real nesta semana"
+              "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "—",
-              "suf": "",
+              "v": "+0",
+              "suf": "/100",
               "d": 0,
-              "sub": "sem base suficiente"
+              "sub": "índice semanal"
             },
             "sov": {
               "v": "—",
@@ -335,26 +335,26 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "0",
+              "v": "28",
               "suf": "/100",
               "d": 0,
-              "sub": "sem cobertura real"
+              "sub": "buzz semanal desde o teaser"
             }
           },
           "senti": {
             "pos": 0,
             "neu": 100,
             "neg": 0,
-            "tone": "Sem cobertura real coletada nesta semana"
+            "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
           ],
           "stack": [
             [
@@ -406,20 +406,46 @@
               }
             }
           ],
-          "narratives": [],
-          "coverage": [],
+          "narratives": [
+            {
+              "t": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Notícias da TV",
+                  "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950"
+                }
+              ]
+            }
+          ],
+          "coverage": [
+            {
+              "o": "Notícias da TV",
+              "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950",
+              "title": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
+              "cat": "neu",
+              "time": "16 dez, 00:53",
+              "scope": "Portal BR"
+            }
+          ],
           "creators": [],
           "risks": [
             {
-              "t": "Semana sem cobertura real",
+              "t": "Risco baixo na cobertura editorial",
               "sev": "low",
-              "d": "Não foram encontradas matérias reais para a janela 16–16 dez 2026.",
-              "rec": "Manter monitoramento e validar se a API possui histórico disponível para essa semana."
+              "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+              "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
             }
           ],
           "heroOpp": {
-            "title": "Sem oportunidade validada nesta semana",
-            "desc": "Não houve cobertura real suficiente nesta janela semanal.",
+            "title": "Leitura semanal desde o teaser",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 16–16 dez 2026.",
             "facts": [
               [
                 "Janela",
@@ -427,38 +453,43 @@
               ],
               [
                 "Marco",
-                "teaser 25/03/2026"
+                "25/03/2026"
+              ],
+              [
+                "Matérias",
+                "1"
               ],
               [
                 "Dados fictícios",
                 "não"
-              ],
-              [
-                "Status",
-                "sem cobertura real"
               ]
             ]
           },
           "opps": [
             {
-              "ico": "mail",
-              "t": "Monitorar próxima coleta",
-              "d": "A janela 16–16 dez 2026 ainda não tem matérias reais na fonte conectada. Próximo passo: manter backfill/monitoramento."
+              "ico": "book",
+              "t": "Explorar fidelidade aos livros",
+              "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+            },
+            {
+              "ico": "film",
+              "t": "Organizar narrativa de comparação",
+              "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
             }
           ],
           "ephem": []
         },
         "w-1": {
           "label": "9–15 dez 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
-              "v": "5 matérias",
+              "v": "7 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+60",
+              "v": "+72",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -470,73 +501,73 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "90",
+              "v": "100",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
             }
           },
           "senti": {
-            "pos": 80,
+            "pos": 86,
             "neu": 0,
-            "neg": 20,
+            "neg": 14,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            5,
-            5,
-            5,
-            5,
-            5,
-            5,
-            5
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
           ],
           "stack": [
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ],
             [
-              80,
+              86,
               0,
-              20
+              14
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 5,
+              "vol": 7,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 80,
-                "n": 20,
+                "p": 86,
+                "n": 14,
                 "g": 0
               }
             }
@@ -621,6 +652,22 @@
                   "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/"
                 }
               ]
+            },
+            {
+              "t": "como escolher sua casa de Hogwarts",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "O Tempo",
+                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -663,6 +710,22 @@
               "cat": "nos",
               "time": "12 dez, 17:00",
               "scope": "Portal BR"
+            },
+            {
+              "o": "O Tempo",
+              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/15/harry-potter-hbo-max-libera-recurso-que-permite-descobrir-sua-casa-de-hogwarts-confira",
+              "title": "como escolher sua casa de Hogwarts",
+              "cat": "pos",
+              "time": "15 dez, 20:16",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Canaltech",
+              "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/",
+              "title": "HBO Max aumenta preço da assinatura no Brasil às vésperas da estreia de Harry Potter",
+              "cat": "pos",
+              "time": "15 dez, 19:35",
+              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -688,7 +751,7 @@
               ],
               [
                 "Matérias",
-                "5"
+                "7"
               ],
               [
                 "Dados fictícios",
@@ -712,7 +775,7 @@
         },
         "w-2": {
           "label": "2–8 dez 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1020,7 +1083,7 @@
         },
         "w-3": {
           "label": "25 nov–1 dez 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1322,7 +1385,7 @@
         },
         "w-4": {
           "label": "18–24 nov 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1536,7 +1599,7 @@
         },
         "w-5": {
           "label": "11–17 nov 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1838,7 +1901,7 @@
         },
         "w-6": {
           "label": "4–10 nov 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2106,7 +2169,7 @@
         },
         "w-7": {
           "label": "28 out–3 nov 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2408,7 +2471,7 @@
         },
         "w-8": {
           "label": "21–27 out 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2598,7 +2661,7 @@
         },
         "w-9": {
           "label": "14–20 out 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2733,7 +2796,7 @@
         },
         "w-10": {
           "label": "7–13 out 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2899,7 +2962,7 @@
         },
         "w-11": {
           "label": "30 set–6 out 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3089,7 +3152,7 @@
         },
         "w-12": {
           "label": "23–29 set 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3224,7 +3287,7 @@
         },
         "w-13": {
           "label": "16–22 set 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3438,7 +3501,7 @@
         },
         "w-14": {
           "label": "9–15 set 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3706,7 +3769,7 @@
         },
         "w-15": {
           "label": "2–8 set 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4014,7 +4077,7 @@
         },
         "w-16": {
           "label": "26 ago–1 set 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4276,7 +4339,7 @@
         },
         "w-17": {
           "label": "19–25 ago 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4490,7 +4553,7 @@
         },
         "w-18": {
           "label": "12–18 ago 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4704,7 +4767,7 @@
         },
         "w-19": {
           "label": "5–11 ago 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4894,7 +4957,7 @@
         },
         "w-20": {
           "label": "29 jul–4 ago 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5029,7 +5092,7 @@
         },
         "w-21": {
           "label": "22–28 jul 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5249,7 +5312,7 @@
         },
         "w-22": {
           "label": "15–21 jul 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5439,7 +5502,7 @@
         },
         "w-23": {
           "label": "8–14 jul 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5605,7 +5668,7 @@
         },
         "w-24": {
           "label": "1–7 jul 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5771,7 +5834,7 @@
         },
         "w-25": {
           "label": "24–30 jun 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5906,7 +5969,7 @@
         },
         "w-26": {
           "label": "17–23 jun 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6041,7 +6104,7 @@
         },
         "w-27": {
           "label": "10–16 jun 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6237,7 +6300,7 @@
         },
         "w-28": {
           "label": "3–9 jun 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6372,7 +6435,7 @@
         },
         "w-29": {
           "label": "27 mai–2 jun 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6507,7 +6570,7 @@
         },
         "w-30": {
           "label": "20–26 mai 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6642,7 +6705,7 @@
         },
         "w-31": {
           "label": "13–19 mai 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6777,7 +6840,7 @@
         },
         "w-32": {
           "label": "6–12 mai 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6912,7 +6975,7 @@
         },
         "w-33": {
           "label": "29 abr–5 mai 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7047,7 +7110,7 @@
         },
         "w-34": {
           "label": "22–28 abr 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7182,7 +7245,7 @@
         },
         "w-35": {
           "label": "15–21 abr 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7317,7 +7380,7 @@
         },
         "w-36": {
           "label": "8–14 abr 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7452,7 +7515,7 @@
         },
         "w-37": {
           "label": "1–7 abr 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7587,7 +7650,7 @@
         },
         "w-38": {
           "label": "25–31 mar 2026",
-          "updated": "16 dez 2026, 03:53",
+          "updated": "16 dez 2026, 14:47",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
