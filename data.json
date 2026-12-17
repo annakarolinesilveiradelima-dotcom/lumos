@@ -1,5 +1,5 @@
 {
-  "generated_at": "16 dez 2026, 20:47",
+  "generated_at": "17 dez 2026, 01:49",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -10,18 +10,18 @@
       "topSub": "Daily Intelligence · mercado brasileiro",
       "days": {
         "d0": {
-          "label": "16 dez 2026",
-          "updated": "16 dez 2026, 20:47",
+          "label": "17 dez 2026",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
-              "v": "12 matérias",
-              "d": -5,
+              "v": "10 matérias",
+              "d": -2,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
-              "v": "+58",
+              "v": "+60",
               "suf": "/100",
-              "d": 0,
+              "d": 2,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -38,26 +38,21 @@
             }
           },
           "senti": {
-            "pos": 75,
-            "neu": 8,
-            "neg": 17,
+            "pos": 70,
+            "neu": 20,
+            "neg": 10,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            10,
             17,
             11,
             17,
             10,
             17,
-            12
+            12,
+            10
           ],
           "stack": [
-            [
-              80,
-              0,
-              20
-            ],
             [
               67,
               8,
@@ -87,22 +82,75 @@
               75,
               8,
               17
+            ],
+            [
+              70,
+              20,
+              10
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 12,
+              "vol": 10,
               "senti": "pos",
               "ang": -90,
               "s": {
-                "p": 75,
-                "n": 17,
-                "g": 8
+                "p": 70,
+                "n": 10,
+                "g": 20
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Estado de Minas",
+                  "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres; entenda",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-proibe-fas-premiere-londres-serie"
+                }
+              ]
+            },
+            {
+              "t": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Folha de S.Paulo",
+                  "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml"
+                }
+              ]
+            },
             {
               "t": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
               "vol": 1,
@@ -150,57 +198,33 @@
                   "u": "https://canaltech.com.br/entretenimento/hbo-max-aumenta-preco-da-assinatura-no-brasil-as-vesperas-da-estreia-de-harry-potter/"
                 }
               ]
-            },
-            {
-              "t": "“Harry Potter”: novo trailer revela quadribol, criaturas mágicas e mais cenas inéditas; confira",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Folha De Boa Vista",
-                  "u": "https://www.folhabv.com.br/cotidiano/harry-potter-novo-trailer-revela-quadribol-criaturas-magicas-e-mais-cenas-ineditas-confira/"
-                }
-              ]
-            },
-            {
-              "t": "Em meio a críticas da comunidade trans, J.K. Rowling diz que não irá à estreia de 'Harry Potter'",
-              "vol": 1,
-              "senti": "neg",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "O GLOBO",
-                  "u": "https://oglobo.globo.com/cultura/noticia/2026/12/11/em-meio-a-criticas-da-comunidade-trans-jk-rowling-diz-que-nao-ira-a-estreia-de-harry-potter.ghtml"
-                }
-              ]
-            },
-            {
-              "t": "HBO divulga trailer oficial da nova série de Harry Potter",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Portal Mix Vale",
-                  "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Estado de Minas",
+              "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html",
+              "title": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+              "cat": "pos",
+              "time": "16 dez, 16:13",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-proibe-fas-premiere-londres-serie",
+              "title": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres; entenda",
+              "cat": "neu",
+              "time": "16 dez, 13:29",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Folha de S.Paulo",
+              "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml",
+              "title": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
+              "cat": "pos",
+              "time": "16 dez, 11:51",
+              "scope": "Portal BR"
+            },
             {
               "o": "Notícias da TV",
               "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950",
@@ -240,30 +264,6 @@
               "cat": "neg",
               "time": "11 dez, 19:55",
               "scope": "Portal BR"
-            },
-            {
-              "o": "Portal Mix Vale",
-              "u": "https://www.mixvale.com.br/2026/12/09/hbo-divulga-trailer-oficial-da-nova-serie-de-harry-potter/",
-              "title": "HBO divulga trailer oficial da nova série de Harry Potter",
-              "cat": "pos",
-              "time": "9 dez, 19:52",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "O Tempo",
-              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/9/messi-troca-futebol-por-quadribol-e-encontra-harry-potter-em-comercial-assista",
-              "title": "Messi encontra Harry Potter em comercial da HBO; assista",
-              "cat": "pos",
-              "time": "9 dez, 17:24",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Correio Do Povo",
-              "u": "https://www.correiodopovo.com.br/arteagenda/hbo-divulga-trailer-da-serie-harry-potter-e-a-pedra-filosofal-1.1771581",
-              "title": "HBO divulga trailer da série \"Harry Potter e a Pedra Filosofal\"",
-              "cat": "pos",
-              "time": "9 dez, 00:00",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -285,7 +285,7 @@
               ],
               [
                 "Matérias",
-                "12"
+                "10"
               ],
               [
                 "Social",
@@ -314,16 +314,16 @@
       },
       "weeks": {
         "w0": {
-          "label": "16–16 dez 2026",
-          "updated": "16 dez 2026, 20:47",
+          "label": "16–17 dez 2026",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
-              "v": "1 matéria",
+              "v": "4 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+0",
+              "v": "+50",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -335,74 +335,74 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "28",
+              "v": "77",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
             }
           },
           "senti": {
-            "pos": 0,
-            "neu": 100,
+            "pos": 50,
+            "neu": 50,
             "neg": 0,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
           ],
           "stack": [
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ],
             [
-              0,
-              100,
+              50,
+              50,
               0
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 1,
+              "vol": 4,
               "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 0,
+                "p": 50,
                 "n": 0,
-                "g": 100
+                "g": 50
               }
             }
           ],
@@ -422,6 +422,54 @@
                   "u": "https://noticiasdatv.uol.com.br/noticia/mercado/as-vesperas-de-harry-potter-hbo-max-aumenta-precos-de-assinaturas-no-brasil-160950"
                 }
               ]
+            },
+            {
+              "t": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Estado de Minas",
+                  "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres; entenda",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-proibe-fas-premiere-londres-serie"
+                }
+              ]
+            },
+            {
+              "t": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Folha de S.Paulo",
+                  "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -431,6 +479,30 @@
               "title": "Às vésperas de Harry Potter, HBO Max aumenta preços de assinaturas no Brasil",
               "cat": "neu",
               "time": "16 dez, 00:53",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Estado de Minas",
+              "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html",
+              "title": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+              "cat": "pos",
+              "time": "16 dez, 16:13",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-proibe-fas-premiere-londres-serie",
+              "title": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres; entenda",
+              "cat": "neu",
+              "time": "16 dez, 13:29",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Folha de S.Paulo",
+              "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml",
+              "title": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
+              "cat": "pos",
+              "time": "16 dez, 11:51",
               "scope": "Portal BR"
             }
           ],
@@ -445,11 +517,11 @@
           ],
           "heroOpp": {
             "title": "Leitura semanal desde o teaser",
-            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 16–16 dez 2026.",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 16–17 dez 2026.",
             "facts": [
               [
                 "Janela",
-                "16–16 dez 2026"
+                "16–17 dez 2026"
               ],
               [
                 "Marco",
@@ -457,7 +529,7 @@
               ],
               [
                 "Matérias",
-                "1"
+                "4"
               ],
               [
                 "Dados fictícios",
@@ -481,7 +553,7 @@
         },
         "w-1": {
           "label": "9–15 dez 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "7 matérias",
@@ -775,7 +847,7 @@
         },
         "w-2": {
           "label": "2–8 dez 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1083,7 +1155,7 @@
         },
         "w-3": {
           "label": "25 nov–1 dez 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1385,7 +1457,7 @@
         },
         "w-4": {
           "label": "18–24 nov 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1599,7 +1671,7 @@
         },
         "w-5": {
           "label": "11–17 nov 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -1901,7 +1973,7 @@
         },
         "w-6": {
           "label": "4–10 nov 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2169,7 +2241,7 @@
         },
         "w-7": {
           "label": "28 out–3 nov 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2471,7 +2543,7 @@
         },
         "w-8": {
           "label": "21–27 out 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2661,7 +2733,7 @@
         },
         "w-9": {
           "label": "14–20 out 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -2796,7 +2868,7 @@
         },
         "w-10": {
           "label": "7–13 out 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -2962,7 +3034,7 @@
         },
         "w-11": {
           "label": "30 set–6 out 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3152,7 +3224,7 @@
         },
         "w-12": {
           "label": "23–29 set 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3287,7 +3359,7 @@
         },
         "w-13": {
           "label": "16–22 set 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3501,7 +3573,7 @@
         },
         "w-14": {
           "label": "9–15 set 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -3769,7 +3841,7 @@
         },
         "w-15": {
           "label": "2–8 set 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4077,7 +4149,7 @@
         },
         "w-16": {
           "label": "26 ago–1 set 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4339,7 +4411,7 @@
         },
         "w-17": {
           "label": "19–25 ago 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4553,7 +4625,7 @@
         },
         "w-18": {
           "label": "12–18 ago 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4767,7 +4839,7 @@
         },
         "w-19": {
           "label": "5–11 ago 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -4957,7 +5029,7 @@
         },
         "w-20": {
           "label": "29 jul–4 ago 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5092,7 +5164,7 @@
         },
         "w-21": {
           "label": "22–28 jul 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5312,7 +5384,7 @@
         },
         "w-22": {
           "label": "15–21 jul 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5502,7 +5574,7 @@
         },
         "w-23": {
           "label": "8–14 jul 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5668,7 +5740,7 @@
         },
         "w-24": {
           "label": "1–7 jul 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5834,7 +5906,7 @@
         },
         "w-25": {
           "label": "24–30 jun 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5969,7 +6041,7 @@
         },
         "w-26": {
           "label": "17–23 jun 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6104,7 +6176,7 @@
         },
         "w-27": {
           "label": "10–16 jun 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6300,7 +6372,7 @@
         },
         "w-28": {
           "label": "3–9 jun 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6435,7 +6507,7 @@
         },
         "w-29": {
           "label": "27 mai–2 jun 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6570,7 +6642,7 @@
         },
         "w-30": {
           "label": "20–26 mai 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6705,7 +6777,7 @@
         },
         "w-31": {
           "label": "13–19 mai 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6840,7 +6912,7 @@
         },
         "w-32": {
           "label": "6–12 mai 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6975,7 +7047,7 @@
         },
         "w-33": {
           "label": "29 abr–5 mai 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7110,7 +7182,7 @@
         },
         "w-34": {
           "label": "22–28 abr 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7245,7 +7317,7 @@
         },
         "w-35": {
           "label": "15–21 abr 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7380,7 +7452,7 @@
         },
         "w-36": {
           "label": "8–14 abr 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7515,7 +7587,7 @@
         },
         "w-37": {
           "label": "1–7 abr 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7650,7 +7722,7 @@
         },
         "w-38": {
           "label": "25–31 mar 2026",
-          "updated": "16 dez 2026, 20:47",
+          "updated": "17 dez 2026, 01:49",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
