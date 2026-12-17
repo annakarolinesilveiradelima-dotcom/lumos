@@ -1,16 +1,16 @@
 {
   "label": "17 dez 2026",
-  "updated": "17 dez 2026, 14:41",
+  "updated": "17 dez 2026, 18:49",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
-      "d": -9,
+      "d": 0,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
       "v": "+70",
       "suf": "/100",
-      "d": 30,
+      "d": 0,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,7 +22,7 @@
     "buzz": {
       "v": "100",
       "suf": "/100",
-      "d": 5,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
@@ -33,20 +33,15 @@
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    17,
     10,
     17,
     12,
     10,
     19,
+    10,
     10
   ],
   "stack": [
-    [
-      75,
-      0,
-      25
-    ],
     [
       80,
       0,
@@ -71,6 +66,11 @@
       58,
       25,
       17
+    ],
+    [
+      70,
+      30,
+      0
     ],
     [
       70,
