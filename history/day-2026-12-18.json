@@ -1,16 +1,16 @@
 {
   "label": "18 dez 2026",
-  "updated": "18 dez 2026, 16:30",
+  "updated": "18 dez 2026, 20:22",
   "kpi": {
     "mentions": {
-      "v": "21 matérias",
-      "d": 2,
+      "v": "10 matérias",
+      "d": -11,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
       "v": "+60",
       "suf": "/100",
-      "d": 20,
+      "d": 0,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,31 +22,26 @@
     "buzz": {
       "v": "100",
       "suf": "/100",
-      "d": 5,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 67,
-    "neu": 25,
-    "neg": 8,
+    "pos": 60,
+    "neu": 40,
+    "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    19,
     10,
     10,
     10,
     10,
     19,
-    21
+    21,
+    10
   ],
   "stack": [
-    [
-      58,
-      25,
-      17
-    ],
     [
       70,
       30,
@@ -76,22 +71,43 @@
       67,
       25,
       8
+    ],
+    [
+      60,
+      40,
+      0
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 21,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 67,
-        "n": 8,
-        "g": 25
+        "p": 60,
+        "n": 0,
+        "g": 40
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Harry Potter: a aposta de 200 milhões de dólares da HBO para ressuscitar um fenômeno",
+      "vol": 1,
+      "senti": "div",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/harry-potter-a-aposta-de-200-milhoes-de-dolares-da-hbo-para-ressuscitar-um-fenomeno/"
+        }
+      ]
+    },
     {
       "t": "a estratégia da HBO Max para conquistar fãs",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.omelete.com.br/quadrinhos/harry-potter-e-a-pedra-filosofal-rocco-lanca-edicao-especial-tie-in-livro-visual-serie-hbo"
         }
       ]
-    },
-    {
-      "t": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Estado de Minas",
-          "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/harry-potter-a-aposta-de-200-milhoes-de-dolares-da-hbo-para-ressuscitar-um-fenomeno/",
+      "title": "Harry Potter: a aposta de 200 milhões de dólares da HBO para ressuscitar um fenômeno",
+      "cat": "esp",
+      "time": "18 dez, 09:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "UOL",
       "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm",
@@ -245,14 +253,6 @@
       "cat": "neu",
       "time": "16 dez, 13:29",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Folha de S.Paulo",
-      "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml",
-      "title": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
-      "cat": "pos",
-      "time": "16 dez, 11:51",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 21,
+    "base_count": 10,
     "unit": "matérias",
     "net": 60,
     "buzz": 100,
-    "news_count": 21,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
