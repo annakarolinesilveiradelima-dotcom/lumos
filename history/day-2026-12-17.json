@@ -1,6 +1,6 @@
 {
   "label": "17 dez 2026",
-  "updated": "17 dez 2026, 18:49",
+  "updated": "17 dez 2026, 22:14",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
@@ -33,20 +33,15 @@
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     17,
     12,
     10,
     19,
     10,
+    10,
     10
   ],
   "stack": [
-    [
-      80,
-      0,
-      20
-    ],
     [
       75,
       8,
@@ -66,6 +61,11 @@
       58,
       25,
       17
+    ],
+    [
+      70,
+      30,
+      0
     ],
     [
       70,
