@@ -1,0 +1,310 @@
+{
+  "label": "18 dez 2026",
+  "updated": "18 dez 2026, 04:47",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": 0,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+70",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 70,
+    "neu": 30,
+    "neg": 0,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    12,
+    10,
+    19,
+    10,
+    10,
+    10,
+    10
+  ],
+  "stack": [
+    [
+      75,
+      8,
+      17
+    ],
+    [
+      70,
+      20,
+      10
+    ],
+    [
+      58,
+      25,
+      17
+    ],
+    [
+      70,
+      30,
+      0
+    ],
+    [
+      70,
+      30,
+      0
+    ],
+    [
+      70,
+      30,
+      0
+    ],
+    [
+      70,
+      30,
+      0
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 70,
+        "n": 0,
+        "g": 30
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "a estratégia da HBO Max para conquistar fãs",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "UOL",
+          "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica"
+        }
+      ]
+    },
+    {
+      "t": "Ativistas trans protestam na pré-estreia mundial da nova série de ‘Harry Potter’",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/ativistas-trans-protestam-na-pre-estreia-mundial-da-nova-serie-de-harry-potter/"
+        }
+      ]
+    },
+    {
+      "t": "HBO faz pedido a fãs de Harry Potter antes da estreia",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/16/hbo-toma-decisao-incomum-e-faz-pedido-aos-fas-de-harry-potter-antes-da-estreia"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter e a Pedra Filosofal | Rocco lança edição especial do livro inspirada na série da HBO",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/quadrinhos/harry-potter-e-a-pedra-filosofal-rocco-lanca-edicao-especial-tie-in-livro-visual-serie-hbo"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm",
+      "title": "a estratégia da HBO Max para conquistar fãs",
+      "cat": "pos",
+      "time": "17 dez, 17:25",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica",
+      "title": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
+      "cat": "pos",
+      "time": "17 dez, 15:32",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/ativistas-trans-protestam-na-pre-estreia-mundial-da-nova-serie-de-harry-potter/",
+      "title": "Ativistas trans protestam na pré-estreia mundial da nova série de ‘Harry Potter’",
+      "cat": "pos",
+      "time": "16 dez, 19:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/16/hbo-toma-decisao-incomum-e-faz-pedido-aos-fas-de-harry-potter-antes-da-estreia",
+      "title": "HBO faz pedido a fãs de Harry Potter antes da estreia",
+      "cat": "pos",
+      "time": "16 dez, 17:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/quadrinhos/harry-potter-e-a-pedra-filosofal-rocco-lanca-edicao-especial-tie-in-livro-visual-serie-hbo",
+      "title": "Harry Potter e a Pedra Filosofal | Rocco lança edição especial do livro inspirada na série da HBO",
+      "cat": "neu",
+      "time": "16 dez, 17:27",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7555568-harry-potter-da-hbo-tem-pre-estreia-cercada-por-protesto-contra-autora.html",
+      "title": "Harry Potter da HBO tem pré-estreia cercada por protesto contra autora",
+      "cat": "pos",
+      "time": "16 dez, 16:13",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-hbo-proibe-fas-premiere-londres-serie",
+      "title": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres; entenda",
+      "cat": "neu",
+      "time": "16 dez, 13:29",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Folha de S.Paulo",
+      "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/hbo-pede-que-fas-evitem-ir-a-estreia-da-serie-de-harry-potter-em-londres.shtml",
+      "title": "'Harry Potter': HBO pede que fãs evitem ir à estreia",
+      "cat": "pos",
+      "time": "16 dez, 11:51",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Risco baixo na cobertura editorial",
+      "sev": "low",
+      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 70,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
