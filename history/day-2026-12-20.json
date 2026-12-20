@@ -1,0 +1,310 @@
+{
+  "label": "20 dez 2026",
+  "updated": "20 dez 2026, 04:38",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": 0,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+80",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 80,
+    "neu": 20,
+    "neg": 0,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    19,
+    10,
+    10,
+    10,
+    17,
+    10,
+    10
+  ],
+  "stack": [
+    [
+      58,
+      34,
+      8
+    ],
+    [
+      80,
+      20,
+      0
+    ],
+    [
+      80,
+      20,
+      0
+    ],
+    [
+      80,
+      20,
+      0
+    ],
+    [
+      75,
+      17,
+      8
+    ],
+    [
+      80,
+      20,
+      0
+    ],
+    [
+      80,
+      20,
+      0
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 80,
+        "n": 0,
+        "g": 20
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade-1226"
+        }
+      ]
+    },
+    {
+      "t": "quatro filmes e séries para assistir",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/18/alem-de-harry-potter-quatro-filmes-e-series-para-assistir-no-natal-na-hbo-max"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter enfrenta protestos antes da estreia. Entenda",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-enfrenta-protestos-antes-da-estreia-entenda"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter: a aposta de 200 milhões de dólares da HBO para ressuscitar um fenômeno",
+      "vol": 1,
+      "senti": "div",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/harry-potter-a-aposta-de-200-milhoes-de-dolares-da-hbo-para-ressuscitar-um-fenomeno/"
+        }
+      ]
+    },
+    {
+      "t": "a estratégia da HBO Max para conquistar fãs",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "UOL",
+          "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade-1226",
+      "title": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
+      "cat": "pos",
+      "time": "18 dez, 21:44",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/18/alem-de-harry-potter-quatro-filmes-e-series-para-assistir-no-natal-na-hbo-max",
+      "title": "quatro filmes e séries para assistir",
+      "cat": "nos",
+      "time": "18 dez, 20:40",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-enfrenta-protestos-antes-da-estreia-entenda",
+      "title": "Nova série de Harry Potter enfrenta protestos antes da estreia. Entenda",
+      "cat": "pos",
+      "time": "18 dez, 17:49",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/harry-potter-a-aposta-de-200-milhoes-de-dolares-da-hbo-para-ressuscitar-um-fenomeno/",
+      "title": "Harry Potter: a aposta de 200 milhões de dólares da HBO para ressuscitar um fenômeno",
+      "cat": "esp",
+      "time": "18 dez, 09:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm",
+      "title": "a estratégia da HBO Max para conquistar fãs",
+      "cat": "pos",
+      "time": "17 dez, 17:25",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica",
+      "title": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
+      "cat": "pos",
+      "time": "17 dez, 15:32",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/ativistas-trans-protestam-na-pre-estreia-mundial-da-nova-serie-de-harry-potter/",
+      "title": "Ativistas trans protestam na pré-estreia mundial da nova série de ‘Harry Potter’",
+      "cat": "pos",
+      "time": "16 dez, 19:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/16/hbo-toma-decisao-incomum-e-faz-pedido-aos-fas-de-harry-potter-antes-da-estreia",
+      "title": "HBO faz pedido a fãs de Harry Potter antes da estreia",
+      "cat": "pos",
+      "time": "16 dez, 17:43",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 80,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
