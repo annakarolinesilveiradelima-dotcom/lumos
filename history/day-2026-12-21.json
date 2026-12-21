@@ -1,16 +1,16 @@
 {
   "label": "21 dez 2026",
-  "updated": "21 dez 2026, 01:12",
+  "updated": "21 dez 2026, 09:37",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": 0,
+      "v": "13 matérias",
+      "d": 3,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+80",
+      "v": "+76",
       "suf": "/100",
-      "d": 0,
+      "d": -4,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 80,
-    "neu": 20,
+    "pos": 75,
+    "neu": 25,
     "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    17,
     10,
     10,
     10,
     13,
     10,
-    10
+    10,
+    13
   ],
   "stack": [
-    [
-      75,
-      17,
-      8
-    ],
     [
       80,
       20,
@@ -76,22 +71,43 @@
       80,
       20,
       0
+    ],
+    [
+      75,
+      25,
+      0
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 13,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
+        "p": 75,
         "n": 0,
-        "g": 20
+        "g": 25
       }
     }
   ],
   "narratives": [
+    {
+      "t": "‘Harry Potter’, ‘Emily em Paris’ e Brad Pitt: Os lançamentos de filmes e séries da semana (20/12)",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-emily-em-paris-e-brad-pitt-os-lancamentos-de-filmes-e-series-da-semana-2012/"
+        }
+      ]
+    },
     {
       "t": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm"
         }
       ]
-    },
-    {
-      "t": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Omelete",
-          "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-emily-em-paris-e-brad-pitt-os-lancamentos-de-filmes-e-series-da-semana-2012/",
+      "title": "‘Harry Potter’, ‘Emily em Paris’ e Brad Pitt: Os lançamentos de filmes e séries da semana (20/12)",
+      "cat": "nos",
+      "time": "20 dez, 21:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Correio",
       "u": "https://www.correio24horas.com.br/em-alta/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade-1226",
@@ -245,14 +253,6 @@
       "cat": "pos",
       "time": "16 dez, 19:43",
       "scope": "Portal BR"
-    },
-    {
-      "o": "O Tempo",
-      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/16/hbo-toma-decisao-incomum-e-faz-pedido-aos-fas-de-harry-potter-antes-da-estreia",
-      "title": "HBO faz pedido a fãs de Harry Potter antes da estreia",
-      "cat": "pos",
-      "time": "16 dez, 17:43",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 13,
     "unit": "matérias",
-    "net": 80,
+    "net": 76,
     "buzz": 100,
-    "news_count": 10,
+    "news_count": 13,
     "social_mentions": 0
   }
 }
