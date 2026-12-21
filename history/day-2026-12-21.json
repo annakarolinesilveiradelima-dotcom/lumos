@@ -1,16 +1,16 @@
 {
   "label": "21 dez 2026",
-  "updated": "21 dez 2026, 09:37",
+  "updated": "21 dez 2026, 18:27",
   "kpi": {
     "mentions": {
-      "v": "13 matérias",
-      "d": 3,
+      "v": "10 matérias",
+      "d": -3,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+76",
+      "v": "+70",
       "suf": "/100",
-      "d": -4,
+      "d": -6,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,19 +27,19 @@
     }
   },
   "senti": {
-    "pos": 75,
-    "neu": 25,
-    "neg": 0,
+    "pos": 80,
+    "neu": 10,
+    "neg": 10,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     10,
     10,
-    10,
     13,
     10,
     10,
-    13
+    13,
+    10
   ],
   "stack": [
     [
@@ -53,11 +53,6 @@
       0
     ],
     [
-      80,
-      20,
-      0
-    ],
-    [
       75,
       25,
       0
@@ -76,22 +71,75 @@
       75,
       25,
       0
+    ],
+    [
+      80,
+      10,
+      10
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 13,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 75,
-        "n": 0,
-        "g": 25
+        "p": 80,
+        "n": 10,
+        "g": 10
       }
     }
   ],
   "narratives": [
+    {
+      "t": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Olhar Digital",
+          "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "t": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/"
+        }
+      ]
+    },
+    {
+      "t": "De quadro de Bowie a duas versões de Hagrid: Os segredos e curiosidades do set de ‘Harry Potter’",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/"
+        }
+      ]
+    },
     {
       "t": "‘Harry Potter’, ‘Emily em Paris’ e Brad Pitt: Os lançamentos de filmes e séries da semana (20/12)",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/18/alem-de-harry-potter-quatro-filmes-e-series-para-assistir-no-natal-na-hbo-max"
         }
       ]
-    },
-    {
-      "t": "Nova série de Harry Potter enfrenta protestos antes da estreia. Entenda",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Metrópoles",
-          "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-enfrenta-protestos-antes-da-estreia-entenda"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter: a aposta de 200 milhões de dólares da HBO para ressuscitar um fenômeno",
-      "vol": 1,
-      "senti": "div",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Veja",
-          "u": "https://veja.abril.com.br/cultura/harry-potter-a-aposta-de-200-milhoes-de-dolares-da-hbo-para-ressuscitar-um-fenomeno/"
-        }
-      ]
-    },
-    {
-      "t": "a estratégia da HBO Max para conquistar fãs",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "UOL",
-          "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/",
+      "title": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+      "cat": "pos",
+      "time": "21 dez, 08:40",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/",
+      "title": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
+      "cat": "neg",
+      "time": "21 dez, 08:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/",
+      "title": "De quadro de Bowie a duas versões de Hagrid: Os segredos e curiosidades do set de ‘Harry Potter’",
+      "cat": "pos",
+      "time": "21 dez, 08:30",
+      "scope": "Portal BR"
+    },
     {
       "o": "O Estado de S. Paulo,",
       "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-emily-em-paris-e-brad-pitt-os-lancamentos-de-filmes-e-series-da-semana-2012/",
@@ -229,30 +253,6 @@
       "cat": "esp",
       "time": "18 dez, 09:00",
       "scope": "Portal BR"
-    },
-    {
-      "o": "UOL",
-      "u": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm",
-      "title": "a estratégia da HBO Max para conquistar fãs",
-      "cat": "pos",
-      "time": "17 dez, 17:25",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-hbo-primeiras-reacoes-critica",
-      "title": "Harry Potter | Primeiras reações à série da HBO são positivas e elogiam novo protagonista",
-      "cat": "pos",
-      "time": "17 dez, 15:32",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Veja",
-      "u": "https://veja.abril.com.br/cultura/ativistas-trans-protestam-na-pre-estreia-mundial-da-nova-serie-de-harry-potter/",
-      "title": "Ativistas trans protestam na pré-estreia mundial da nova série de ‘Harry Potter’",
-      "cat": "pos",
-      "time": "16 dez, 19:43",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 13,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 76,
+    "net": 70,
     "buzz": 100,
-    "news_count": 13,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
