@@ -1,16 +1,16 @@
 {
   "label": "22 dez 2026",
-  "updated": "22 dez 2026, 15:48",
+  "updated": "22 dez 2026, 20:40",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": 0,
+      "v": "13 matérias",
+      "d": 3,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+60",
+      "v": "+66",
       "suf": "/100",
-      "d": 0,
+      "d": 6,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 80,
+    "pos": 83,
     "neu": 0,
-    "neg": 20,
+    "neg": 17,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     10,
     13,
     10,
     15,
     10,
-    10
+    10,
+    13
   ],
   "stack": [
-    [
-      80,
-      20,
-      0
-    ],
     [
       80,
       20,
@@ -76,22 +71,43 @@
       80,
       0,
       20
+    ],
+    [
+      83,
+      0,
+      17
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 13,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 20,
+        "p": 83,
+        "n": 17,
         "g": 0
       }
     }
   ],
   "narratives": [
+    {
+      "t": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/"
+        }
+      ]
+    },
     {
       "t": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/"
         }
       ]
-    },
-    {
-      "t": "De quadro de Bowie a duas versões de Hagrid: Os segredos e curiosidades do set de ‘Harry Potter’",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/",
+      "title": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "cat": "nos",
+      "time": "22 dez, 11:15",
+      "scope": "Portal BR"
+    },
     {
       "o": "Correio",
       "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226",
@@ -245,14 +253,6 @@
       "cat": "nos",
       "time": "20 dez, 21:00",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Correio",
-      "u": "https://www.correio24horas.com.br/em-alta/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade-1226",
-      "title": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
-      "cat": "pos",
-      "time": "18 dez, 21:44",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 13,
     "unit": "matérias",
-    "net": 60,
+    "net": 66,
     "buzz": 100,
-    "news_count": 10,
+    "news_count": 13,
     "social_mentions": 0
   }
 }
