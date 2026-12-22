@@ -1,16 +1,16 @@
 {
   "label": "22 dez 2026",
-  "updated": "22 dez 2026, 00:01",
+  "updated": "22 dez 2026, 08:01",
   "kpi": {
     "mentions": {
-      "v": "15 matérias",
-      "d": 5,
+      "v": "10 matérias",
+      "d": -5,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+58",
+      "v": "+60",
       "suf": "/100",
-      "d": -12,
+      "d": 2,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 75,
-    "neu": 8,
-    "neg": 17,
+    "pos": 80,
+    "neu": 0,
+    "neg": 20,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     13,
     10,
     10,
     13,
     10,
-    15
+    15,
+    10
   ],
   "stack": [
-    [
-      80,
-      20,
-      0
-    ],
     [
       75,
       25,
@@ -76,22 +71,59 @@
       75,
       8,
       17
+    ],
+    [
+      80,
+      0,
+      20
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 15,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 75,
-        "n": 17,
-        "g": 8
+        "p": 80,
+        "n": 20,
+        "g": 0
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diario Do Grande Abc",
+          "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia"
+        }
+      ]
+    },
     {
       "t": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
       "vol": 1,
@@ -155,41 +187,25 @@
           "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/"
         }
       ]
-    },
-    {
-      "t": "‘Harry Potter’, ‘Emily em Paris’ e Brad Pitt: Os lançamentos de filmes e séries da semana (20/12)",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-emily-em-paris-e-brad-pitt-os-lancamentos-de-filmes-e-series-da-semana-2012/"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Correio",
-          "u": "https://www.correio24horas.com.br/em-alta/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade-1226"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226",
+      "title": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "cat": "pos",
+      "time": "21 dez, 22:19",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diario Do Grande Abc",
+      "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia",
+      "title": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "cat": "nos",
+      "time": "21 dez, 19:33",
+      "scope": "Portal BR"
+    },
     {
       "o": "Veja",
       "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/",
@@ -237,22 +253,6 @@
       "cat": "pos",
       "time": "18 dez, 21:44",
       "scope": "Portal BR"
-    },
-    {
-      "o": "O Tempo",
-      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/18/alem-de-harry-potter-quatro-filmes-e-series-para-assistir-no-natal-na-hbo-max",
-      "title": "quatro filmes e séries para assistir",
-      "cat": "nos",
-      "time": "18 dez, 20:40",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/colunas/metropoles-games/nova-serie-de-harry-potter-enfrenta-protestos-antes-da-estreia-entenda",
-      "title": "Nova série de Harry Potter enfrenta protestos antes da estreia. Entenda",
-      "cat": "pos",
-      "time": "18 dez, 17:49",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 15,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 58,
+    "net": 60,
     "buzz": 100,
-    "news_count": 15,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
