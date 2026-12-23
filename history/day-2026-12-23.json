@@ -1,16 +1,16 @@
 {
   "label": "23 dez 2026",
-  "updated": "23 dez 2026, 16:27",
+  "updated": "23 dez 2026, 20:57",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": -3,
+      "v": "12 matérias",
+      "d": 2,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+60",
+      "v": "+66",
       "suf": "/100",
-      "d": 10,
+      "d": 6,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,31 +22,26 @@
     "buzz": {
       "v": "100",
       "suf": "/100",
-      "d": 2,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 80,
+    "pos": 83,
     "neu": 0,
-    "neg": 20,
+    "neg": 17,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    15,
     10,
     10,
     13,
     15,
     13,
-    10
+    10,
+    12
   ],
   "stack": [
-    [
-      75,
-      8,
-      17
-    ],
     [
       80,
       0,
@@ -76,22 +71,43 @@
       80,
       0,
       20
+    ],
+    [
+      83,
+      0,
+      17
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 12,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 20,
+        "p": 83,
+        "n": 17,
         "g": 0
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226"
+        }
+      ]
+    },
     {
       "t": "HBO Max marca estreia de documentário de Harry Potter em 29 dedezembro",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/"
         }
       ]
-    },
-    {
-      "t": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Olhar Digital",
-          "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226",
+      "title": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
+      "cat": "pos",
+      "time": "23 dez, 11:03",
+      "scope": "Portal BR"
+    },
     {
       "o": "Portal Mix Vale",
       "u": "https://www.mixvale.com.br/2026/12/22/hbo-max-marca-estreia-de-documentario-de-harry-potter-em-29-dedezembro/",
@@ -245,14 +253,6 @@
       "cat": "neg",
       "time": "21 dez, 08:30",
       "scope": "Portal BR"
-    },
-    {
-      "o": "O Estado de S. Paulo,",
-      "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/",
-      "title": "De quadro de Bowie a duas versões de Hagrid: Os segredos e curiosidades do set de ‘Harry Potter’",
-      "cat": "pos",
-      "time": "21 dez, 08:30",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 12,
     "unit": "matérias",
-    "net": 60,
+    "net": 66,
     "buzz": 100,
-    "news_count": 10,
+    "news_count": 12,
     "social_mentions": 0
   }
 }
