@@ -1,0 +1,310 @@
+{
+  "label": "23 dez 2026",
+  "updated": "23 dez 2026, 01:56",
+  "kpi": {
+    "mentions": {
+      "v": "15 matérias",
+      "d": 2,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+58",
+      "suf": "/100",
+      "d": -8,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 75,
+    "neu": 8,
+    "neg": 17,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    13,
+    10,
+    15,
+    10,
+    10,
+    13,
+    15
+  ],
+  "stack": [
+    [
+      75,
+      25,
+      0
+    ],
+    [
+      80,
+      10,
+      10
+    ],
+    [
+      75,
+      8,
+      17
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      83,
+      0,
+      17
+    ],
+    [
+      75,
+      8,
+      17
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 15,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 75,
+        "n": 17,
+        "g": 8
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diario Do Grande Abc",
+          "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia"
+        }
+      ]
+    },
+    {
+      "t": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Olhar Digital",
+          "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/"
+        }
+      ]
+    },
+    {
+      "t": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/",
+      "title": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "cat": "nos",
+      "time": "22 dez, 11:15",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226",
+      "title": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "cat": "pos",
+      "time": "21 dez, 22:19",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diario Do Grande Abc",
+      "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia",
+      "title": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "cat": "nos",
+      "time": "21 dez, 19:33",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/",
+      "title": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
+      "cat": "neg",
+      "time": "21 dez, 13:57",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/",
+      "title": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+      "cat": "pos",
+      "time": "21 dez, 08:40",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/",
+      "title": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
+      "cat": "neg",
+      "time": "21 dez, 08:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/de-quadro-de-bowie-a-duas-versoes-de-hagrid-os-segredos-e-curiosidades-do-set-de-harry-potter/",
+      "title": "De quadro de Bowie a duas versões de Hagrid: Os segredos e curiosidades do set de ‘Harry Potter’",
+      "cat": "pos",
+      "time": "21 dez, 08:30",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-emily-em-paris-e-brad-pitt-os-lancamentos-de-filmes-e-series-da-semana-2012/",
+      "title": "‘Harry Potter’, ‘Emily em Paris’ e Brad Pitt: Os lançamentos de filmes e séries da semana (20/12)",
+      "cat": "nos",
+      "time": "20 dez, 21:00",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 15,
+    "unit": "matérias",
+    "net": 58,
+    "buzz": 100,
+    "news_count": 15,
+    "social_mentions": 0
+  }
+}
