@@ -1,0 +1,310 @@
+{
+  "label": "24 dez 2026",
+  "updated": "24 dez 2026, 02:38",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": -2,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+60",
+      "suf": "/100",
+      "d": -6,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 80,
+    "neu": 0,
+    "neg": 20,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    13,
+    15,
+    13,
+    10,
+    12,
+    10
+  ],
+  "stack": [
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      83,
+      0,
+      17
+    ],
+    [
+      75,
+      8,
+      17
+    ],
+    [
+      67,
+      16,
+      17
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      83,
+      0,
+      17
+    ],
+    [
+      80,
+      0,
+      20
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 80,
+        "n": 20,
+        "g": 0
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max marca estreia de documentário de Harry Potter em 29 dedezembro",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Portal Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/22/hbo-max-marca-estreia-de-documentario-de-harry-potter-em-29-dedezembro/"
+        }
+      ]
+    },
+    {
+      "t": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio",
+          "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diario Do Grande Abc",
+          "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia"
+        }
+      ]
+    },
+    {
+      "t": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226",
+      "title": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
+      "cat": "pos",
+      "time": "23 dez, 11:03",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Portal Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/22/hbo-max-marca-estreia-de-documentario-de-harry-potter-em-29-dedezembro/",
+      "title": "HBO Max marca estreia de documentário de Harry Potter em 29 dedezembro",
+      "cat": "pos",
+      "time": "22 dez, 18:08",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/",
+      "title": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
+      "cat": "nos",
+      "time": "22 dez, 11:15",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226",
+      "title": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
+      "cat": "pos",
+      "time": "21 dez, 22:19",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diario Do Grande Abc",
+      "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia",
+      "title": "Harry Potter está de volta às telas; nova série já tem data de estreia",
+      "cat": "nos",
+      "time": "21 dez, 19:33",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/",
+      "title": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
+      "cat": "neg",
+      "time": "21 dez, 13:57",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/",
+      "title": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
+      "cat": "pos",
+      "time": "21 dez, 08:40",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/",
+      "title": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
+      "cat": "neg",
+      "time": "21 dez, 08:30",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Risco baixo na cobertura editorial",
+      "sev": "low",
+      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 60,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
