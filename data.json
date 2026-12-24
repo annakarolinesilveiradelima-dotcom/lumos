@@ -1,5 +1,5 @@
 {
-  "generated_at": "24 dez 2026, 02:38",
+  "generated_at": "24 dez 2026, 10:19",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,17 +11,17 @@
       "days": {
         "d0": {
           "label": "24 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "10 matérias",
-              "d": -2,
+              "d": 0,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
               "v": "+60",
               "suf": "/100",
-              "d": -6,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -44,20 +44,15 @@
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            10,
             13,
             15,
             13,
             10,
             12,
+            10,
             10
           ],
           "stack": [
-            [
-              80,
-              0,
-              20
-            ],
             [
               83,
               0,
@@ -87,6 +82,11 @@
               80,
               0,
               20
+            ],
+            [
+              80,
+              0,
+              20
             ]
           ],
           "platforms": [
@@ -103,6 +103,22 @@
             }
           ],
           "narratives": [
+            {
+              "t": "Harry Potter: confira quando cada episódio da nova série será lançado",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Metrópoles",
+                  "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado"
+                }
+              ]
+            },
             {
               "t": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
               "vol": 1,
@@ -182,25 +198,17 @@
                   "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia"
                 }
               ]
-            },
-            {
-              "t": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
-              "vol": 1,
-              "senti": "neg",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Veja",
-                  "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Metrópoles",
+              "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado",
+              "title": "Harry Potter: confira quando cada episódio da nova série será lançado",
+              "cat": "pos",
+              "time": "23 dez, 21:20",
+              "scope": "Portal BR"
+            },
             {
               "o": "Correio",
               "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226",
@@ -256,14 +264,6 @@
               "cat": "pos",
               "time": "21 dez, 08:40",
               "scope": "Portal BR"
-            },
-            {
-              "o": "O Estado de S. Paulo,",
-              "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-retorna-em-serie-com-missao-de-renovar-legado-sempre-ha-pessoas-que-nao-gostarao/",
-              "title": "‘Harry Potter’ retorna em série com missão de renovar legado: ‘Sempre há pessoas que não gostarão’",
-              "cat": "neg",
-              "time": "21 dez, 08:30",
-              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -315,10 +315,10 @@
       "weeks": {
         "w0": {
           "label": "23–24 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
-              "v": "1 matéria",
+              "v": "2 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
@@ -335,7 +335,7 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "78",
+              "v": "86",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
@@ -348,13 +348,13 @@
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
           ],
           "stack": [
             [
@@ -396,7 +396,7 @@
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 1,
+              "vol": 2,
               "senti": "pos",
               "ang": -90,
               "s": {
@@ -422,6 +422,22 @@
                   "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226"
                 }
               ]
+            },
+            {
+              "t": "Harry Potter: confira quando cada episódio da nova série será lançado",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Metrópoles",
+                  "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -431,6 +447,14 @@
               "title": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
               "cat": "pos",
               "time": "23 dez, 11:03",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Metrópoles",
+              "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado",
+              "title": "Harry Potter: confira quando cada episódio da nova série será lançado",
+              "cat": "pos",
+              "time": "23 dez, 21:20",
               "scope": "Portal BR"
             }
           ],
@@ -457,7 +481,7 @@
               ],
               [
                 "Matérias",
-                "1"
+                "2"
               ],
               [
                 "Dados fictícios",
@@ -481,7 +505,7 @@
         },
         "w-1": {
           "label": "16–22 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "22 matérias",
@@ -783,7 +807,7 @@
         },
         "w-2": {
           "label": "9–15 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "7 matérias",
@@ -1077,7 +1101,7 @@
         },
         "w-3": {
           "label": "2–8 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1385,7 +1409,7 @@
         },
         "w-4": {
           "label": "25 nov–1 dez 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1687,7 +1711,7 @@
         },
         "w-5": {
           "label": "18–24 nov 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -1901,7 +1925,7 @@
         },
         "w-6": {
           "label": "11–17 nov 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -2203,7 +2227,7 @@
         },
         "w-7": {
           "label": "4–10 nov 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2471,7 +2495,7 @@
         },
         "w-8": {
           "label": "28 out–3 nov 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2773,7 +2797,7 @@
         },
         "w-9": {
           "label": "21–27 out 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -2963,7 +2987,7 @@
         },
         "w-10": {
           "label": "14–20 out 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3098,7 +3122,7 @@
         },
         "w-11": {
           "label": "7–13 out 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -3264,7 +3288,7 @@
         },
         "w-12": {
           "label": "30 set–6 out 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3454,7 +3478,7 @@
         },
         "w-13": {
           "label": "23–29 set 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3589,7 +3613,7 @@
         },
         "w-14": {
           "label": "16–22 set 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3803,7 +3827,7 @@
         },
         "w-15": {
           "label": "9–15 set 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4071,7 +4095,7 @@
         },
         "w-16": {
           "label": "2–8 set 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4379,7 +4403,7 @@
         },
         "w-17": {
           "label": "26 ago–1 set 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4641,7 +4665,7 @@
         },
         "w-18": {
           "label": "19–25 ago 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4855,7 +4879,7 @@
         },
         "w-19": {
           "label": "12–18 ago 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5069,7 +5093,7 @@
         },
         "w-20": {
           "label": "5–11 ago 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5259,7 +5283,7 @@
         },
         "w-21": {
           "label": "29 jul–4 ago 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5394,7 +5418,7 @@
         },
         "w-22": {
           "label": "22–28 jul 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5614,7 +5638,7 @@
         },
         "w-23": {
           "label": "15–21 jul 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5804,7 +5828,7 @@
         },
         "w-24": {
           "label": "8–14 jul 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -5970,7 +5994,7 @@
         },
         "w-25": {
           "label": "1–7 jul 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6136,7 +6160,7 @@
         },
         "w-26": {
           "label": "24–30 jun 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6271,7 +6295,7 @@
         },
         "w-27": {
           "label": "17–23 jun 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6406,7 +6430,7 @@
         },
         "w-28": {
           "label": "10–16 jun 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6602,7 +6626,7 @@
         },
         "w-29": {
           "label": "3–9 jun 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6737,7 +6761,7 @@
         },
         "w-30": {
           "label": "27 mai–2 jun 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6872,7 +6896,7 @@
         },
         "w-31": {
           "label": "20–26 mai 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7007,7 +7031,7 @@
         },
         "w-32": {
           "label": "13–19 mai 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7142,7 +7166,7 @@
         },
         "w-33": {
           "label": "6–12 mai 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7277,7 +7301,7 @@
         },
         "w-34": {
           "label": "29 abr–5 mai 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7412,7 +7436,7 @@
         },
         "w-35": {
           "label": "22–28 abr 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7547,7 +7571,7 @@
         },
         "w-36": {
           "label": "15–21 abr 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7682,7 +7706,7 @@
         },
         "w-37": {
           "label": "8–14 abr 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7817,7 +7841,7 @@
         },
         "w-38": {
           "label": "1–7 abr 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7952,7 +7976,7 @@
         },
         "w-39": {
           "label": "25–31 mar 2026",
-          "updated": "24 dez 2026, 02:38",
+          "updated": "24 dez 2026, 10:19",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
