@@ -1,16 +1,16 @@
 {
   "label": "24 dez 2026",
-  "updated": "24 dez 2026, 10:19",
+  "updated": "24 dez 2026, 16:47",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": 0,
+      "v": "11 matérias",
+      "d": 1,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+60",
+      "v": "+64",
       "suf": "/100",
-      "d": 0,
+      "d": 4,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 80,
+    "pos": 82,
     "neu": 0,
-    "neg": 20,
+    "neg": 18,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    13,
     15,
     13,
     10,
     12,
     10,
-    10
+    10,
+    11
   ],
   "stack": [
-    [
-      83,
-      0,
-      17
-    ],
     [
       75,
       8,
@@ -76,17 +71,22 @@
       80,
       0,
       20
+    ],
+    [
+      82,
+      0,
+      18
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 11,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 20,
+        "p": 82,
+        "n": 18,
         "g": 0
       }
     }
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "11"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 11,
     "unit": "matérias",
-    "net": 60,
+    "net": 64,
     "buzz": 100,
-    "news_count": 10,
+    "news_count": 11,
     "social_mentions": 0
   }
 }
