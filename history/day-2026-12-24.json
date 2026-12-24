@@ -1,16 +1,16 @@
 {
   "label": "24 dez 2026",
-  "updated": "24 dez 2026, 16:47",
+  "updated": "24 dez 2026, 20:55",
   "kpi": {
     "mentions": {
-      "v": "11 matérias",
-      "d": 1,
+      "v": "10 matérias",
+      "d": -1,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+64",
+      "v": "+50",
       "suf": "/100",
-      "d": 4,
+      "d": -14,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "100",
+      "v": "98",
       "suf": "/100",
-      "d": 0,
+      "d": -2,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 82,
-    "neu": 0,
-    "neg": 18,
+    "pos": 70,
+    "neu": 10,
+    "neg": 20,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    15,
     13,
     10,
     12,
     10,
     10,
-    11
+    11,
+    10
   ],
   "stack": [
-    [
-      75,
-      8,
-      17
-    ],
     [
       67,
       16,
@@ -76,22 +71,75 @@
       82,
       0,
       18
+    ],
+    [
+      70,
+      10,
+      20
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 11,
+      "vol": 10,
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 82,
-        "n": 18,
-        "g": 0
+        "p": 70,
+        "n": 20,
+        "g": 10
       }
     }
   ],
   "narratives": [
+    {
+      "t": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal"
+        }
+      ]
+    },
+    {
+      "t": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário de Pernambuco",
+          "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html"
+        }
+      ]
+    },
+    {
+      "t": "\"Harry Potter\": quando todos os episódios da série serão lançados?",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/pop/streaming/harry-potter-quando-todos-os-episodios-da-serie-serao-lancados/"
+        }
+      ]
+    },
     {
       "t": "Harry Potter: confira quando cada episódio da nova série será lançado",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.mixvale.com.br/2026/12/22/hbo-max-marca-estreia-de-documentario-de-harry-potter-em-29-dedezembro/"
         }
       ]
-    },
-    {
-      "t": "O que esperar da nova série de “Harry Potter”, que estreia no Natal",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diário do Centro do Mundo",
-          "u": "https://www.diariodocentrodomundo.com.br/essencial/o-que-esperar-da-nova-serie-de-harry-potter-que-estreia-no-natal/"
-        }
-      ]
-    },
-    {
-      "t": "Nova série de Harry Potter recria biblioteca de Hogwarts com mais de 45 mil livros e loja de Ollivander com 16 mil caixas de varinhas mágicas",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Correio",
-          "u": "https://www.correio24horas.com.br/em-alta/nova-serie-de-harry-potter-recria-biblioteca-de-hogwarts-com-mais-de-45-mil-livros-e-loja-de-ollivander-com-16-mil-caixas-de-varinhas-magicas-1226"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter está de volta às telas; nova série já tem data de estreia",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diario Do Grande Abc",
-          "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal",
+      "title": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
+      "cat": "pos",
+      "time": "24 dez, 10:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário de Pernambuco",
+      "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html",
+      "title": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
+      "cat": "neg",
+      "time": "24 dez, 10:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "CNN Brasil",
+      "u": "https://www.cnnbrasil.com.br/pop/streaming/harry-potter-quando-todos-os-episodios-da-serie-serao-lancados/",
+      "title": "\"Harry Potter\": quando todos os episódios da série serão lançados?",
+      "cat": "neu",
+      "time": "24 dez, 09:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Metrópoles",
       "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado",
@@ -229,30 +253,6 @@
       "cat": "pos",
       "time": "21 dez, 22:19",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Diario Do Grande Abc",
-      "u": "https://www.dgabc.com.br/Noticia/4375672/harry-potter-esta-de-volta-as-telas-nova-serie-ja-tem-data-de-estreia",
-      "title": "Harry Potter está de volta às telas; nova série já tem data de estreia",
-      "cat": "nos",
-      "time": "21 dez, 19:33",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Veja",
-      "u": "https://veja.abril.com.br/cultura/nova-mcgonagall-da-serie-harry-potter-defende-comunidade-trans-em-meio-a-polemicas-com-j-k-rowling/",
-      "title": "Nova McGonagall da série ‘Harry Potter’ defende comunidade trans em meio a polêmicas com J.K. Rowling",
-      "cat": "neg",
-      "time": "21 dez, 13:57",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Olhar Digital",
-      "u": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/hbo-max-lancamentos-da-semana-21-a-27-de-dezembro/",
-      "title": "HBO Max: lançamentos da semana (21 a 27 de dezembro)",
-      "cat": "pos",
-      "time": "21 dez, 08:40",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "11"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 11,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 64,
-    "buzz": 100,
-    "news_count": 11,
+    "net": 50,
+    "buzz": 98,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
