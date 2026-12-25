@@ -1,6 +1,6 @@
 {
   "label": "25 dez 2026",
-  "updated": "25 dez 2026, 08:57",
+  "updated": "25 dez 2026, 15:33",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
@@ -33,20 +33,15 @@
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    12,
     10,
     10,
     11,
     10,
     10,
+    10,
     10
   ],
   "stack": [
-    [
-      83,
-      0,
-      17
-    ],
     [
       80,
       0,
@@ -76,6 +71,11 @@
       80,
       10,
       10
+    ],
+    [
+      80,
+      10,
+      10
     ]
   ],
   "platforms": [
@@ -93,6 +93,54 @@
   ],
   "narratives": [
     {
+      "t": "Nova série de \"Harry Potter\" inspira produtos que vão de cafés a acessórios; saga estreia nesta quinta (25)",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/"
+        }
+      ]
+    },
+    {
+      "t": "Série 'Harry Potter' encanta os céticos, mas falta ousadia",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Folha de S.Paulo",
+          "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter estreia nova série neste Natal; saiba como e onde assistir",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/24/harry-potter-estreia-nova-serie-neste-natal-saiba-como-e-onde-assistir"
+        }
+      ]
+    },
+    {
       "t": "Série de Harry Potter ganha tempo extra em relação aos filmes",
       "vol": 1,
       "senti": "pos",
@@ -105,6 +153,22 @@
         {
           "o": "Portal Mix Vale",
           "u": "https://www.mixvale.com.br/2026/12/24/serie-de-harry-potter-ganha-tempo-extra-em-relacao-aos-filmes/"
+        }
+      ]
+    },
+    {
+      "t": "‘Harry Potter’: Que horas estreia a série na HBO Max? Veja calendário de episódios",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-que-horas-estreia-a-serie-na-hbo-max-veja-calendario-de-episodios/"
         }
       ]
     },
@@ -123,79 +187,47 @@
           "u": "https://www.omelete.com.br/series-tv/harry-potter-entenda-as-diferencas-entre-os-livros-filmes-e-a-nova-serie-da-hbo"
         }
       ]
-    },
-    {
-      "t": "Série de Harry Potter estreia na HBO Max na madrugada de Natal",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Folha De Pernambuco",
-          "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-estreia-na-hbo-max-na-madrugada-de-natal/531508/"
-        }
-      ]
-    },
-    {
-      "t": "Quem são os professores de Hogwarts na nova série de Harry Potter",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Veja",
-          "u": "https://veja.abril.com.br/cultura/quem-sao-os-professores-de-hogwarts-na-nova-serie-de-harry-potter/"
-        }
-      ]
-    },
-    {
-      "t": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Tempo",
-          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal"
-        }
-      ]
-    },
-    {
-      "t": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
-      "vol": 1,
-      "senti": "neg",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diário de Pernambuco",
-          "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "CNN Brasil",
+      "u": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/",
+      "title": "Nova série de \"Harry Potter\" inspira produtos que vão de cafés a acessórios; saga estreia nesta quinta (25)",
+      "cat": "pos",
+      "time": "25 dez, 06:33",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Folha de S.Paulo",
+      "u": "https://www1.folha.uol.com.br/ilustrada/2026/12/serie-harry-potter-deve-encantar-os-ceticos-mesmo-presa-aos-filmes.shtml",
+      "title": "Série 'Harry Potter' encanta os céticos, mas falta ousadia",
+      "cat": "neu",
+      "time": "25 dez, 05:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/24/harry-potter-estreia-nova-serie-neste-natal-saiba-como-e-onde-assistir",
+      "title": "Harry Potter estreia nova série neste Natal; saiba como e onde assistir",
+      "cat": "pos",
+      "time": "25 dez, 02:59",
+      "scope": "Portal BR"
+    },
     {
       "o": "Portal Mix Vale",
       "u": "https://www.mixvale.com.br/2026/12/24/serie-de-harry-potter-ganha-tempo-extra-em-relacao-aos-filmes/",
       "title": "Série de Harry Potter ganha tempo extra em relação aos filmes",
       "cat": "nos",
       "time": "24 dez, 21:11",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-que-horas-estreia-a-serie-na-hbo-max-veja-calendario-de-episodios/",
+      "title": "‘Harry Potter’: Que horas estreia a série na HBO Max? Veja calendário de episódios",
+      "cat": "pos",
+      "time": "24 dez, 17:00",
       "scope": "Portal BR"
     },
     {
@@ -220,38 +252,6 @@
       "title": "Quem são os professores de Hogwarts na nova série de Harry Potter",
       "cat": "nos",
       "time": "24 dez, 14:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "O Tempo",
-      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal",
-      "title": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
-      "cat": "pos",
-      "time": "24 dez, 10:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Diário de Pernambuco",
-      "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html",
-      "title": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
-      "cat": "neg",
-      "time": "24 dez, 10:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "CNN Brasil",
-      "u": "https://www.cnnbrasil.com.br/pop/streaming/harry-potter-quando-todos-os-episodios-da-serie-serao-lancados/",
-      "title": "\"Harry Potter\": quando todos os episódios da série serão lançados?",
-      "cat": "neu",
-      "time": "24 dez, 09:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado",
-      "title": "Harry Potter: confira quando cada episódio da nova série será lançado",
-      "cat": "pos",
-      "time": "23 dez, 21:20",
       "scope": "Portal BR"
     }
   ],
