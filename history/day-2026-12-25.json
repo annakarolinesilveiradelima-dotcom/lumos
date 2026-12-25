@@ -1,0 +1,310 @@
+{
+  "label": "25 dez 2026",
+  "updated": "25 dez 2026, 01:52",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": 0,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+70",
+      "suf": "/100",
+      "d": 20,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "100",
+      "suf": "/100",
+      "d": 2,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 80,
+    "neu": 10,
+    "neg": 10,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    12,
+    10,
+    10,
+    11,
+    10,
+    10
+  ],
+  "stack": [
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      83,
+      0,
+      17
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      80,
+      0,
+      20
+    ],
+    [
+      82,
+      0,
+      18
+    ],
+    [
+      70,
+      10,
+      20
+    ],
+    [
+      80,
+      10,
+      10
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "pos",
+      "ang": -90,
+      "s": {
+        "p": 80,
+        "n": 10,
+        "g": 10
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Harry Potter | Entenda as diferenças entre os livros, filmes e a nova série da HBO",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-entenda-as-diferencas-entre-os-livros-filmes-e-a-nova-serie-da-hbo"
+        }
+      ]
+    },
+    {
+      "t": "Série de Harry Potter estreia na HBO Max na madrugada de Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Folha De Pernambuco",
+          "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-estreia-na-hbo-max-na-madrugada-de-natal/531508/"
+        }
+      ]
+    },
+    {
+      "t": "Quem são os professores de Hogwarts na nova série de Harry Potter",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/quem-sao-os-professores-de-hogwarts-na-nova-serie-de-harry-potter/"
+        }
+      ]
+    },
+    {
+      "t": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal"
+        }
+      ]
+    },
+    {
+      "t": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário de Pernambuco",
+          "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html"
+        }
+      ]
+    },
+    {
+      "t": "\"Harry Potter\": quando todos os episódios da série serão lançados?",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "CNN Brasil",
+          "u": "https://www.cnnbrasil.com.br/pop/streaming/harry-potter-quando-todos-os-episodios-da-serie-serao-lancados/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-entenda-as-diferencas-entre-os-livros-filmes-e-a-nova-serie-da-hbo",
+      "title": "Harry Potter | Entenda as diferenças entre os livros, filmes e a nova série da HBO",
+      "cat": "nos",
+      "time": "24 dez, 16:02",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Folha De Pernambuco",
+      "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-estreia-na-hbo-max-na-madrugada-de-natal/531508/",
+      "title": "Série de Harry Potter estreia na HBO Max na madrugada de Natal",
+      "cat": "pos",
+      "time": "24 dez, 14:04",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/quem-sao-os-professores-de-hogwarts-na-nova-serie-de-harry-potter/",
+      "title": "Quem são os professores de Hogwarts na nova série de Harry Potter",
+      "cat": "nos",
+      "time": "24 dez, 14:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/24/harry-potter-e-a-pedra-filosofal-estreia-no-dia-de-natal",
+      "title": "\"Harry Potter e a Pedra Filosofal\" estreia no dia de Natal",
+      "cat": "pos",
+      "time": "24 dez, 10:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário de Pernambuco",
+      "u": "https://www.diariodepernambuco.com.br/viver/2026/12/11732379-cercado-de-controversias-universo-de-harry-potter-retorna-em-serie-com-promessa-de-aprofundar-os-livros.html",
+      "title": "Cercado de controvérsias, universo de Harry Potter retorna em série com promessa de aprofundar os livros",
+      "cat": "neg",
+      "time": "24 dez, 10:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "CNN Brasil",
+      "u": "https://www.cnnbrasil.com.br/pop/streaming/harry-potter-quando-todos-os-episodios-da-serie-serao-lancados/",
+      "title": "\"Harry Potter\": quando todos os episódios da série serão lançados?",
+      "cat": "neu",
+      "time": "24 dez, 09:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/harry-potter-confira-quando-cada-episodio-da-nova-serie-sera-lancado",
+      "title": "Harry Potter: confira quando cada episódio da nova série será lançado",
+      "cat": "pos",
+      "time": "23 dez, 21:20",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio",
+      "u": "https://www.correio24horas.com.br/em-alta/serie-de-harry-potter-estreia-no-natal-mas-tera-pausa-ate-2027-veja-calendario-de-episodios-1226",
+      "title": "Série de Harry Potter estreia no Natal, mas terá pausa até 2027; veja calendário de episódios",
+      "cat": "pos",
+      "time": "23 dez, 11:03",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 70,
+    "buzz": 100,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
