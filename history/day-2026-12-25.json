@@ -1,6 +1,6 @@
 {
   "label": "25 dez 2026",
-  "updated": "25 dez 2026, 15:33",
+  "updated": "25 dez 2026, 20:18",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
@@ -8,9 +8,9 @@
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+70",
+      "v": "+60",
       "suf": "/100",
-      "d": 0,
+      "d": -10,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -27,26 +27,21 @@
     }
   },
   "senti": {
-    "pos": 80,
-    "neu": 10,
-    "neg": 10,
+    "pos": 60,
+    "neu": 40,
+    "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     10,
-    10,
     11,
+    10,
     10,
     10,
     10,
     10
   ],
   "stack": [
-    [
-      80,
-      0,
-      20
-    ],
     [
       80,
       0,
@@ -76,6 +71,11 @@
       80,
       10,
       10
+    ],
+    [
+      60,
+      40,
+      0
     ]
   ],
   "platforms": [
@@ -85,13 +85,61 @@
       "senti": "pos",
       "ang": -90,
       "s": {
-        "p": 80,
-        "n": 10,
-        "g": 10
+        "p": 60,
+        "n": 0,
+        "g": 40
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Por que a série 'Harry Potter' pode superar os filmes mas frustrar fãs",
+      "vol": 1,
+      "senti": "div",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "G1",
+          "u": "https://g1.globo.com/pop-arte/noticia/2026/12/25/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.ghtml"
+        }
+      ]
+    },
+    {
+      "t": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros - mas ainda frustrar alguns fãs",
+      "vol": 1,
+      "senti": "div",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7559496-por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.html"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter: mãe surpreende filha com árvore temática para série",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "G1",
+          "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/com-direito-a-coruja-e-chapeu-seletor-moradora-do-interior-de-sp-surpreende-filha-com-arvore-de-natal-inspirada-em-harry-potter.ghtml"
+        }
+      ]
+    },
     {
       "t": "Nova série de \"Harry Potter\" inspira produtos que vão de cafés a acessórios; saga estreia nesta quinta (25)",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.otempo.com.br/opiniao/thiaggo-camilo/2026/12/24/harry-potter-estreia-nova-serie-neste-natal-saiba-como-e-onde-assistir"
         }
       ]
-    },
-    {
-      "t": "Série de Harry Potter ganha tempo extra em relação aos filmes",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Portal Mix Vale",
-          "u": "https://www.mixvale.com.br/2026/12/24/serie-de-harry-potter-ganha-tempo-extra-em-relacao-aos-filmes/"
-        }
-      ]
-    },
-    {
-      "t": "‘Harry Potter’: Que horas estreia a série na HBO Max? Veja calendário de episódios",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/radar-pop/harry-potter-que-horas-estreia-a-serie-na-hbo-max-veja-calendario-de-episodios/"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter | Entenda as diferenças entre os livros, filmes e a nova série da HBO",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Omelete",
-          "u": "https://www.omelete.com.br/series-tv/harry-potter-entenda-as-diferencas-entre-os-livros-filmes-e-a-nova-serie-da-hbo"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "G1",
+      "u": "https://g1.globo.com/pop-arte/noticia/2026/12/25/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.ghtml",
+      "title": "Por que a série 'Harry Potter' pode superar os filmes mas frustrar fãs",
+      "cat": "esp",
+      "time": "25 dez, 11:13",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/mundo/2026/12/7559496-por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.html",
+      "title": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros - mas ainda frustrar alguns fãs",
+      "cat": "esp",
+      "time": "25 dez, 08:03",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "G1",
+      "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/25/com-direito-a-coruja-e-chapeu-seletor-moradora-do-interior-de-sp-surpreende-filha-com-arvore-de-natal-inspirada-em-harry-potter.ghtml",
+      "title": "Harry Potter: mãe surpreende filha com árvore temática para série",
+      "cat": "neu",
+      "time": "25 dez, 07:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "CNN Brasil",
       "u": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/",
@@ -228,30 +252,6 @@
       "title": "‘Harry Potter’: Que horas estreia a série na HBO Max? Veja calendário de episódios",
       "cat": "pos",
       "time": "24 dez, 17:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/harry-potter-entenda-as-diferencas-entre-os-livros-filmes-e-a-nova-serie-da-hbo",
-      "title": "Harry Potter | Entenda as diferenças entre os livros, filmes e a nova série da HBO",
-      "cat": "nos",
-      "time": "24 dez, 16:02",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Folha De Pernambuco",
-      "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-estreia-na-hbo-max-na-madrugada-de-natal/531508/",
-      "title": "Série de Harry Potter estreia na HBO Max na madrugada de Natal",
-      "cat": "pos",
-      "time": "24 dez, 14:04",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Veja",
-      "u": "https://veja.abril.com.br/cultura/quem-sao-os-professores-de-hogwarts-na-nova-serie-de-harry-potter/",
-      "title": "Quem são os professores de Hogwarts na nova série de Harry Potter",
-      "cat": "nos",
-      "time": "24 dez, 14:00",
       "scope": "Portal BR"
     }
   ],
@@ -302,7 +302,7 @@
   "_raw": {
     "base_count": 10,
     "unit": "matérias",
-    "net": 70,
+    "net": 60,
     "buzz": 100,
     "news_count": 10,
     "social_mentions": 0
