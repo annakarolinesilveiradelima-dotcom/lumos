@@ -1,5 +1,5 @@
 {
-  "generated_at": "26 dez 2026, 01:46",
+  "generated_at": "26 dez 2026, 08:27",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,7 +11,7 @@
       "days": {
         "d0": {
           "label": "26 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "10 matérias",
@@ -21,7 +21,7 @@
             "sentiment": {
               "v": "+40",
               "suf": "/100",
-              "d": -20,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,18 +33,18 @@
             "buzz": {
               "v": "95",
               "suf": "/100",
-              "d": -5,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 60,
-            "neu": 20,
-            "neg": 20,
+            "pos": 50,
+            "neu": 40,
+            "neg": 10,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            11,
+            10,
             10,
             10,
             10,
@@ -53,11 +53,6 @@
             10
           ],
           "stack": [
-            [
-              82,
-              0,
-              18
-            ],
             [
               70,
               10,
@@ -87,24 +82,29 @@
               60,
               20,
               20
+            ],
+            [
+              50,
+              40,
+              10
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
               "vol": 10,
-              "senti": "pos",
+              "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 60,
-                "n": 20,
-                "g": 20
+                "p": 50,
+                "n": 10,
+                "g": 40
               }
             }
           ],
           "narratives": [
             {
-              "t": "Harry Potter: quando estreiam todos os episódios da nova série?",
+              "t": "veja calendário de episódios da série da HBO",
               "vol": 1,
               "senti": "pos",
               "pf": "Imprensa",
@@ -114,13 +114,29 @@
               "pct": 50,
               "src": [
                 {
-                  "o": "O Tempo",
-                  "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/25/harry-potter-quando-estreiam-todos-os-episodios-da-nova-serie"
+                  "o": "Diário do Centro do Mundo",
+                  "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-calendario-episodios-serie-hbo/"
                 }
               ]
             },
             {
-              "t": "Harry Potter estreia nova série em meio a polêmicas em torno de J.K. Rowling; entenda",
+              "t": "“O medo pode levar qualquer um a fazer coisas loucas”: Daniel Rigby fala sobre interpretar o Tio Valter em Harry Potter",
+              "vol": 1,
+              "senti": "div",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Veja",
+                  "u": "https://veja.abril.com.br/brasil/o-medo-pode-levar-qualquer-um-a-fazer-coisas-loucas-daniel-rigby-fala-sobre-interpretar-o-tio-valter-em-harry-potter/"
+                }
+              ]
+            },
+            {
+              "t": "Crítica: Harry Potter da HBO respeita o legado e aperfeiçoa a adaptação",
               "vol": 1,
               "senti": "neg",
               "pf": "Imprensa",
@@ -130,29 +146,13 @@
               "pct": 50,
               "src": [
                 {
-                  "o": "Folha De Pernambuco",
-                  "u": "https://www.folhape.com.br/cultura/harry-potter-estreia-nova-serie-em-meio-a-polemicas-em-torno-de-jk/531593/"
+                  "o": "O Estado de S. Paulo,",
+                  "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-da-hbo-respeita-o-legado-e-aperfeicoa-a-adaptacao/"
                 }
               ]
             },
             {
-              "t": "Harry Potter: nova série fiel aos livros estreia neste Natal",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Hoje Em Dia",
-                  "u": "https://www.hojeemdia.com.br/entretenimento/harry-potter-nova-serie-fiel-aos-livros-estreia-neste-natal-1.1145819"
-                }
-              ]
-            },
-            {
-              "t": "Harry Potter: descubra quem é quem na série da HBO sobre o bruxinho",
+              "t": "Quem é Lox Pratt, o novo Draco Malfoy de Harry Potter? Saiba mais sobre o ator",
               "vol": 1,
               "senti": "neu",
               "pf": "Imprensa",
@@ -162,13 +162,13 @@
               "pct": 50,
               "src": [
                 {
-                  "o": "Metrópoles",
-                  "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-descubra-quem-e-quem-na-serie-sobre-o-bruxinho-da-hbo"
+                  "o": "O Estado de S. Paulo,",
+                  "u": "https://www.estadao.com.br/minha-serie/play/quem-e-lox-pratt-o-novo-draco-malfoy-de-harry-potter-saiba-mais-sobre-o-ator/"
                 }
               ]
             },
             {
-              "t": "Primeiras impressões da série Harry Potter e a Pedra Filosofal, da HBO",
+              "t": "Warwick Davis volta a Harry Potter em série da HBO",
               "vol": 1,
               "senti": "pos",
               "pf": "Imprensa",
@@ -178,13 +178,13 @@
               "pct": 50,
               "src": [
                 {
-                  "o": "Omelete",
-                  "u": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-hbo-primeiras-impressoes-critica-episodios-1-2"
+                  "o": "Diário do Centro do Mundo",
+                  "u": "https://www.diariodocentrodomundo.com.br/essencial/warwick-davis-volta-harry-potter-serie-hbo/"
                 }
               ]
             },
             {
-              "t": "Com spoilers: nova série de Harry Potter me emocionou logo na estreia",
+              "t": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
               "vol": 1,
               "senti": "pos",
               "pf": "Imprensa",
@@ -194,85 +194,91 @@
               "pct": 50,
               "src": [
                 {
-                  "o": "Metrópoles",
-                  "u": "https://www.metropoles.com/colunas/metropoles-games/com-spoilers-nova-serie-de-harry-potter-me-emocionou-logo-na-estreia"
+                  "o": "O GLOBO",
+                  "u": "https://oglobo.globo.com/cultura/noticia/2026/12/25/quem-e-o-unico-ator-dos-filmes-de-harry-potter-a-retornar-na-nova-serie-da-hbo.ghtml"
                 }
               ]
             }
           ],
           "coverage": [
             {
-              "o": "O Tempo",
-              "u": "https://www.otempo.com.br/entretenimento/filmes-e-series/2026/12/25/harry-potter-quando-estreiam-todos-os-episodios-da-nova-serie",
-              "title": "Harry Potter: quando estreiam todos os episódios da nova série?",
+              "o": "Diário do Centro do Mundo",
+              "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-calendario-episodios-serie-hbo/",
+              "title": "veja calendário de episódios da série da HBO",
               "cat": "pos",
-              "time": "25 dez, 16:30",
+              "time": "25 dez, 23:24",
               "scope": "Portal BR"
             },
             {
-              "o": "Folha De Pernambuco",
-              "u": "https://www.folhape.com.br/cultura/harry-potter-estreia-nova-serie-em-meio-a-polemicas-em-torno-de-jk/531593/",
-              "title": "Harry Potter estreia nova série em meio a polêmicas em torno de J.K. Rowling; entenda",
+              "o": "Veja",
+              "u": "https://veja.abril.com.br/brasil/o-medo-pode-levar-qualquer-um-a-fazer-coisas-loucas-daniel-rigby-fala-sobre-interpretar-o-tio-valter-em-harry-potter/",
+              "title": "“O medo pode levar qualquer um a fazer coisas loucas”: Daniel Rigby fala sobre interpretar o Tio Valter em Harry Potter",
+              "cat": "esp",
+              "time": "25 dez, 23:00",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "O Estado de S. Paulo,",
+              "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-da-hbo-respeita-o-legado-e-aperfeicoa-a-adaptacao/",
+              "title": "Crítica: Harry Potter da HBO respeita o legado e aperfeiçoa a adaptação",
               "cat": "neg",
-              "time": "25 dez, 16:00",
+              "time": "25 dez, 22:49",
               "scope": "Portal BR"
             },
             {
-              "o": "Hoje Em Dia",
-              "u": "https://www.hojeemdia.com.br/entretenimento/harry-potter-nova-serie-fiel-aos-livros-estreia-neste-natal-1.1145819",
-              "title": "Harry Potter: nova série fiel aos livros estreia neste Natal",
-              "cat": "pos",
-              "time": "25 dez, 15:18",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Metrópoles",
-              "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-descubra-quem-e-quem-na-serie-sobre-o-bruxinho-da-hbo",
-              "title": "Harry Potter: descubra quem é quem na série da HBO sobre o bruxinho",
+              "o": "O Estado de S. Paulo,",
+              "u": "https://www.estadao.com.br/minha-serie/play/quem-e-lox-pratt-o-novo-draco-malfoy-de-harry-potter-saiba-mais-sobre-o-ator/",
+              "title": "Quem é Lox Pratt, o novo Draco Malfoy de Harry Potter? Saiba mais sobre o ator",
               "cat": "neu",
-              "time": "25 dez, 15:02",
+              "time": "25 dez, 21:59",
               "scope": "Portal BR"
             },
             {
-              "o": "Omelete",
-              "u": "https://www.omelete.com.br/series-tv/harry-potter-e-a-pedra-filosofal-hbo-primeiras-impressoes-critica-episodios-1-2",
-              "title": "Primeiras impressões da série Harry Potter e a Pedra Filosofal, da HBO",
-              "cat": "pos",
-              "time": "25 dez, 14:52",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Metrópoles",
-              "u": "https://www.metropoles.com/colunas/metropoles-games/com-spoilers-nova-serie-de-harry-potter-me-emocionou-logo-na-estreia",
-              "title": "Com spoilers: nova série de Harry Potter me emocionou logo na estreia",
-              "cat": "pos",
-              "time": "25 dez, 14:44",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Metrópoles",
-              "u": "https://www.metropoles.com/entretenimento/harry-potter-o-que-aparece-na-serie-que-nao-aparece-no-filme",
-              "title": "Harry Potter: o que aparece na série que não aparece no filme",
+              "o": "Diário do Centro do Mundo",
+              "u": "https://www.diariodocentrodomundo.com.br/essencial/warwick-davis-volta-harry-potter-serie-hbo/",
+              "title": "Warwick Davis volta a Harry Potter em série da HBO",
               "cat": "nos",
-              "time": "25 dez, 14:41",
+              "time": "25 dez, 20:31",
               "scope": "Portal BR"
             },
             {
               "o": "O GLOBO",
-              "u": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/25/harry-potter-e-a-pedra-filosofal-veja-quem-e-quem-na-serie-da-hbo-max-sobre-o-bruxinho.ghtml",
-              "title": "'Harry Potter e a pedra filosofal': Veja quem é quem na série da HBO Max sobre o bruxinho",
+              "u": "https://oglobo.globo.com/cultura/noticia/2026/12/25/quem-e-o-unico-ator-dos-filmes-de-harry-potter-a-retornar-na-nova-serie-da-hbo.ghtml",
+              "title": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
+              "cat": "nos",
+              "time": "25 dez, 20:14",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Metrópoles",
+              "u": "https://www.metropoles.com/entretenimento/harry-potter-veja-como-foi-a-primeira-aparicao-de-voldemort-na-serie",
+              "title": "Harry Potter: veja como foi a primeira aparição de Voldemort na série",
               "cat": "neu",
-              "time": "25 dez, 13:07",
+              "time": "25 dez, 19:25",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "CNN Brasil",
+              "u": "https://www.cnnbrasil.com.br/pop/streaming/mcgonagall-beberia-uisque-puro-elenco-de-harry-potter-revela-bastidores-da-serie/",
+              "title": "\"McGonagall beberia uísque puro\": elenco de \"Harry Potter\" revela bastidores da série",
+              "cat": "pos",
+              "time": "25 dez, 19:06",
               "scope": "Portal BR"
             }
           ],
           "creators": [],
           "risks": [
             {
-              "t": "Risco baixo na cobertura editorial",
-              "sev": "low",
-              "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
-              "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+              "t": "Comparação com os filmes originais",
+              "sev": "mid",
+              "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+              "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+            },
+            {
+              "t": "Sensibilidade em torno de elenco",
+              "sev": "mid",
+              "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+              "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
             }
           ],
           "heroOpp": {
@@ -315,7 +321,7 @@
       "weeks": {
         "w0": {
           "label": "23–26 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "21 matérias",
@@ -323,7 +329,7 @@
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+47",
+              "v": "+42",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -342,8 +348,8 @@
             }
           },
           "senti": {
-            "pos": 57,
-            "neu": 33,
+            "pos": 52,
+            "neu": 38,
             "neg": 10,
             "tone": "Consolidação semanal por data real das matérias"
           },
@@ -358,38 +364,38 @@
           ],
           "stack": [
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ],
             [
-              57,
-              33,
+              52,
+              38,
               10
             ]
           ],
@@ -397,12 +403,12 @@
             {
               "name": "Imprensa",
               "vol": 21,
-              "senti": "pos",
+              "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 57,
+                "p": 52,
                 "n": 10,
-                "g": 33
+                "g": 38
               }
             }
           ],
@@ -577,6 +583,12 @@
               "sev": "mid",
               "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
               "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+            },
+            {
+              "t": "Sensibilidade em torno de elenco",
+              "sev": "mid",
+              "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+              "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
             }
           ],
           "heroOpp": {
@@ -617,7 +629,7 @@
         },
         "w-1": {
           "label": "16–22 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "22 matérias",
@@ -919,7 +931,7 @@
         },
         "w-2": {
           "label": "9–15 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "7 matérias",
@@ -1213,7 +1225,7 @@
         },
         "w-3": {
           "label": "2–8 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1521,7 +1533,7 @@
         },
         "w-4": {
           "label": "25 nov–1 dez 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1823,7 +1835,7 @@
         },
         "w-5": {
           "label": "18–24 nov 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -2037,7 +2049,7 @@
         },
         "w-6": {
           "label": "11–17 nov 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -2339,7 +2351,7 @@
         },
         "w-7": {
           "label": "4–10 nov 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2607,7 +2619,7 @@
         },
         "w-8": {
           "label": "28 out–3 nov 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2909,7 +2921,7 @@
         },
         "w-9": {
           "label": "21–27 out 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3099,7 +3111,7 @@
         },
         "w-10": {
           "label": "14–20 out 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3234,7 +3246,7 @@
         },
         "w-11": {
           "label": "7–13 out 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -3400,7 +3412,7 @@
         },
         "w-12": {
           "label": "30 set–6 out 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3590,7 +3602,7 @@
         },
         "w-13": {
           "label": "23–29 set 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3725,7 +3737,7 @@
         },
         "w-14": {
           "label": "16–22 set 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3939,7 +3951,7 @@
         },
         "w-15": {
           "label": "9–15 set 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4207,7 +4219,7 @@
         },
         "w-16": {
           "label": "2–8 set 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4515,7 +4527,7 @@
         },
         "w-17": {
           "label": "26 ago–1 set 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4777,7 +4789,7 @@
         },
         "w-18": {
           "label": "19–25 ago 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4991,7 +5003,7 @@
         },
         "w-19": {
           "label": "12–18 ago 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5205,7 +5217,7 @@
         },
         "w-20": {
           "label": "5–11 ago 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5395,7 +5407,7 @@
         },
         "w-21": {
           "label": "29 jul–4 ago 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5530,7 +5542,7 @@
         },
         "w-22": {
           "label": "22–28 jul 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5750,7 +5762,7 @@
         },
         "w-23": {
           "label": "15–21 jul 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5940,7 +5952,7 @@
         },
         "w-24": {
           "label": "8–14 jul 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6106,7 +6118,7 @@
         },
         "w-25": {
           "label": "1–7 jul 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6272,7 +6284,7 @@
         },
         "w-26": {
           "label": "24–30 jun 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6407,7 +6419,7 @@
         },
         "w-27": {
           "label": "17–23 jun 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6542,7 +6554,7 @@
         },
         "w-28": {
           "label": "10–16 jun 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6738,7 +6750,7 @@
         },
         "w-29": {
           "label": "3–9 jun 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6873,7 +6885,7 @@
         },
         "w-30": {
           "label": "27 mai–2 jun 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7008,7 +7020,7 @@
         },
         "w-31": {
           "label": "20–26 mai 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7143,7 +7155,7 @@
         },
         "w-32": {
           "label": "13–19 mai 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7278,7 +7290,7 @@
         },
         "w-33": {
           "label": "6–12 mai 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7413,7 +7425,7 @@
         },
         "w-34": {
           "label": "29 abr–5 mai 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7548,7 +7560,7 @@
         },
         "w-35": {
           "label": "22–28 abr 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7683,7 +7695,7 @@
         },
         "w-36": {
           "label": "15–21 abr 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7818,7 +7830,7 @@
         },
         "w-37": {
           "label": "8–14 abr 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7953,7 +7965,7 @@
         },
         "w-38": {
           "label": "1–7 abr 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -8088,7 +8100,7 @@
         },
         "w-39": {
           "label": "25–31 mar 2026",
-          "updated": "26 dez 2026, 01:46",
+          "updated": "26 dez 2026, 08:27",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
