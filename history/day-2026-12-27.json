@@ -1,16 +1,16 @@
 {
   "label": "27 dez 2026",
-  "updated": "27 dez 2026, 05:16",
+  "updated": "27 dez 2026, 12:52",
   "kpi": {
     "mentions": {
-      "v": "15 matérias",
-      "d": 5,
+      "v": "10 matérias",
+      "d": -5,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+24",
+      "v": "+20",
       "suf": "/100",
-      "d": -6,
+      "d": -4,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,16 +20,16 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "91",
+      "v": "90",
       "suf": "/100",
       "d": -1,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 42,
-    "neu": 41,
-    "neg": 17,
+    "pos": 40,
+    "neu": 40,
+    "neg": 20,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
@@ -38,15 +38,10 @@
     10,
     10,
     10,
-    10,
-    15
+    15,
+    10
   ],
   "stack": [
-    [
-      60,
-      40,
-      0
-    ],
     [
       60,
       20,
@@ -76,22 +71,59 @@
       42,
       41,
       17
+    ],
+    [
+      40,
+      40,
+      20
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 15,
+      "vol": 10,
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 42,
-        "n": 17,
-        "g": 41
+        "p": 40,
+        "n": 20,
+        "g": 40
       }
     }
   ],
   "narratives": [
+    {
+      "t": "J.K. Rowling provoca reações com resposta no X",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/"
+        }
+      ]
+    },
+    {
+      "t": "veja quando estreia o episódio 3",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo"
+        }
+      ]
+    },
     {
       "t": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
       "vol": 1,
@@ -155,41 +187,25 @@
           "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7559859-desta-vez-fizemos-direito-diz-j-k-rowling-sobre-nova-serie-de-harry-potter.html"
         }
       ]
-    },
-    {
-      "t": "Com nova série de Harry Potter, J.K. Rowling dispensa filmes: “Fizemos certa dessa vez”",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Veja",
-          "u": "https://veja.abril.com.br/cultura/com-nova-serie-de-harry-potter-j-k-rowling-dispensa-filmes-fizemos-certa-dessa-vez/"
-        }
-      ]
-    },
-    {
-      "t": "Novo Snape de Harry Potter divide fãs e reacende debate sobre Alan Rickman",
-      "vol": 1,
-      "senti": "neg",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Metrópoles",
-          "u": "https://www.metropoles.com/entretenimento/novo-snape-de-harry-potter-divide-fas-e-reacende-debate-sobre-alan-rickman"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/",
+      "title": "J.K. Rowling provoca reações com resposta no X",
+      "cat": "neu",
+      "time": "27 dez, 02:04",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo",
+      "title": "veja quando estreia o episódio 3",
+      "cat": "pos",
+      "time": "27 dez, 00:13",
+      "scope": "Portal BR"
+    },
     {
       "o": "Omelete",
       "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido",
@@ -237,22 +253,6 @@
       "cat": "neg",
       "time": "26 dez, 15:44",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/colunas/metropoles-games/j-k-rowling-elogia-nova-serie-de-harry-potter-desta-vez-acertamos",
-      "title": "J.K. Rowling elogia nova série de Harry Potter: “Desta vez, acertamos”",
-      "cat": "pos",
-      "time": "26 dez, 13:07",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Estado de Minas",
-      "u": "https://www.em.com.br/cultura/2026/12/7559794-nova-serie-de-harry-potter-comeca-com-cena-que-nao-existe-no-filme.html",
-      "title": "Nova série de 'Harry Potter' começa com cena que não existe no filme",
-      "cat": "neu",
-      "time": "26 dez, 12:34",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "12"
+        "10"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 15,
+    "base_count": 10,
     "unit": "matérias",
-    "net": 24,
-    "buzz": 91,
-    "news_count": 15,
+    "net": 20,
+    "buzz": 90,
+    "news_count": 10,
     "social_mentions": 0
   }
 }
