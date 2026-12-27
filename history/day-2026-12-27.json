@@ -1,0 +1,310 @@
+{
+  "label": "27 dez 2026",
+  "updated": "27 dez 2026, 05:16",
+  "kpi": {
+    "mentions": {
+      "v": "15 matérias",
+      "d": 5,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+24",
+      "suf": "/100",
+      "d": -6,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "91",
+      "suf": "/100",
+      "d": -1,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 42,
+    "neu": 41,
+    "neg": 17,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    15
+  ],
+  "stack": [
+    [
+      60,
+      40,
+      0
+    ],
+    [
+      60,
+      20,
+      20
+    ],
+    [
+      50,
+      40,
+      10
+    ],
+    [
+      50,
+      40,
+      10
+    ],
+    [
+      50,
+      40,
+      10
+    ],
+    [
+      40,
+      50,
+      10
+    ],
+    [
+      42,
+      41,
+      17
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 15,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 42,
+        "n": 17,
+        "g": 41
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter estreia com 2,7 milhões de fãs no Reino Unido",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "UOL",
+          "u": "https://www.uol.com.br/splash/noticias/2026/12/26/harry-potter-da-a-hbo-maior-audiencia-no-reino-unido-desde-2019.ghtm"
+        }
+      ]
+    },
+    {
+      "t": "Série de Harry Potter retira menção ao Brasil e revolta fãs. Entenda",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda"
+        }
+      ]
+    },
+    {
+      "t": "\"Desta vez, fizemos direito\", diz J.K. Rowling sobre nova série de Harry Potter",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Braziliense",
+          "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7559859-desta-vez-fizemos-direito-diz-j-k-rowling-sobre-nova-serie-de-harry-potter.html"
+        }
+      ]
+    },
+    {
+      "t": "Com nova série de Harry Potter, J.K. Rowling dispensa filmes: “Fizemos certa dessa vez”",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/com-nova-serie-de-harry-potter-j-k-rowling-dispensa-filmes-fizemos-certa-dessa-vez/"
+        }
+      ]
+    },
+    {
+      "t": "Novo Snape de Harry Potter divide fãs e reacende debate sobre Alan Rickman",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/entretenimento/novo-snape-de-harry-potter-divide-fas-e-reacende-debate-sobre-alan-rickman"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido",
+      "title": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
+      "cat": "neu",
+      "time": "26 dez, 19:05",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/noticias/2026/12/26/harry-potter-da-a-hbo-maior-audiencia-no-reino-unido-desde-2019.ghtm",
+      "title": "Harry Potter estreia com 2,7 milhões de fãs no Reino Unido",
+      "cat": "pos",
+      "time": "26 dez, 18:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda",
+      "title": "Série de Harry Potter retira menção ao Brasil e revolta fãs. Entenda",
+      "cat": "neu",
+      "time": "26 dez, 17:47",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Braziliense",
+      "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7559859-desta-vez-fizemos-direito-diz-j-k-rowling-sobre-nova-serie-de-harry-potter.html",
+      "title": "\"Desta vez, fizemos direito\", diz J.K. Rowling sobre nova série de Harry Potter",
+      "cat": "neg",
+      "time": "26 dez, 16:20",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/com-nova-serie-de-harry-potter-j-k-rowling-dispensa-filmes-fizemos-certa-dessa-vez/",
+      "title": "Com nova série de Harry Potter, J.K. Rowling dispensa filmes: “Fizemos certa dessa vez”",
+      "cat": "nos",
+      "time": "26 dez, 15:47",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/entretenimento/novo-snape-de-harry-potter-divide-fas-e-reacende-debate-sobre-alan-rickman",
+      "title": "Novo Snape de Harry Potter divide fãs e reacende debate sobre Alan Rickman",
+      "cat": "neg",
+      "time": "26 dez, 15:44",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/j-k-rowling-elogia-nova-serie-de-harry-potter-desta-vez-acertamos",
+      "title": "J.K. Rowling elogia nova série de Harry Potter: “Desta vez, acertamos”",
+      "cat": "pos",
+      "time": "26 dez, 13:07",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7559794-nova-serie-de-harry-potter-comeca-com-cena-que-nao-existe-no-filme.html",
+      "title": "Nova série de 'Harry Potter' começa com cena que não existe no filme",
+      "cat": "neu",
+      "time": "26 dez, 12:34",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Comparação com os filmes originais",
+      "sev": "mid",
+      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
+      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 15,
+    "unit": "matérias",
+    "net": 24,
+    "buzz": 91,
+    "news_count": 15,
+    "social_mentions": 0
+  }
+}
