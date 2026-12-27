@@ -1,6 +1,6 @@
 {
   "label": "26 dez 2026",
-  "updated": "26 dez 2026, 18:26",
+  "updated": "26 dez 2026, 22:12",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
@@ -8,9 +8,9 @@
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+40",
+      "v": "+30",
       "suf": "/100",
-      "d": 0,
+      "d": -10,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,15 +20,15 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "95",
+      "v": "92",
       "suf": "/100",
-      "d": 0,
+      "d": -3,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 50,
-    "neu": 40,
+    "pos": 40,
+    "neu": 50,
     "neg": 10,
     "tone": "Cobertura real coletada; social não conectado"
   },
@@ -42,11 +42,6 @@
     10
   ],
   "stack": [
-    [
-      80,
-      10,
-      10
-    ],
     [
       80,
       10,
@@ -76,6 +71,11 @@
       50,
       40,
       10
+    ],
+    [
+      40,
+      50,
+      10
     ]
   ],
   "platforms": [
@@ -85,13 +85,45 @@
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 50,
+        "p": 40,
         "n": 10,
-        "g": 40
+        "g": 50
       }
     }
   ],
   "narratives": [
+    {
+      "t": "J.K. Rowling elogia nova série de Harry Potter: “Desta vez, acertamos”",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/metropoles-games/j-k-rowling-elogia-nova-serie-de-harry-potter-desta-vez-acertamos"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de 'Harry Potter' começa com cena que não existe no filme",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7559794-nova-serie-de-harry-potter-comeca-com-cena-que-nao-existe-no-filme.html"
+        }
+      ]
+    },
     {
       "t": "Harry Potter: quando o terceiro episódio da série será lançado?",
       "vol": 1,
@@ -155,41 +187,25 @@
           "u": "https://www.estadao.com.br/minha-serie/play/harry-potter-da-hbo-respeita-o-legado-e-aperfeicoa-a-adaptacao/"
         }
       ]
-    },
-    {
-      "t": "Quem é Lox Pratt, o novo Draco Malfoy de Harry Potter? Saiba mais sobre o ator",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/play/quem-e-lox-pratt-o-novo-draco-malfoy-de-harry-potter-saiba-mais-sobre-o-ator/"
-        }
-      ]
-    },
-    {
-      "t": "Warwick Davis volta a Harry Potter em série da HBO",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diário do Centro do Mundo",
-          "u": "https://www.diariodocentrodomundo.com.br/essencial/warwick-davis-volta-harry-potter-serie-hbo/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/metropoles-games/j-k-rowling-elogia-nova-serie-de-harry-potter-desta-vez-acertamos",
+      "title": "J.K. Rowling elogia nova série de Harry Potter: “Desta vez, acertamos”",
+      "cat": "pos",
+      "time": "26 dez, 13:07",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7559794-nova-serie-de-harry-potter-comeca-com-cena-que-nao-existe-no-filme.html",
+      "title": "Nova série de 'Harry Potter' começa com cena que não existe no filme",
+      "cat": "neu",
+      "time": "26 dez, 12:34",
+      "scope": "Portal BR"
+    },
     {
       "o": "Tribuna Do Norte",
       "u": "https://tribunadonorte.com.br/viver/harry-potter-quando-o-terceiro-episodio-da-serie-sera-lancado/",
@@ -237,32 +253,10 @@
       "cat": "nos",
       "time": "25 dez, 20:31",
       "scope": "Portal BR"
-    },
-    {
-      "o": "O GLOBO",
-      "u": "https://oglobo.globo.com/cultura/noticia/2026/12/25/quem-e-o-unico-ator-dos-filmes-de-harry-potter-a-retornar-na-nova-serie-da-hbo.ghtml",
-      "title": "Quem é o único ator dos filmes de 'Harry Potter' a retornar na nova série da HBO",
-      "cat": "nos",
-      "time": "25 dez, 20:14",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/entretenimento/harry-potter-veja-como-foi-a-primeira-aparicao-de-voldemort-na-serie",
-      "title": "Harry Potter: veja como foi a primeira aparição de Voldemort na série",
-      "cat": "neu",
-      "time": "25 dez, 19:25",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
   "risks": [
-    {
-      "t": "Comparação com os filmes originais",
-      "sev": "mid",
-      "d": "A cobertura pode reacender comparação com a saga original e expectativa de fidelidade aos livros.",
-      "rec": "Reforçar que a série é uma nova adaptação com espaço para aprofundamento narrativo."
-    },
     {
       "t": "Sensibilidade em torno de elenco",
       "sev": "mid",
@@ -308,8 +302,8 @@
   "_raw": {
     "base_count": 10,
     "unit": "matérias",
-    "net": 40,
-    "buzz": 95,
+    "net": 30,
+    "buzz": 92,
     "news_count": 10,
     "social_mentions": 0
   }
