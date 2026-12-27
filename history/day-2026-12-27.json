@@ -1,16 +1,16 @@
 {
   "label": "27 dez 2026",
-  "updated": "27 dez 2026, 12:52",
+  "updated": "27 dez 2026, 17:23",
   "kpi": {
     "mentions": {
       "v": "10 matérias",
-      "d": -5,
+      "d": 0,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
       "v": "+20",
       "suf": "/100",
-      "d": -4,
+      "d": 0,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,7 +22,7 @@
     "buzz": {
       "v": "90",
       "suf": "/100",
-      "d": -1,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
@@ -37,16 +37,11 @@
     10,
     10,
     10,
-    10,
     15,
+    10,
     10
   ],
   "stack": [
-    [
-      60,
-      20,
-      20
-    ],
     [
       50,
       40,
@@ -76,6 +71,11 @@
       40,
       40,
       20
+    ],
+    [
+      40,
+      40,
+      20
     ]
   ],
   "platforms": [
@@ -92,6 +92,22 @@
     }
   ],
   "narratives": [
+    {
+      "t": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos"
+        }
+      ]
+    },
     {
       "t": "J.K. Rowling provoca reações com resposta no X",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda"
         }
       ]
-    },
-    {
-      "t": "\"Desta vez, fizemos direito\", diz J.K. Rowling sobre nova série de Harry Potter",
-      "vol": 1,
-      "senti": "neg",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Correio Braziliense",
-          "u": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7559859-desta-vez-fizemos-direito-diz-j-k-rowling-sobre-nova-serie-de-harry-potter.html"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos",
+      "title": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
+      "cat": "neu",
+      "time": "27 dez, 07:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Diário do Centro do Mundo",
       "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/",
@@ -244,14 +252,6 @@
       "title": "Com nova série de Harry Potter, J.K. Rowling dispensa filmes: “Fizemos certa dessa vez”",
       "cat": "nos",
       "time": "26 dez, 15:47",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/entretenimento/novo-snape-de-harry-potter-divide-fas-e-reacende-debate-sobre-alan-rickman",
-      "title": "Novo Snape de Harry Potter divide fãs e reacende debate sobre Alan Rickman",
-      "cat": "neg",
-      "time": "26 dez, 15:44",
       "scope": "Portal BR"
     }
   ],
