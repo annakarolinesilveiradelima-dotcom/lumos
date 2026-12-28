@@ -1,6 +1,6 @@
 {
   "label": "28 dez 2026",
-  "updated": "28 dez 2026, 04:45",
+  "updated": "28 dez 2026, 15:37",
   "kpi": {
     "mentions": {
       "v": "13 matérias",
@@ -8,9 +8,9 @@
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+16",
+      "v": "+8",
       "suf": "/100",
-      "d": 8,
+      "d": -8,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "89",
+      "v": "87",
       "suf": "/100",
-      "d": 2,
+      "d": -2,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 42,
-    "neu": 33,
+    "pos": 33,
+    "neu": 42,
     "neg": 25,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     10,
-    10,
     15,
     10,
     10,
     13,
+    13,
     13
   ],
   "stack": [
-    [
-      50,
-      40,
-      10
-    ],
     [
       40,
       50,
@@ -76,6 +71,11 @@
       42,
       33,
       25
+    ],
+    [
+      33,
+      42,
+      25
     ]
   ],
   "platforms": [
@@ -85,13 +85,29 @@
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 42,
+        "p": 33,
         "n": 25,
-        "g": 33
+        "g": 42
       }
     }
   ],
   "narratives": [
+    {
+      "t": "HBO lança novo trailer de ‘Harry Potter’ e antecipa novidades dos próximos episódios",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Folha De Boa Vista",
+          "u": "https://www.folhabv.com.br/cotidiano/hbo-lanca-novo-trailer-de-harry-potter-e-antecipa-novidades-dos-proximos-episodios/"
+        }
+      ]
+    },
     {
       "t": "Nova série de Harry Potter alcança 2,7 milhões de espectadores no Reino Unido em estreia",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo"
         }
       ]
-    },
-    {
-      "t": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Omelete",
-          "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Folha De Boa Vista",
+      "u": "https://www.folhabv.com.br/cotidiano/hbo-lanca-novo-trailer-de-harry-potter-e-antecipa-novidades-dos-proximos-episodios/",
+      "title": "HBO lança novo trailer de ‘Harry Potter’ e antecipa novidades dos próximos episódios",
+      "cat": "neu",
+      "time": "27 dez, 22:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Veja",
       "u": "https://veja.abril.com.br/cultura/nova-serie-de-harry-potter-alcanca-27-milhoes-de-espectadores-no-reino-unido-em-estreia/",
@@ -245,14 +253,6 @@
       "cat": "pos",
       "time": "26 dez, 18:43",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Metrópoles",
-      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda",
-      "title": "Série de Harry Potter retira menção ao Brasil e revolta fãs. Entenda",
-      "cat": "neu",
-      "time": "26 dez, 17:47",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -302,8 +302,8 @@
   "_raw": {
     "base_count": 13,
     "unit": "matérias",
-    "net": 16,
-    "buzz": 89,
+    "net": 8,
+    "buzz": 87,
     "news_count": 13,
     "social_mentions": 0
   }
