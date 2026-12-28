@@ -1,0 +1,310 @@
+{
+  "label": "28 dez 2026",
+  "updated": "28 dez 2026, 04:45",
+  "kpi": {
+    "mentions": {
+      "v": "13 matérias",
+      "d": 0,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+16",
+      "suf": "/100",
+      "d": 8,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "89",
+      "suf": "/100",
+      "d": 2,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 42,
+    "neu": 33,
+    "neg": 25,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    10,
+    15,
+    10,
+    10,
+    13,
+    13
+  ],
+  "stack": [
+    [
+      50,
+      40,
+      10
+    ],
+    [
+      40,
+      50,
+      10
+    ],
+    [
+      42,
+      41,
+      17
+    ],
+    [
+      40,
+      40,
+      20
+    ],
+    [
+      40,
+      40,
+      20
+    ],
+    [
+      33,
+      42,
+      25
+    ],
+    [
+      42,
+      33,
+      25
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 13,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 42,
+        "n": 25,
+        "g": 33
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Nova série de Harry Potter alcança 2,7 milhões de espectadores no Reino Unido em estreia",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/nova-serie-de-harry-potter-alcanca-27-milhoes-de-espectadores-no-reino-unido-em-estreia/"
+        }
+      ]
+    },
+    {
+      "t": "Nova série de Harry Potter da HBO supera polêmicas e recupera a magia dos livros",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/nova-serie-de-harry-potter-da-hbo-supera-polemicas-e-recupera-a-magia-dos-livros/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Metrópoles",
+          "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos"
+        }
+      ]
+    },
+    {
+      "t": "J.K. Rowling provoca reações com resposta no X",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/"
+        }
+      ]
+    },
+    {
+      "t": "veja quando estreia o episódio 3",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Tempo",
+          "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/nova-serie-de-harry-potter-alcanca-27-milhoes-de-espectadores-no-reino-unido-em-estreia/",
+      "title": "Nova série de Harry Potter alcança 2,7 milhões de espectadores no Reino Unido em estreia",
+      "cat": "pos",
+      "time": "27 dez, 18:53",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/nova-serie-de-harry-potter-da-hbo-supera-polemicas-e-recupera-a-magia-dos-livros/",
+      "title": "Nova série de Harry Potter da HBO supera polêmicas e recupera a magia dos livros",
+      "cat": "neg",
+      "time": "27 dez, 11:55",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos",
+      "title": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
+      "cat": "neu",
+      "time": "27 dez, 07:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/",
+      "title": "J.K. Rowling provoca reações com resposta no X",
+      "cat": "neu",
+      "time": "27 dez, 02:04",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Tempo",
+      "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo",
+      "title": "veja quando estreia o episódio 3",
+      "cat": "pos",
+      "time": "27 dez, 00:13",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido",
+      "title": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
+      "cat": "neu",
+      "time": "26 dez, 19:05",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "UOL",
+      "u": "https://www.uol.com.br/splash/noticias/2026/12/26/harry-potter-da-a-hbo-maior-audiencia-no-reino-unido-desde-2019.ghtm",
+      "title": "Harry Potter estreia com 2,7 milhões de fãs no Reino Unido",
+      "cat": "pos",
+      "time": "26 dez, 18:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Metrópoles",
+      "u": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda",
+      "title": "Série de Harry Potter retira menção ao Brasil e revolta fãs. Entenda",
+      "cat": "neu",
+      "time": "26 dez, 17:47",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Risco baixo na cobertura editorial",
+      "sev": "low",
+      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 13,
+    "unit": "matérias",
+    "net": 16,
+    "buzz": 89,
+    "news_count": 13,
+    "social_mentions": 0
+  }
+}
