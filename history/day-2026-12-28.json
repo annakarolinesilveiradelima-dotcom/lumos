@@ -1,16 +1,16 @@
 {
   "label": "28 dez 2026",
-  "updated": "28 dez 2026, 15:37",
+  "updated": "28 dez 2026, 23:11",
   "kpi": {
     "mentions": {
-      "v": "13 matérias",
-      "d": 0,
+      "v": "17 matérias",
+      "d": 4,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
       "v": "+8",
       "suf": "/100",
-      "d": -8,
+      "d": 0,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -22,31 +22,26 @@
     "buzz": {
       "v": "87",
       "suf": "/100",
-      "d": -2,
+      "d": 0,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 33,
-    "neu": 42,
-    "neg": 25,
+    "pos": 17,
+    "neu": 75,
+    "neg": 8,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     15,
     10,
     10,
     13,
     13,
-    13
+    13,
+    17
   ],
   "stack": [
-    [
-      40,
-      50,
-      10
-    ],
     [
       42,
       41,
@@ -76,22 +71,75 @@
       33,
       42,
       25
+    ],
+    [
+      17,
+      75,
+      8
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 13,
+      "vol": 17,
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 33,
-        "n": 25,
-        "g": 42
+        "p": 17,
+        "n": 8,
+        "g": 75
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Série de Harry Potter resgata detalhes dos livros e muda cenas do primeiro filme",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diaro Da Manha",
+          "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-resgata-detalhes-dos-livros-e-muda-cenas-do-primeiro-filme/"
+        }
+      ]
+    },
+    {
+      "t": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Olhar Digital",
+          "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/"
+        }
+      ]
+    },
+    {
+      "t": "Série “Harry Potter e a Pedra Filosofal” entra para a história e quebra recordes na HBO Max",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Do Povo",
+          "u": "https://www.correiodopovo.com.br/arteagenda/serie-harry-potter-e-a-pedra-filosofal-entra-para-a-historia-e-quebra-recordes-na-hbo-max-1.1776436"
+        }
+      ]
+    },
     {
       "t": "HBO lança novo trailer de ‘Harry Potter’ e antecipa novidades dos próximos episódios",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.diariodocentrodomundo.com.br/nova-serie-de-harry-potter-da-hbo-supera-polemicas-e-recupera-a-magia-dos-livros/"
         }
       ]
-    },
-    {
-      "t": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Metrópoles",
-          "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos"
-        }
-      ]
-    },
-    {
-      "t": "J.K. Rowling provoca reações com resposta no X",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diário do Centro do Mundo",
-          "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/"
-        }
-      ]
-    },
-    {
-      "t": "veja quando estreia o episódio 3",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Tempo",
-          "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diaro Da Manha",
+      "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-resgata-detalhes-dos-livros-e-muda-cenas-do-primeiro-filme/",
+      "title": "Série de Harry Potter resgata detalhes dos livros e muda cenas do primeiro filme",
+      "cat": "neu",
+      "time": "28 dez, 12:29",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Olhar Digital",
+      "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/",
+      "title": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
+      "cat": "neu",
+      "time": "28 dez, 08:40",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Do Povo",
+      "u": "https://www.correiodopovo.com.br/arteagenda/serie-harry-potter-e-a-pedra-filosofal-entra-para-a-historia-e-quebra-recordes-na-hbo-max-1.1776436",
+      "title": "Série “Harry Potter e a Pedra Filosofal” entra para a história e quebra recordes na HBO Max",
+      "cat": "neu",
+      "time": "28 dez, 00:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Folha De Boa Vista",
       "u": "https://www.folhabv.com.br/cotidiano/hbo-lanca-novo-trailer-de-harry-potter-e-antecipa-novidades-dos-proximos-episodios/",
@@ -228,30 +252,6 @@
       "title": "J.K. Rowling provoca reações com resposta no X",
       "cat": "neu",
       "time": "27 dez, 02:04",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "O Tempo",
-      "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo",
-      "title": "veja quando estreia o episódio 3",
-      "cat": "pos",
-      "time": "27 dez, 00:13",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Omelete",
-      "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido",
-      "title": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
-      "cat": "neu",
-      "time": "26 dez, 19:05",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "UOL",
-      "u": "https://www.uol.com.br/splash/noticias/2026/12/26/harry-potter-da-a-hbo-maior-audiencia-no-reino-unido-desde-2019.ghtm",
-      "title": "Harry Potter estreia com 2,7 milhões de fãs no Reino Unido",
-      "cat": "pos",
-      "time": "26 dez, 18:43",
       "scope": "Portal BR"
     }
   ],
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 13,
+    "base_count": 17,
     "unit": "matérias",
     "net": 8,
     "buzz": 87,
-    "news_count": 13,
+    "news_count": 17,
     "social_mentions": 0
   }
 }

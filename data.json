@@ -1,5 +1,5 @@
 {
-  "generated_at": "28 dez 2026, 15:37",
+  "generated_at": "28 dez 2026, 23:11",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -11,17 +11,17 @@
       "days": {
         "d0": {
           "label": "28 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
-              "v": "13 matérias",
-              "d": 0,
+              "v": "17 matérias",
+              "d": 4,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
               "v": "+8",
               "suf": "/100",
-              "d": -8,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "87",
               "suf": "/100",
-              "d": -2,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 33,
-            "neu": 42,
-            "neg": 25,
+            "pos": 17,
+            "neu": 75,
+            "neg": 8,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            10,
             15,
             10,
             10,
             13,
             13,
-            13
+            13,
+            17
           ],
           "stack": [
-            [
-              40,
-              50,
-              10
-            ],
             [
               42,
               41,
@@ -87,22 +82,75 @@
               33,
               42,
               25
+            ],
+            [
+              17,
+              75,
+              8
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 13,
+              "vol": 17,
               "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 33,
-                "n": 25,
-                "g": 42
+                "p": 17,
+                "n": 8,
+                "g": 75
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Série de Harry Potter resgata detalhes dos livros e muda cenas do primeiro filme",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Diaro Da Manha",
+                  "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-resgata-detalhes-dos-livros-e-muda-cenas-do-primeiro-filme/"
+                }
+              ]
+            },
+            {
+              "t": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Olhar Digital",
+                  "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/"
+                }
+              ]
+            },
+            {
+              "t": "Série “Harry Potter e a Pedra Filosofal” entra para a história e quebra recordes na HBO Max",
+              "vol": 1,
+              "senti": "neu",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Correio Do Povo",
+                  "u": "https://www.correiodopovo.com.br/arteagenda/serie-harry-potter-e-a-pedra-filosofal-entra-para-a-historia-e-quebra-recordes-na-hbo-max-1.1776436"
+                }
+              ]
+            },
             {
               "t": "HBO lança novo trailer de ‘Harry Potter’ e antecipa novidades dos próximos episódios",
               "vol": 1,
@@ -150,57 +198,33 @@
                   "u": "https://www.diariodocentrodomundo.com.br/nova-serie-de-harry-potter-da-hbo-supera-polemicas-e-recupera-a-magia-dos-livros/"
                 }
               ]
-            },
-            {
-              "t": "Harry Potter bate recorde e rende maior audiência em sete anos à HBO",
-              "vol": 1,
-              "senti": "neu",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Metrópoles",
-                  "u": "https://www.metropoles.com/colunas/deixa-baixo/harry-potter-bate-recorde-se-transforma-na-maior-audiencia-da-hbo-em-7-anos"
-                }
-              ]
-            },
-            {
-              "t": "J.K. Rowling provoca reações com resposta no X",
-              "vol": 1,
-              "senti": "neu",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Diário do Centro do Mundo",
-                  "u": "https://www.diariodocentrodomundo.com.br/j-k-rowling-e-acusada-de-desejar-a-morte-de-responsavel-por-perfil-lgbt-no-x/"
-                }
-              ]
-            },
-            {
-              "t": "veja quando estreia o episódio 3",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "O Tempo",
-                  "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Diaro Da Manha",
+              "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-resgata-detalhes-dos-livros-e-muda-cenas-do-primeiro-filme/",
+              "title": "Série de Harry Potter resgata detalhes dos livros e muda cenas do primeiro filme",
+              "cat": "neu",
+              "time": "28 dez, 12:29",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Olhar Digital",
+              "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/",
+              "title": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
+              "cat": "neu",
+              "time": "28 dez, 08:40",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Correio Do Povo",
+              "u": "https://www.correiodopovo.com.br/arteagenda/serie-harry-potter-e-a-pedra-filosofal-entra-para-a-historia-e-quebra-recordes-na-hbo-max-1.1776436",
+              "title": "Série “Harry Potter e a Pedra Filosofal” entra para a história e quebra recordes na HBO Max",
+              "cat": "neu",
+              "time": "28 dez, 00:00",
+              "scope": "Portal BR"
+            },
             {
               "o": "Folha De Boa Vista",
               "u": "https://www.folhabv.com.br/cotidiano/hbo-lanca-novo-trailer-de-harry-potter-e-antecipa-novidades-dos-proximos-episodios/",
@@ -239,30 +263,6 @@
               "title": "J.K. Rowling provoca reações com resposta no X",
               "cat": "neu",
               "time": "27 dez, 02:04",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "O Tempo",
-              "u": "https://www.otempo.com.br/entretenimento/2026/12/26/quando-sai-o-episodio-3-da-serie-harry-potter-na-hbo-veja-o-calendario-completo",
-              "title": "veja quando estreia o episódio 3",
-              "cat": "pos",
-              "time": "27 dez, 00:13",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Omelete",
-              "u": "https://www.omelete.com.br/series-tv/harry-potter-pedra-filosofal-bate-recorde-audiencia-hbo-reino-unido",
-              "title": "Harry Potter e a Pedra Filosofal bate recorde de audiência da HBO no Reino Unido",
-              "cat": "neu",
-              "time": "26 dez, 19:05",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "UOL",
-              "u": "https://www.uol.com.br/splash/noticias/2026/12/26/harry-potter-da-a-hbo-maior-audiencia-no-reino-unido-desde-2019.ghtm",
-              "title": "Harry Potter estreia com 2,7 milhões de fãs no Reino Unido",
-              "cat": "pos",
-              "time": "26 dez, 18:43",
               "scope": "Portal BR"
             }
           ],
@@ -315,15 +315,15 @@
       "weeks": {
         "w0": {
           "label": "23–28 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
-              "v": "31 matérias",
+              "v": "34 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+29",
+              "v": "+26",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -342,67 +342,67 @@
             }
           },
           "senti": {
-            "pos": 42,
-            "neu": 45,
-            "neg": 13,
+            "pos": 38,
+            "neu": 50,
+            "neg": 12,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            31,
-            31,
-            31,
-            31,
-            31,
-            31,
-            31
+            34,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34
           ],
           "stack": [
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ],
             [
-              42,
-              45,
-              13
+              38,
+              50,
+              12
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 31,
+              "vol": 34,
               "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 42,
-                "n": 13,
-                "g": 45
+                "p": 38,
+                "n": 12,
+                "g": 50
               }
             }
           ],
@@ -599,7 +599,7 @@
               ],
               [
                 "Matérias",
-                "31"
+                "34"
               ],
               [
                 "Dados fictícios",
@@ -623,7 +623,7 @@
         },
         "w-1": {
           "label": "16–22 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "22 matérias",
@@ -925,7 +925,7 @@
         },
         "w-2": {
           "label": "9–15 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "7 matérias",
@@ -1219,7 +1219,7 @@
         },
         "w-3": {
           "label": "2–8 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1527,7 +1527,7 @@
         },
         "w-4": {
           "label": "25 nov–1 dez 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -1829,7 +1829,7 @@
         },
         "w-5": {
           "label": "18–24 nov 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -2043,7 +2043,7 @@
         },
         "w-6": {
           "label": "11–17 nov 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -2345,7 +2345,7 @@
         },
         "w-7": {
           "label": "4–10 nov 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2613,7 +2613,7 @@
         },
         "w-8": {
           "label": "28 out–3 nov 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -2915,7 +2915,7 @@
         },
         "w-9": {
           "label": "21–27 out 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3105,7 +3105,7 @@
         },
         "w-10": {
           "label": "14–20 out 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3240,7 +3240,7 @@
         },
         "w-11": {
           "label": "7–13 out 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -3406,7 +3406,7 @@
         },
         "w-12": {
           "label": "30 set–6 out 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3596,7 +3596,7 @@
         },
         "w-13": {
           "label": "23–29 set 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3731,7 +3731,7 @@
         },
         "w-14": {
           "label": "16–22 set 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -3945,7 +3945,7 @@
         },
         "w-15": {
           "label": "9–15 set 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4213,7 +4213,7 @@
         },
         "w-16": {
           "label": "2–8 set 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4521,7 +4521,7 @@
         },
         "w-17": {
           "label": "26 ago–1 set 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4783,7 +4783,7 @@
         },
         "w-18": {
           "label": "19–25 ago 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4997,7 +4997,7 @@
         },
         "w-19": {
           "label": "12–18 ago 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5211,7 +5211,7 @@
         },
         "w-20": {
           "label": "5–11 ago 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5401,7 +5401,7 @@
         },
         "w-21": {
           "label": "29 jul–4 ago 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5536,7 +5536,7 @@
         },
         "w-22": {
           "label": "22–28 jul 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5756,7 +5756,7 @@
         },
         "w-23": {
           "label": "15–21 jul 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5946,7 +5946,7 @@
         },
         "w-24": {
           "label": "8–14 jul 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6112,7 +6112,7 @@
         },
         "w-25": {
           "label": "1–7 jul 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6278,7 +6278,7 @@
         },
         "w-26": {
           "label": "24–30 jun 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6413,7 +6413,7 @@
         },
         "w-27": {
           "label": "17–23 jun 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6548,7 +6548,7 @@
         },
         "w-28": {
           "label": "10–16 jun 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6744,7 +6744,7 @@
         },
         "w-29": {
           "label": "3–9 jun 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6879,7 +6879,7 @@
         },
         "w-30": {
           "label": "27 mai–2 jun 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7014,7 +7014,7 @@
         },
         "w-31": {
           "label": "20–26 mai 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7149,7 +7149,7 @@
         },
         "w-32": {
           "label": "13–19 mai 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7284,7 +7284,7 @@
         },
         "w-33": {
           "label": "6–12 mai 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7419,7 +7419,7 @@
         },
         "w-34": {
           "label": "29 abr–5 mai 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7554,7 +7554,7 @@
         },
         "w-35": {
           "label": "22–28 abr 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7689,7 +7689,7 @@
         },
         "w-36": {
           "label": "15–21 abr 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7824,7 +7824,7 @@
         },
         "w-37": {
           "label": "8–14 abr 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7959,7 +7959,7 @@
         },
         "w-38": {
           "label": "1–7 abr 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -8094,7 +8094,7 @@
         },
         "w-39": {
           "label": "25–31 mar 2026",
-          "updated": "28 dez 2026, 15:37",
+          "updated": "28 dez 2026, 23:11",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
