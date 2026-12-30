@@ -1,16 +1,16 @@
 {
   "label": "29 dez 2026",
-  "updated": "29 dez 2026, 15:31",
+  "updated": "29 dez 2026, 21:07",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": -3,
+      "v": "12 matérias",
+      "d": 2,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+10",
+      "v": "+16",
       "suf": "/100",
-      "d": -6,
+      "d": 6,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "88",
+      "v": "89",
       "suf": "/100",
-      "d": -1,
+      "d": 1,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 30,
+    "pos": 33,
     "neu": 50,
-    "neg": 20,
+    "neg": 17,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     13,
     13,
     13,
     17,
     13,
-    10
+    10,
+    12
   ],
   "stack": [
-    [
-      40,
-      40,
-      20
-    ],
     [
       33,
       42,
@@ -76,22 +71,75 @@
       30,
       50,
       20
+    ],
+    [
+      33,
+      50,
+      17
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 12,
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 30,
-        "n": 20,
+        "p": 33,
+        "n": 17,
         "g": 50
       }
     }
   ],
   "narratives": [
+    {
+      "t": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Terra",
+          "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html"
+        }
+      ]
+    },
+    {
+      "t": "46,8 milhões em três dias: Harry Potter faz a maior estreia da história da HBO Max",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Tribuna Independente",
+          "u": "https://tribunahoje.com/noticias/entretenimento/2026/12/29/202001-468-milhoes-em-tres-dias-harry-potter-faz-a-maior-estreia-da-historia-da-hbo-max"
+        }
+      ]
+    },
+    {
+      "t": "Série de \"Harry Potter\" bate recordes de audiência na HBO e HBO Max",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Correio Do Povo",
+          "u": "https://www.correiodopovo.com.br/arteagenda/serie-de-harry-potter-bate-recordes-de-audiencia-na-hbo-e-hbo-max-1.1776651"
+        }
+      ]
+    },
     {
       "t": "Série de Harry Potter dribla boicote a autora e quebra recorde histórico da HBO",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.techtudo.com.br/guia/2026/12/harry-potter-quando-lancam-os-proximos-episodios-na-hbo-max-streaming.ghtml"
         }
       ]
-    },
-    {
-      "t": "Para além de J.K. Rowling: as várias polêmicas que ameaçam a série ‘Harry Potter’",
-      "vol": 1,
-      "senti": "neg",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Veja",
-          "u": "https://veja.abril.com.br/cultura/para-alem-de-j-k-rowling-as-varias-polemicas-que-ameacam-a-serie-harry-potter/"
-        }
-      ]
-    },
-    {
-      "t": "Série de Harry Potter resgata detalhes dos livros e muda cenas do primeiro filme",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diaro Da Manha",
-          "u": "https://www.dm.com.br/entretenimento/serie-de-harry-potter-resgata-detalhes-dos-livros-e-muda-cenas-do-primeiro-filme/"
-        }
-      ]
-    },
-    {
-      "t": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Olhar Digital",
-          "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Terra",
+      "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html",
+      "title": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
+      "cat": "neu",
+      "time": "29 dez, 10:31",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Tribuna Independente",
+      "u": "https://tribunahoje.com/noticias/entretenimento/2026/12/29/202001-468-milhoes-em-tres-dias-harry-potter-faz-a-maior-estreia-da-historia-da-hbo-max",
+      "title": "46,8 milhões em três dias: Harry Potter faz a maior estreia da história da HBO Max",
+      "cat": "pos",
+      "time": "29 dez, 00:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Do Povo",
+      "u": "https://www.correiodopovo.com.br/arteagenda/serie-de-harry-potter-bate-recordes-de-audiencia-na-hbo-e-hbo-max-1.1776651",
+      "title": "Série de \"Harry Potter\" bate recordes de audiência na HBO e HBO Max",
+      "cat": "neu",
+      "time": "29 dez, 00:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Notícias da TV",
       "u": "https://noticiasdatv.uol.com.br/noticia/series/serie-de-harry-potter-dribla-boicote-a-autora-e-quebra-recorde-historico-da-hbo-161470",
@@ -229,30 +253,6 @@
       "cat": "neu",
       "time": "28 dez, 12:29",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Olhar Digital",
-      "u": "https://olhardigital.com.br/2026/12/28/cinema-e-streaming/hbo-max-lancamentos-da-semana-28-de-dezembro-a-3-de-janeiro/",
-      "title": "HBO Max: lançamentos da semana (28 de dezembro a 3 de janeiro)",
-      "cat": "neu",
-      "time": "28 dez, 08:40",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Correio Do Povo",
-      "u": "https://www.correiodopovo.com.br/arteagenda/serie-harry-potter-e-a-pedra-filosofal-entra-para-a-historia-e-quebra-recordes-na-hbo-max-1.1776436",
-      "title": "Série “Harry Potter e a Pedra Filosofal” entra para a história e quebra recordes na HBO Max",
-      "cat": "neu",
-      "time": "28 dez, 00:00",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Folha De Boa Vista",
-      "u": "https://www.folhabv.com.br/cotidiano/hbo-lanca-novo-trailer-de-harry-potter-e-antecipa-novidades-dos-proximos-episodios/",
-      "title": "HBO lança novo trailer de ‘Harry Potter’ e antecipa novidades dos próximos episódios",
-      "cat": "neu",
-      "time": "27 dez, 22:00",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 12,
     "unit": "matérias",
-    "net": 10,
-    "buzz": 88,
-    "news_count": 10,
+    "net": 16,
+    "buzz": 89,
+    "news_count": 12,
     "social_mentions": 0
   }
 }
