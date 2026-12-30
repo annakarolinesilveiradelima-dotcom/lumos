@@ -1,0 +1,310 @@
+{
+  "label": "30 dez 2026",
+  "updated": "30 dez 2026, 04:38",
+  "kpi": {
+    "mentions": {
+      "v": "18 matérias",
+      "d": 6,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+42",
+      "suf": "/100",
+      "d": 26,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "96",
+      "suf": "/100",
+      "d": 7,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 50,
+    "neu": 42,
+    "neg": 8,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    13,
+    13,
+    17,
+    13,
+    10,
+    12,
+    18
+  ],
+  "stack": [
+    [
+      42,
+      33,
+      25
+    ],
+    [
+      33,
+      42,
+      25
+    ],
+    [
+      17,
+      75,
+      8
+    ],
+    [
+      33,
+      50,
+      17
+    ],
+    [
+      30,
+      50,
+      20
+    ],
+    [
+      33,
+      50,
+      17
+    ],
+    [
+      50,
+      42,
+      8
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 18,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 50,
+        "n": 8,
+        "g": 42
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Folha De Pernambuco",
+          "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/"
+        }
+      ]
+    },
+    {
+      "t": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter: CEO da Skydance comemora recorde histórico de audiência da série na HBO",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Catraca Livre - Notícias",
+          "u": "https://catracalivre.com.br/futuro-geek/harry-potter-ceo-da-skydance-comemora-recorde-historico-de-audiencia-da-serie-na-hbo/"
+        }
+      ]
+    },
+    {
+      "t": "Série ‘Harry Potter’ tem a maior estreia da história da HBO no mundo",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Veja",
+          "u": "https://veja.abril.com.br/cultura/serie-harry-potter-tem-a-maior-estreia-da-historia-da-hbo-no-mundo/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter quebra recorde na HBO; estreia da série teve 46.8 milhões de visualizações em apenas 3 dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "IGN Brasil",
+          "u": "https://br.ign.com/harry-potter-the-series/158873/harry-potter-quebra-recorde-na-hbo-estreia-da-serie-teve-468-milhoes-de-visualizacoes-em-apenas-3-di"
+        }
+      ]
+    },
+    {
+      "t": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Terra",
+          "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Folha De Pernambuco",
+      "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/",
+      "title": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "cat": "pos",
+      "time": "29 dez, 18:17",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html",
+      "title": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
+      "cat": "neu",
+      "time": "29 dez, 16:17",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Catraca Livre - Notícias",
+      "u": "https://catracalivre.com.br/futuro-geek/harry-potter-ceo-da-skydance-comemora-recorde-historico-de-audiencia-da-serie-na-hbo/",
+      "title": "Harry Potter: CEO da Skydance comemora recorde histórico de audiência da série na HBO",
+      "cat": "neu",
+      "time": "29 dez, 13:12",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Veja",
+      "u": "https://veja.abril.com.br/cultura/serie-harry-potter-tem-a-maior-estreia-da-historia-da-hbo-no-mundo/",
+      "title": "Série ‘Harry Potter’ tem a maior estreia da história da HBO no mundo",
+      "cat": "pos",
+      "time": "29 dez, 13:06",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "IGN Brasil",
+      "u": "https://br.ign.com/harry-potter-the-series/158873/harry-potter-quebra-recorde-na-hbo-estreia-da-serie-teve-468-milhoes-de-visualizacoes-em-apenas-3-di",
+      "title": "Harry Potter quebra recorde na HBO; estreia da série teve 46.8 milhões de visualizações em apenas 3 dias",
+      "cat": "pos",
+      "time": "29 dez, 12:51",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Terra",
+      "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html",
+      "title": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
+      "cat": "neu",
+      "time": "29 dez, 10:31",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Tribuna Independente",
+      "u": "https://tribunahoje.com/noticias/entretenimento/2026/12/29/202001-468-milhoes-em-tres-dias-harry-potter-faz-a-maior-estreia-da-historia-da-hbo-max",
+      "title": "46,8 milhões em três dias: Harry Potter faz a maior estreia da história da HBO Max",
+      "cat": "pos",
+      "time": "29 dez, 00:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Correio Do Povo",
+      "u": "https://www.correiodopovo.com.br/arteagenda/serie-de-harry-potter-bate-recordes-de-audiencia-na-hbo-e-hbo-max-1.1776651",
+      "title": "Série de \"Harry Potter\" bate recordes de audiência na HBO e HBO Max",
+      "cat": "neu",
+      "time": "29 dez, 00:00",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Risco baixo na cobertura editorial",
+      "sev": "low",
+      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
+      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 18,
+    "unit": "matérias",
+    "net": 42,
+    "buzz": 96,
+    "news_count": 18,
+    "social_mentions": 0
+  }
+}
