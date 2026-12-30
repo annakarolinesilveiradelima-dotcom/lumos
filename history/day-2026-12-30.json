@@ -1,16 +1,16 @@
 {
   "label": "30 dez 2026",
-  "updated": "30 dez 2026, 04:38",
+  "updated": "30 dez 2026, 12:48",
   "kpi": {
     "mentions": {
-      "v": "18 matérias",
-      "d": 6,
+      "v": "13 matérias",
+      "d": -5,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+42",
+      "v": "+24",
       "suf": "/100",
-      "d": 26,
+      "d": -18,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "96",
+      "v": "91",
       "suf": "/100",
-      "d": 7,
+      "d": -5,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 50,
-    "neu": 42,
+    "pos": 33,
+    "neu": 59,
     "neg": 8,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
     13,
-    13,
     17,
     13,
     10,
     12,
-    18
+    18,
+    13
   ],
   "stack": [
-    [
-      42,
-      33,
-      25
-    ],
     [
       33,
       42,
@@ -76,22 +71,43 @@
       50,
       42,
       8
+    ],
+    [
+      33,
+      59,
+      8
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 18,
+      "vol": 13,
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 50,
+        "p": 33,
         "n": 8,
-        "g": 42
+        "g": 59
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Harry Potter bate recorde de audiência na HBO Max",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/"
+        }
+      ]
+    },
     {
       "t": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
       "vol": 1,
@@ -171,25 +187,17 @@
           "u": "https://br.ign.com/harry-potter-the-series/158873/harry-potter-quebra-recorde-na-hbo-estreia-da-serie-teve-468-milhoes-de-visualizacoes-em-apenas-3-di"
         }
       ]
-    },
-    {
-      "t": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Terra",
-          "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/",
+      "title": "Harry Potter bate recorde de audiência na HBO Max",
+      "cat": "neu",
+      "time": "30 dez, 01:43",
+      "scope": "Portal BR"
+    },
     {
       "o": "Folha De Pernambuco",
       "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/",
@@ -245,14 +253,6 @@
       "cat": "pos",
       "time": "29 dez, 00:00",
       "scope": "Portal BR"
-    },
-    {
-      "o": "Correio Do Povo",
-      "u": "https://www.correiodopovo.com.br/arteagenda/serie-de-harry-potter-bate-recordes-de-audiencia-na-hbo-e-hbo-max-1.1776651",
-      "title": "Série de \"Harry Potter\" bate recordes de audiência na HBO e HBO Max",
-      "cat": "neu",
-      "time": "29 dez, 00:00",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 18,
+    "base_count": 13,
     "unit": "matérias",
-    "net": 42,
-    "buzz": 96,
-    "news_count": 18,
+    "net": 24,
+    "buzz": 91,
+    "news_count": 13,
     "social_mentions": 0
   }
 }
