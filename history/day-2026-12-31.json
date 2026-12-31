@@ -1,16 +1,16 @@
 {
   "label": "31 dez 2026",
-  "updated": "31 dez 2026, 07:15",
+  "updated": "31 dez 2026, 15:25",
   "kpi": {
     "mentions": {
       "v": "12 matérias",
-      "d": -7,
+      "d": 0,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+42",
+      "v": "+34",
       "suf": "/100",
-      "d": 0,
+      "d": -8,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "96",
+      "v": "94",
       "suf": "/100",
-      "d": 0,
+      "d": -2,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 50,
-    "neu": 42,
+    "pos": 42,
+    "neu": 50,
     "neg": 8,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    10,
     12,
     18,
     13,
     10,
     19,
+    12,
     12
   ],
   "stack": [
-    [
-      30,
-      50,
-      20
-    ],
     [
       33,
       50,
@@ -76,6 +71,11 @@
       50,
       42,
       8
+    ],
+    [
+      42,
+      50,
+      8
     ]
   ],
   "platforms": [
@@ -85,13 +85,29 @@
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 50,
+        "p": 42,
         "n": 8,
-        "g": 42
+        "g": 50
       }
     }
   ],
   "narratives": [
+    {
+      "t": "fãs apontam semelhanças",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-castelo-ra-tim-bum-semelhancas-fas/"
+        }
+      ]
+    },
     {
       "t": "Harry Potter quebra recorde da HBO em três dias",
       "vol": 1,
@@ -141,6 +157,22 @@
       ]
     },
     {
+      "t": "Bonnie Hill assume papel de Gina Weasley na segunda temporada de Harry Potter",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Portal Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/30/bonnie-hill-assume-papel-de-gina-weasley-na-segunda-temporada-de-harry-potter/"
+        }
+      ]
+    },
+    {
       "t": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
       "vol": 1,
       "senti": "neu",
@@ -155,41 +187,17 @@
           "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html"
         }
       ]
-    },
-    {
-      "t": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "O Estado de S. Paulo,",
-          "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter bate recorde de audiência na HBO Max",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Diário do Centro do Mundo",
-          "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-castelo-ra-tim-bum-semelhancas-fas/",
+      "title": "fãs apontam semelhanças",
+      "cat": "neu",
+      "time": "30 dez, 23:49",
+      "scope": "Portal BR"
+    },
     {
       "o": "Diário do Centro do Mundo",
       "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/",
@@ -215,6 +223,14 @@
       "scope": "Portal BR"
     },
     {
+      "o": "Portal Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/30/bonnie-hill-assume-papel-de-gina-weasley-na-segunda-temporada-de-harry-potter/",
+      "title": "Bonnie Hill assume papel de Gina Weasley na segunda temporada de Harry Potter",
+      "cat": "neu",
+      "time": "30 dez, 13:51",
+      "scope": "Portal BR"
+    },
+    {
       "o": "Estado de Minas",
       "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html",
       "title": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
@@ -236,22 +252,6 @@
       "title": "Harry Potter bate recorde de audiência na HBO Max",
       "cat": "neu",
       "time": "30 dez, 01:43",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Folha De Pernambuco",
-      "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/",
-      "title": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
-      "cat": "pos",
-      "time": "29 dez, 18:17",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Estado de Minas",
-      "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html",
-      "title": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
-      "cat": "neu",
-      "time": "29 dez, 16:17",
       "scope": "Portal BR"
     }
   ],
@@ -302,8 +302,8 @@
   "_raw": {
     "base_count": 12,
     "unit": "matérias",
-    "net": 42,
-    "buzz": 96,
+    "net": 34,
+    "buzz": 94,
     "news_count": 12,
     "social_mentions": 0
   }
