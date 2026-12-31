@@ -1,16 +1,16 @@
 {
   "label": "30 dez 2026",
-  "updated": "30 dez 2026, 18:49",
+  "updated": "30 dez 2026, 23:11",
   "kpi": {
     "mentions": {
-      "v": "10 matérias",
-      "d": -3,
+      "v": "19 matérias",
+      "d": 9,
       "sub": "cobertura real coletada"
     },
     "sentiment": {
-      "v": "+40",
+      "v": "+42",
       "suf": "/100",
-      "d": 16,
+      "d": 2,
       "sub": "índice líquido do dia"
     },
     "sov": {
@@ -20,33 +20,28 @@
       "sub": "requer base multi-título"
     },
     "buzz": {
-      "v": "95",
+      "v": "96",
       "suf": "/100",
-      "d": 4,
+      "d": 1,
       "sub": "índice de buzz do dia"
     }
   },
   "senti": {
-    "pos": 40,
-    "neu": 60,
+    "pos": 42,
+    "neu": 58,
     "neg": 0,
     "tone": "Cobertura real coletada; social não conectado"
   },
   "buzz7": [
-    17,
     13,
     10,
     12,
     18,
     13,
-    10
+    10,
+    19
   ],
   "stack": [
-    [
-      17,
-      75,
-      8
-    ],
     [
       33,
       50,
@@ -76,22 +71,75 @@
       40,
       60,
       0
+    ],
+    [
+      42,
+      58,
+      0
     ]
   ],
   "platforms": [
     {
       "name": "Imprensa",
-      "vol": 10,
+      "vol": 19,
       "senti": "neu",
       "ang": -90,
       "s": {
-        "p": 40,
+        "p": 42,
         "n": 0,
-        "g": 60
+        "g": 58
       }
     }
   ],
   "narratives": [
+    {
+      "t": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html"
+        }
+      ]
+    },
+    {
+      "t": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/"
+        }
+      ]
+    },
     {
       "t": "Harry Potter bate recorde de audiência na HBO Max",
       "vol": 1,
@@ -139,57 +187,33 @@
           "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html"
         }
       ]
-    },
-    {
-      "t": "Harry Potter: CEO da Skydance comemora recorde histórico de audiência da série na HBO",
-      "vol": 1,
-      "senti": "neu",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Catraca Livre - Notícias",
-          "u": "https://catracalivre.com.br/futuro-geek/harry-potter-ceo-da-skydance-comemora-recorde-historico-de-audiencia-da-serie-na-hbo/"
-        }
-      ]
-    },
-    {
-      "t": "Série ‘Harry Potter’ tem a maior estreia da história da HBO no mundo",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "Veja",
-          "u": "https://veja.abril.com.br/cultura/serie-harry-potter-tem-a-maior-estreia-da-historia-da-hbo-no-mundo/"
-        }
-      ]
-    },
-    {
-      "t": "Harry Potter quebra recorde na HBO; estreia da série teve 46.8 milhões de visualizações em apenas 3 dias",
-      "vol": 1,
-      "senti": "pos",
-      "pf": "Imprensa",
-      "trend": "flat",
-      "growth": "Baseado em cobertura real da semana; social listening não conectado",
-      "q": "",
-      "pct": 50,
-      "src": [
-        {
-          "o": "IGN Brasil",
-          "u": "https://br.ign.com/harry-potter-the-series/158873/harry-potter-quebra-recorde-na-hbo-estreia-da-serie-teve-468-milhoes-de-visualizacoes-em-apenas-3-di"
-        }
-      ]
     }
   ],
   "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/",
+      "title": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "cat": "pos",
+      "time": "30 dez, 14:10",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html",
+      "title": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "cat": "neu",
+      "time": "30 dez, 13:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/",
+      "title": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "cat": "pos",
+      "time": "30 dez, 11:00",
+      "scope": "Portal BR"
+    },
     {
       "o": "Diário do Centro do Mundo",
       "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/",
@@ -229,39 +253,15 @@
       "cat": "pos",
       "time": "29 dez, 13:06",
       "scope": "Portal BR"
-    },
-    {
-      "o": "IGN Brasil",
-      "u": "https://br.ign.com/harry-potter-the-series/158873/harry-potter-quebra-recorde-na-hbo-estreia-da-serie-teve-468-milhoes-de-visualizacoes-em-apenas-3-di",
-      "title": "Harry Potter quebra recorde na HBO; estreia da série teve 46.8 milhões de visualizações em apenas 3 dias",
-      "cat": "pos",
-      "time": "29 dez, 12:51",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Terra",
-      "u": "https://www.terra.com.br/diversao/harry-potter-bate-recorde-historico-de-espectadores-da-hbo-em-apenas-tres-dias,5abd5d2981f14af7e586adc5d7c232a55gd928gr.html",
-      "title": "'Harry Potter' bate recorde histórico de espectadores da HBO em apenas três dias",
-      "cat": "neu",
-      "time": "29 dez, 10:31",
-      "scope": "Portal BR"
-    },
-    {
-      "o": "Tribuna Independente",
-      "u": "https://tribunahoje.com/noticias/entretenimento/2026/12/29/202001-468-milhoes-em-tres-dias-harry-potter-faz-a-maior-estreia-da-historia-da-hbo-max",
-      "title": "46,8 milhões em três dias: Harry Potter faz a maior estreia da história da HBO Max",
-      "cat": "pos",
-      "time": "29 dez, 00:00",
-      "scope": "Portal BR"
     }
   ],
   "creators": [],
   "risks": [
     {
-      "t": "Risco baixo na cobertura editorial",
-      "sev": "low",
-      "d": "A semana teve cobertura real, mas sem sinais críticos fortes na camada de notícias.",
-      "rec": "Manter monitoramento e registrar mudanças de tom nas próximas coletas."
+      "t": "Sensibilidade em torno de elenco",
+      "sev": "mid",
+      "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+      "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
     }
   ],
   "heroOpp": {
@@ -274,7 +274,7 @@
       ],
       [
         "Matérias",
-        "10"
+        "12"
       ],
       [
         "Social",
@@ -300,11 +300,11 @@
   ],
   "ephem": [],
   "_raw": {
-    "base_count": 10,
+    "base_count": 19,
     "unit": "matérias",
-    "net": 40,
-    "buzz": 95,
-    "news_count": 10,
+    "net": 42,
+    "buzz": 96,
+    "news_count": 19,
     "social_mentions": 0
   }
 }
