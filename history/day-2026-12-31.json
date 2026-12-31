@@ -1,0 +1,310 @@
+{
+  "label": "31 dez 2026",
+  "updated": "31 dez 2026, 07:15",
+  "kpi": {
+    "mentions": {
+      "v": "12 matérias",
+      "d": -7,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+42",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "96",
+      "suf": "/100",
+      "d": 0,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 50,
+    "neu": 42,
+    "neg": 8,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    10,
+    12,
+    18,
+    13,
+    10,
+    19,
+    12
+  ],
+  "stack": [
+    [
+      30,
+      50,
+      20
+    ],
+    [
+      33,
+      50,
+      17
+    ],
+    [
+      50,
+      42,
+      8
+    ],
+    [
+      33,
+      59,
+      8
+    ],
+    [
+      40,
+      60,
+      0
+    ],
+    [
+      42,
+      58,
+      0
+    ],
+    [
+      50,
+      42,
+      8
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 12,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 50,
+        "n": 8,
+        "g": 42
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "Harry Potter quebra recorde da HBO em três dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling"
+        }
+      ]
+    },
+    {
+      "t": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html"
+        }
+      ]
+    },
+    {
+      "t": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "O Estado de S. Paulo,",
+          "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter bate recorde de audiência na HBO Max",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/",
+      "title": "Harry Potter quebra recorde da HBO em três dias",
+      "cat": "pos",
+      "time": "30 dez, 20:14",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling",
+      "title": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+      "cat": "neg",
+      "time": "30 dez, 16:35",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/",
+      "title": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "cat": "pos",
+      "time": "30 dez, 14:10",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html",
+      "title": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "cat": "neu",
+      "time": "30 dez, 13:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/",
+      "title": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "cat": "pos",
+      "time": "30 dez, 11:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/",
+      "title": "Harry Potter bate recorde de audiência na HBO Max",
+      "cat": "neu",
+      "time": "30 dez, 01:43",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Folha De Pernambuco",
+      "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/",
+      "title": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "cat": "pos",
+      "time": "29 dez, 18:17",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html",
+      "title": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
+      "cat": "neu",
+      "time": "29 dez, 16:17",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Sensibilidade em torno de elenco",
+      "sev": "mid",
+      "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+      "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "12"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 12,
+    "unit": "matérias",
+    "net": 42,
+    "buzz": 96,
+    "news_count": 12,
+    "social_mentions": 0
+  }
+}

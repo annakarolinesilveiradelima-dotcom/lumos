@@ -1,5 +1,5 @@
 {
-  "generated_at": "30 dez 2026, 23:11",
+  "generated_at": "31 dez 2026, 07:15",
   "source": "backend automático",
   "tracking_start": "2026-03-25",
   "tracking_label": "Desde o lançamento do teaser",
@@ -10,18 +10,18 @@
       "topSub": "Daily Intelligence · mercado brasileiro",
       "days": {
         "d0": {
-          "label": "30 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "label": "31 dez 2026",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
-              "v": "19 matérias",
-              "d": 9,
+              "v": "12 matérias",
+              "d": -7,
               "sub": "cobertura real coletada"
             },
             "sentiment": {
               "v": "+42",
               "suf": "/100",
-              "d": 2,
+              "d": 0,
               "sub": "índice líquido do dia"
             },
             "sov": {
@@ -33,31 +33,26 @@
             "buzz": {
               "v": "96",
               "suf": "/100",
-              "d": 1,
+              "d": 0,
               "sub": "índice de buzz do dia"
             }
           },
           "senti": {
-            "pos": 42,
-            "neu": 58,
-            "neg": 0,
+            "pos": 50,
+            "neu": 42,
+            "neg": 8,
             "tone": "Cobertura real coletada; social não conectado"
           },
           "buzz7": [
-            13,
             10,
             12,
             18,
             13,
             10,
-            19
+            19,
+            12
           ],
           "stack": [
-            [
-              33,
-              50,
-              17
-            ],
             [
               30,
               50,
@@ -87,22 +82,59 @@
               42,
               58,
               0
+            ],
+            [
+              50,
+              42,
+              8
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 19,
+              "vol": 12,
               "senti": "neu",
               "ang": -90,
               "s": {
-                "p": 42,
-                "n": 0,
-                "g": 58
+                "p": 50,
+                "n": 8,
+                "g": 42
               }
             }
           ],
           "narratives": [
+            {
+              "t": "Harry Potter quebra recorde da HBO em três dias",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Diário do Centro do Mundo",
+                  "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+              "vol": 1,
+              "senti": "neg",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling"
+                }
+              ]
+            },
             {
               "t": "Série de Harry Potter bate recorde histórico da HBO em três dias",
               "vol": 1,
@@ -166,41 +198,25 @@
                   "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/"
                 }
               ]
-            },
-            {
-              "t": "Série de \"Harry Potter\" bate recordes de audiência com mais de 46,8 milhões de espectadores",
-              "vol": 1,
-              "senti": "pos",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Folha De Pernambuco",
-                  "u": "https://www.folhape.com.br/cultura/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468/532083/"
-                }
-              ]
-            },
-            {
-              "t": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
-              "vol": 1,
-              "senti": "neu",
-              "pf": "Imprensa",
-              "trend": "flat",
-              "growth": "Baseado em cobertura real da semana; social listening não conectado",
-              "q": "",
-              "pct": 50,
-              "src": [
-                {
-                  "o": "Estado de Minas",
-                  "u": "https://www.em.com.br/cultura/2026/12/7560988-harry-potter-bate-recorde-historico-de-audiencia-na-hbo-max.html"
-                }
-              ]
             }
           ],
           "coverage": [
+            {
+              "o": "Diário do Centro do Mundo",
+              "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/",
+              "title": "Harry Potter quebra recorde da HBO em três dias",
+              "cat": "pos",
+              "time": "30 dez, 20:14",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling",
+              "title": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+              "cat": "neg",
+              "time": "30 dez, 16:35",
+              "scope": "Portal BR"
+            },
             {
               "o": "Diário do Centro do Mundo",
               "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/",
@@ -247,22 +263,6 @@
               "title": "'Harry Potter' bate recorde histórico de audiência na HBO Max",
               "cat": "neu",
               "time": "29 dez, 16:17",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Catraca Livre - Notícias",
-              "u": "https://catracalivre.com.br/futuro-geek/harry-potter-ceo-da-skydance-comemora-recorde-historico-de-audiencia-da-serie-na-hbo/",
-              "title": "Harry Potter: CEO da Skydance comemora recorde histórico de audiência da série na HBO",
-              "cat": "neu",
-              "time": "29 dez, 13:12",
-              "scope": "Portal BR"
-            },
-            {
-              "o": "Veja",
-              "u": "https://veja.abril.com.br/cultura/serie-harry-potter-tem-a-maior-estreia-da-historia-da-hbo-no-mundo/",
-              "title": "Série ‘Harry Potter’ tem a maior estreia da história da HBO no mundo",
-              "cat": "pos",
-              "time": "29 dez, 13:06",
               "scope": "Portal BR"
             }
           ],
@@ -314,16 +314,16 @@
       },
       "weeks": {
         "w0": {
-          "label": "30–30 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "label": "30–31 dez 2026",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
-              "v": "4 matérias",
+              "v": "6 matérias",
               "d": 0,
               "sub": "semana desde o teaser"
             },
             "sentiment": {
-              "v": "+50",
+              "v": "+33",
               "suf": "/100",
               "d": 0,
               "sub": "índice semanal"
@@ -335,7 +335,7 @@
               "sub": "requer base multi-título"
             },
             "buzz": {
-              "v": "77",
+              "v": "84",
               "suf": "/100",
               "d": 0,
               "sub": "buzz semanal desde o teaser"
@@ -343,66 +343,66 @@
           },
           "senti": {
             "pos": 50,
-            "neu": 50,
-            "neg": 0,
+            "neu": 33,
+            "neg": 17,
             "tone": "Consolidação semanal por data real das matérias"
           },
           "buzz7": [
-            4,
-            4,
-            4,
-            4,
-            4,
-            4,
-            4
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
           ],
           "stack": [
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ],
             [
               50,
-              50,
-              0
+              33,
+              17
             ]
           ],
           "platforms": [
             {
               "name": "Imprensa",
-              "vol": 4,
+              "vol": 6,
               "senti": "neu",
               "ang": -90,
               "s": {
                 "p": 50,
-                "n": 0,
-                "g": 50
+                "n": 17,
+                "g": 33
               }
             }
           ],
@@ -470,6 +470,38 @@
                   "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/"
                 }
               ]
+            },
+            {
+              "t": "Harry Potter quebra recorde da HBO em três dias",
+              "vol": 1,
+              "senti": "pos",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Diário do Centro do Mundo",
+                  "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/"
+                }
+              ]
+            },
+            {
+              "t": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+              "vol": 1,
+              "senti": "neg",
+              "pf": "Imprensa",
+              "trend": "flat",
+              "growth": "Baseado em cobertura real da semana; social listening não conectado",
+              "q": "",
+              "pct": 50,
+              "src": [
+                {
+                  "o": "Omelete",
+                  "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling"
+                }
+              ]
             }
           ],
           "coverage": [
@@ -504,6 +536,22 @@
               "cat": "neu",
               "time": "30 dez, 01:43",
               "scope": "Portal BR"
+            },
+            {
+              "o": "Diário do Centro do Mundo",
+              "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/",
+              "title": "Harry Potter quebra recorde da HBO em três dias",
+              "cat": "pos",
+              "time": "30 dez, 20:14",
+              "scope": "Portal BR"
+            },
+            {
+              "o": "Omelete",
+              "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling",
+              "title": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+              "cat": "neg",
+              "time": "30 dez, 16:35",
+              "scope": "Portal BR"
             }
           ],
           "creators": [],
@@ -517,11 +565,11 @@
           ],
           "heroOpp": {
             "title": "Leitura semanal desde o teaser",
-            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 30–30 dez 2026.",
+            "desc": "Semana consolidada por data real de publicação das matérias. Janela: 30–31 dez 2026.",
             "facts": [
               [
                 "Janela",
-                "30–30 dez 2026"
+                "30–31 dez 2026"
               ],
               [
                 "Marco",
@@ -529,7 +577,7 @@
               ],
               [
                 "Matérias",
-                "4"
+                "6"
               ],
               [
                 "Dados fictícios",
@@ -553,7 +601,7 @@
         },
         "w-1": {
           "label": "23–29 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "45 matérias",
@@ -861,7 +909,7 @@
         },
         "w-2": {
           "label": "16–22 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "22 matérias",
@@ -1163,7 +1211,7 @@
         },
         "w-3": {
           "label": "9–15 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "7 matérias",
@@ -1457,7 +1505,7 @@
         },
         "w-4": {
           "label": "2–8 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "19 matérias",
@@ -1765,7 +1813,7 @@
         },
         "w-5": {
           "label": "25 nov–1 dez 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "8 matérias",
@@ -2067,7 +2115,7 @@
         },
         "w-6": {
           "label": "18–24 nov 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -2281,7 +2329,7 @@
         },
         "w-7": {
           "label": "11–17 nov 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "11 matérias",
@@ -2583,7 +2631,7 @@
         },
         "w-8": {
           "label": "4–10 nov 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -2851,7 +2899,7 @@
         },
         "w-9": {
           "label": "28 out–3 nov 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "9 matérias",
@@ -3153,7 +3201,7 @@
         },
         "w-10": {
           "label": "21–27 out 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3343,7 +3391,7 @@
         },
         "w-11": {
           "label": "14–20 out 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3478,7 +3526,7 @@
         },
         "w-12": {
           "label": "7–13 out 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -3644,7 +3692,7 @@
         },
         "w-13": {
           "label": "30 set–6 out 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -3834,7 +3882,7 @@
         },
         "w-14": {
           "label": "23–29 set 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -3969,7 +4017,7 @@
         },
         "w-15": {
           "label": "16–22 set 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -4183,7 +4231,7 @@
         },
         "w-16": {
           "label": "9–15 set 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -4451,7 +4499,7 @@
         },
         "w-17": {
           "label": "2–8 set 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "12 matérias",
@@ -4759,7 +4807,7 @@
         },
         "w-18": {
           "label": "26 ago–1 set 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "5 matérias",
@@ -5021,7 +5069,7 @@
         },
         "w-19": {
           "label": "19–25 ago 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5235,7 +5283,7 @@
         },
         "w-20": {
           "label": "12–18 ago 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5449,7 +5497,7 @@
         },
         "w-21": {
           "label": "5–11 ago 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -5639,7 +5687,7 @@
         },
         "w-22": {
           "label": "29 jul–4 ago 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -5774,7 +5822,7 @@
         },
         "w-23": {
           "label": "22–28 jul 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "3 matérias",
@@ -5994,7 +6042,7 @@
         },
         "w-24": {
           "label": "15–21 jul 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6184,7 +6232,7 @@
         },
         "w-25": {
           "label": "8–14 jul 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6350,7 +6398,7 @@
         },
         "w-26": {
           "label": "1–7 jul 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "1 matéria",
@@ -6516,7 +6564,7 @@
         },
         "w-27": {
           "label": "24–30 jun 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6651,7 +6699,7 @@
         },
         "w-28": {
           "label": "17–23 jun 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -6786,7 +6834,7 @@
         },
         "w-29": {
           "label": "10–16 jun 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "2 matérias",
@@ -6982,7 +7030,7 @@
         },
         "w-30": {
           "label": "3–9 jun 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7117,7 +7165,7 @@
         },
         "w-31": {
           "label": "27 mai–2 jun 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7252,7 +7300,7 @@
         },
         "w-32": {
           "label": "20–26 mai 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7387,7 +7435,7 @@
         },
         "w-33": {
           "label": "13–19 mai 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7522,7 +7570,7 @@
         },
         "w-34": {
           "label": "6–12 mai 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7657,7 +7705,7 @@
         },
         "w-35": {
           "label": "29 abr–5 mai 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7792,7 +7840,7 @@
         },
         "w-36": {
           "label": "22–28 abr 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -7927,7 +7975,7 @@
         },
         "w-37": {
           "label": "15–21 abr 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -8062,7 +8110,7 @@
         },
         "w-38": {
           "label": "8–14 abr 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -8197,7 +8245,7 @@
         },
         "w-39": {
           "label": "1–7 abr 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
@@ -8332,7 +8380,7 @@
         },
         "w-40": {
           "label": "25–31 mar 2026",
-          "updated": "30 dez 2026, 23:11",
+          "updated": "31 dez 2026, 07:15",
           "kpi": {
             "mentions": {
               "v": "0 matérias",
