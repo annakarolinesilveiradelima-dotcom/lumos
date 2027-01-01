@@ -1,0 +1,310 @@
+{
+  "label": "1 jan 2027",
+  "updated": "1 jan 2027, 03:32",
+  "kpi": {
+    "mentions": {
+      "v": "10 matérias",
+      "d": -9,
+      "sub": "cobertura real coletada"
+    },
+    "sentiment": {
+      "v": "+30",
+      "suf": "/100",
+      "d": 14,
+      "sub": "índice líquido do dia"
+    },
+    "sov": {
+      "v": "—",
+      "d": 0,
+      "dtype": "pts",
+      "sub": "requer base multi-título"
+    },
+    "buzz": {
+      "v": "92",
+      "suf": "/100",
+      "d": 3,
+      "sub": "índice de buzz do dia"
+    }
+  },
+  "senti": {
+    "pos": 40,
+    "neu": 50,
+    "neg": 10,
+    "tone": "Cobertura real coletada; social não conectado"
+  },
+  "buzz7": [
+    13,
+    10,
+    19,
+    12,
+    12,
+    19,
+    10
+  ],
+  "stack": [
+    [
+      33,
+      59,
+      8
+    ],
+    [
+      40,
+      60,
+      0
+    ],
+    [
+      42,
+      58,
+      0
+    ],
+    [
+      50,
+      42,
+      8
+    ],
+    [
+      42,
+      50,
+      8
+    ],
+    [
+      33,
+      50,
+      17
+    ],
+    [
+      40,
+      50,
+      10
+    ]
+  ],
+  "platforms": [
+    {
+      "name": "Imprensa",
+      "vol": 10,
+      "senti": "neu",
+      "ang": -90,
+      "s": {
+        "p": 40,
+        "n": 10,
+        "g": 50
+      }
+    }
+  ],
+  "narratives": [
+    {
+      "t": "fãs apontam semelhanças",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-castelo-ra-tim-bum-semelhancas-fas/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter quebra recorde da HBO em três dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+      "vol": 1,
+      "senti": "neg",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Omelete",
+          "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling"
+        }
+      ]
+    },
+    {
+      "t": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "vol": 1,
+      "senti": "pos",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Diário do Centro do Mundo",
+          "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/"
+        }
+      ]
+    },
+    {
+      "t": "Bonnie Hill assume papel de Gina Weasley na segunda temporada de Harry Potter",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Portal Mix Vale",
+          "u": "https://www.mixvale.com.br/2026/12/30/bonnie-hill-assume-papel-de-gina-weasley-na-segunda-temporada-de-harry-potter/"
+        }
+      ]
+    },
+    {
+      "t": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "vol": 1,
+      "senti": "neu",
+      "pf": "Imprensa",
+      "trend": "flat",
+      "growth": "Baseado em cobertura real da semana; social listening não conectado",
+      "q": "",
+      "pct": 50,
+      "src": [
+        {
+          "o": "Estado de Minas",
+          "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-castelo-ra-tim-bum-semelhancas-fas/",
+      "title": "fãs apontam semelhanças",
+      "cat": "neu",
+      "time": "30 dez, 23:49",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/harry-potter-recorde-hbo-468-milhoes-espectadores/",
+      "title": "Harry Potter quebra recorde da HBO em três dias",
+      "cat": "pos",
+      "time": "30 dez, 20:14",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Omelete",
+      "u": "https://www.omelete.com.br/series-tv/harry-potter-serie-valores-anti-bullying-jk-rowling",
+      "title": "Harry Potter | Produtor da série da HBO destaca mensagem anti-bullying em meio às polêmicas envolvendo J.K. Rowling",
+      "cat": "neg",
+      "time": "30 dez, 16:35",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/harry-potter-recorde-audiencia-hbo-max/",
+      "title": "Série de Harry Potter bate recorde histórico da HBO em três dias",
+      "cat": "pos",
+      "time": "30 dez, 14:10",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Portal Mix Vale",
+      "u": "https://www.mixvale.com.br/2026/12/30/bonnie-hill-assume-papel-de-gina-weasley-na-segunda-temporada-de-harry-potter/",
+      "title": "Bonnie Hill assume papel de Gina Weasley na segunda temporada de Harry Potter",
+      "cat": "neu",
+      "time": "30 dez, 13:51",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Estado de Minas",
+      "u": "https://www.em.com.br/cultura/2026/12/7561391-harry-potter-da-hbo-atriz-de-gina-weasley-abandona-a-serie.html",
+      "title": "Harry Potter da HBO: Atriz de Gina Weasley abandona a série",
+      "cat": "neu",
+      "time": "30 dez, 13:34",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "O Estado de S. Paulo,",
+      "u": "https://www.estadao.com.br/minha-serie/play/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/",
+      "title": "Série de ‘Harry Potter’ bate recordes de audiência com mais de 46,8 milhões de espectadores",
+      "cat": "pos",
+      "time": "30 dez, 11:00",
+      "scope": "Portal BR"
+    },
+    {
+      "o": "Diário do Centro do Mundo",
+      "u": "https://www.diariodocentrodomundo.com.br/essencial/serie-de-harry-potter-bate-recorde-na-estreia-mesmo-com-boicote-a-j-k-rowling/",
+      "title": "Harry Potter bate recorde de audiência na HBO Max",
+      "cat": "neu",
+      "time": "30 dez, 01:43",
+      "scope": "Portal BR"
+    }
+  ],
+  "creators": [],
+  "risks": [
+    {
+      "t": "Sensibilidade em torno de elenco",
+      "sev": "mid",
+      "d": "Matérias sobre escalação podem gerar discussão sobre aderência ao imaginário dos fãs.",
+      "rec": "Acompanhar comentários e preparar mensagens sobre intenção criativa e construção de personagens."
+    }
+  ],
+  "heroOpp": {
+    "title": "Acompanhar cobertura do dia",
+    "desc": "A leitura atual usa apenas matérias reais coletadas. Para recomendações sociais e creators, conecte Brandwatch/Meltwater/Stilingue/Sprinklr via export.",
+    "facts": [
+      [
+        "Fonte",
+        "notícias reais"
+      ],
+      [
+        "Matérias",
+        "10"
+      ],
+      [
+        "Social",
+        "não conectado"
+      ],
+      [
+        "Dados fictícios",
+        "não"
+      ]
+    ]
+  },
+  "opps": [
+    {
+      "ico": "book",
+      "t": "Explorar fidelidade aos livros",
+      "d": "Quando a cobertura cita adaptação, personagens ou elenco, existe oportunidade de explicar como a série pode aprofundar pontos não explorados nos filmes."
+    },
+    {
+      "ico": "film",
+      "t": "Organizar narrativa de comparação",
+      "d": "Usar conteúdos editoriais para posicionar a série como uma nova leitura para streaming, não como substituição direta dos filmes."
+    }
+  ],
+  "ephem": [],
+  "_raw": {
+    "base_count": 10,
+    "unit": "matérias",
+    "net": 30,
+    "buzz": 92,
+    "news_count": 10,
+    "social_mentions": 0
+  }
+}
